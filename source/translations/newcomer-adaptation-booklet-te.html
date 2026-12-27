@@ -1,0 +1,1617 @@
+<!DOCTYPE html>
+<html lang="te" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>కొత్త ఇంటికి స్వాగతం — రోజువారీ సంస్కృతి మరియు మర్యాదల కోసం కొత్తవారి మార్గదర్శి</title>
+<style>
+  /* ================= PAGE SETUP ================= */
+  @page {
+    size: letter portrait;
+    margin: 0.64in 0.60in 0.66in 0.60in;
+    @top-left {
+      content: "కొత్త ఇంటికి స్వాగతం · కొత్తవారి మార్గదర్శి";
+      font-family: 'Noto Sans Telugu', sans-serif;
+      font-size: 7.2pt;
+      font-weight: 600;
+      letter-spacing: 0;
+      white-space: nowrap;
+      color: #7A8699;
+      border-bottom: 0.5pt solid #E2DFD9;
+      padding-bottom: 5pt;
+      margin-bottom: 9pt;
+    }
+    @top-right {
+      content: "అమెరికా · కెనడా · ఆస్ట్రేలియా · యూరోపియన్ యూనియన్";
+      font-family: 'Noto Sans Telugu', sans-serif;
+      font-size: 7.2pt;
+      font-weight: 600;
+      letter-spacing: 0;
+      white-space: nowrap;
+      color: #7A8699;
+      border-bottom: 0.5pt solid #E2DFD9;
+      padding-bottom: 5pt;
+      margin-bottom: 9pt;
+    }
+    @bottom-left {
+      content: "స్థానిక ఆచారాలు, సంప్రదాయాలు, మర్యాదలు, క్యూ మరియు సౌజన్యం";
+      font-family: 'Noto Sans Telugu', sans-serif;
+      font-size: 7.2pt; color: #8A94A6;
+      letter-spacing: 0;
+      white-space: nowrap;
+      border-top: 0.5pt solid #E2DFD9;
+      padding-top: 5pt;
+    }
+    @bottom-right {
+      content: "పేజీ " counter(page) " / " counter(pages) "";
+      font-family: 'Noto Sans Telugu', sans-serif;
+      font-size: 7.5pt; font-weight: 600; color: #1B365D;
+      letter-spacing: 0;
+      white-space: nowrap;
+      border-top: 0.5pt solid #E2DFD9;
+      padding-top: 5pt;
+    }
+  }
+
+  @page :first {
+    margin: 0;
+    @top-left { content: none; border: none; }
+    @top-right { content: none; border: none; }
+    @bottom-left { content: none; border: none; }
+    @bottom-right { content: none; border: none; }
+  }
+
+  /* ================= BASE TYPOGRAPHY ================= */
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Noto Sans Telugu', sans-serif;
+    font-size: 8.9pt;
+    line-height: 1.48;
+    color: #232931;
+    background: #FFFFFF;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    letter-spacing: 0;
+  }
+
+  h1, h2, h3, .serif {
+    font-family: 'Noto Serif Telugu', 'Noto Sans Telugu', serif;
+    letter-spacing: 0;
+  }
+
+  p {
+    margin-bottom: 7pt;
+  }
+
+  strong {
+    color: #1B365D;
+    font-weight: 700;
+  }
+
+  .page-break {
+    page-break-before: always;
+    break-before: page;
+  }
+
+  .avoid-break {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  /* ================= COVER PAGE ================= */
+  .cover {
+    width: 8.5in;
+    height: 11in;
+    background: linear-gradient(155deg, #162C4E 0%, #1B365D 55%, #23496D 100%);
+    color: #FFFFFF;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 0.82in 0.80in 0.78in 0.80in;
+  }
+
+  .cover-accent-bar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0.22in;
+    height: 100%;
+    background: linear-gradient(180deg, #D96B43 0%, #E6A15C 50%, #3E8E87 100%);
+  }
+
+  .cover-bg-shape {
+    position: absolute;
+    right: -1.1in;
+    top: -0.9in;
+    width: 5.2in;
+    height: 5.2in;
+    opacity: 0.08;
+    pointer-events: none;
+  }
+
+  .cover-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1pt solid rgba(255,255,255,0.2);
+    padding-bottom: 14pt;
+    position: relative;
+    z-index: 2;
+  }
+
+  .cover-kicker {
+    font-size: 9pt;
+    font-weight: 700;
+    color: #F2B880;
+  }
+
+  .cover-edition {
+    font-size: 8.5pt;
+    color: rgba(255,255,255,0.78);
+  }
+
+  .cover-hero {
+    margin-top: 0.45in;
+    position: relative;
+    z-index: 2;
+  }
+
+  .cover-emblem {
+    margin-bottom: 18pt;
+  }
+
+  .cover-title {
+    font-family: 'Noto Serif Telugu', 'Noto Sans Telugu', serif;
+    font-size: 36pt;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #FFFFFF;
+    margin-bottom: 14pt;
+  }
+
+  .cover-subtitle {
+    font-size: 12.5pt;
+    font-weight: 400;
+    line-height: 1.55;
+    color: rgba(255,255,255,0.90);
+    max-width: 5.8in;
+    margin-bottom: 24pt;
+  }
+
+  .cover-regions {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10pt;
+    margin-bottom: 24pt;
+  }
+
+  .cover-region-pill {
+    background: rgba(255,255,255,0.1);
+    border: 1pt solid rgba(255,255,255,0.22);
+    border-radius: 6pt;
+    padding: 9pt 8pt;
+    text-align: center;
+  }
+
+  .cover-region-code {
+    font-size: 7.5pt;
+    font-weight: 700;
+    color: #F2B880;
+    margin-bottom: 3pt;
+  }
+
+  .cover-region-name {
+    font-family: 'Noto Serif Telugu', 'Noto Sans Telugu', serif;
+    font-size: 10.5pt;
+    font-weight: 700;
+    color: #FFFFFF;
+  }
+
+  .cover-topics-box {
+    background: rgba(255,255,255,0.07);
+    border-left: 3pt solid #D96B43;
+    border-radius: 0 6pt 6pt 0;
+    padding: 13pt 16pt;
+    max-width: 6.3in;
+  }
+
+  .cover-topics-label {
+    font-size: 8.2pt;
+    font-weight: 700;
+    color: #F2B880;
+    margin-bottom: 6pt;
+  }
+
+  .cover-topics-list {
+    font-size: 9.5pt;
+    line-height: 1.6;
+    color: rgba(255,255,255,0.92);
+  }
+
+  .cover strong {
+    color: #FFFFFF;
+    font-weight: 700;
+  }
+
+  .cover-footer {
+    border-top: 1pt solid rgba(255,255,255,0.2);
+    padding-top: 13pt;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 12pt;
+    position: relative;
+    z-index: 2;
+  }
+
+  .cover-footer-note {
+    font-size: 8.3pt;
+    line-height: 1.5;
+    color: rgba(255,255,255,0.78);
+    max-width: 4.5in;
+  }
+
+  .cover-badge {
+    background: #D96B43;
+    color: #FFFFFF;
+    font-size: 8.2pt;
+    font-weight: 700;
+    padding: 6pt 12pt;
+    border-radius: 4pt;
+    white-space: nowrap;
+  }
+
+  /* ================= SECTION & CHAPTER HEADERS ================= */
+  .section-eyebrow {
+    font-size: 8pt;
+    font-weight: 700;
+    color: #C85A32;
+    margin-bottom: 3pt;
+  }
+
+  .page-title {
+    font-family: 'Noto Serif Telugu', 'Noto Sans Telugu', serif;
+    font-size: 20pt;
+    font-weight: 700;
+    color: #1B365D;
+    line-height: 1.25;
+    margin-bottom: 9pt;
+  }
+
+  .lead-text {
+    font-size: 9.6pt;
+    line-height: 1.56;
+    color: #3B4656;
+    margin-bottom: 12pt;
+  }
+
+  .region-banner {
+    background: #FAF8F5;
+    border: 1pt solid #E5E0D8;
+    border-left: 4.5pt solid #1B365D;
+    border-radius: 6pt;
+    padding: 10pt 14pt;
+    margin-bottom: 10pt;
+  }
+
+  .region-banner.us { border-left-color: #1B365D; }
+  .region-banner.ca { border-left-color: #B83A3A; }
+  .region-banner.au { border-left-color: #2E6F6B; }
+  .region-banner.eu { border-left-color: #C85A32; }
+
+  .region-banner-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5pt;
+    gap: 8pt;
+  }
+
+  .region-banner h1 {
+    font-size: 19pt;
+    color: #1B365D;
+    line-height: 1.25;
+  }
+
+  .region-tag {
+    font-size: 7.8pt;
+    font-weight: 700;
+    color: #FFFFFF;
+    background: #1B365D;
+    padding: 3pt 8pt;
+    border-radius: 3pt;
+    white-space: nowrap;
+  }
+
+  .region-banner.ca .region-tag { background: #B83A3A; }
+  .region-banner.au .region-tag { background: #2E6F6B; }
+  .region-banner.eu .region-tag { background: #C85A32; }
+
+  .region-intro {
+    font-size: 9pt;
+    line-height: 1.52;
+    color: #3B4656;
+    margin-bottom: 0;
+  }
+
+  /* ================= TOPIC BLOCKS ================= */
+  .topic-card {
+    margin-bottom: 8pt;
+    padding-bottom: 6.5pt;
+    border-bottom: 0.6pt solid #EAE6DF;
+  }
+
+  .topic-card:last-of-type {
+    border-bottom: none;
+    margin-bottom: 7pt;
+  }
+
+  .topic-header {
+    display: flex;
+    align-items: center;
+    gap: 7pt;
+    margin-bottom: 4.5pt;
+  }
+
+  .topic-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 18pt;
+    height: 18pt;
+    border-radius: 50%;
+    background: #1B365D;
+    color: #FFFFFF;
+    font-family: 'Noto Sans Telugu', sans-serif;
+    font-size: 8pt;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  .ca-theme .topic-num { background: #B83A3A; }
+  .au-theme .topic-num { background: #2E6F6B; }
+  .eu-theme .topic-num { background: #C85A32; }
+
+  .topic-title {
+    font-family: 'Noto Serif Telugu', 'Noto Sans Telugu', serif;
+    font-size: 11.8pt;
+    font-weight: 700;
+    color: #1B365D;
+  }
+
+  .topic-list {
+    margin-left: 15pt;
+    margin-top: 3pt;
+    margin-bottom: 3pt;
+  }
+
+  .topic-list li {
+    margin-bottom: 3pt;
+    padding-left: 2pt;
+  }
+
+  .topic-list li::marker {
+    color: #C85A32;
+  }
+
+  /* ================= CALLOUT BOXES ================= */
+  .callout {
+    background: #F4F7FA;
+    border: 0.8pt solid #D5E0EC;
+    border-left: 3.5pt solid #2E6F6B;
+    border-radius: 5pt;
+    padding: 9pt 12pt;
+    margin-top: 7pt;
+    margin-bottom: 9pt;
+  }
+
+  .callout.warm {
+    background: #FDF7F2;
+    border-color: #F0D9C8;
+    border-left-color: #C85A32;
+  }
+
+  .callout-title {
+    font-size: 8.4pt;
+    font-weight: 700;
+    color: #2E6F6B;
+    margin-bottom: 4pt;
+  }
+
+  .callout.warm .callout-title {
+    color: #B64924;
+  }
+
+  .callout p {
+    font-size: 8.7pt;
+    line-height: 1.5;
+    margin-bottom: 0;
+    color: #2D3748;
+  }
+
+  /* ================= TABLE OF CONTENTS ================= */
+  .toc-box {
+    background: #FAF8F5;
+    border: 1pt solid #E5E0D8;
+    border-radius: 7pt;
+    padding: 13pt 16pt;
+    margin-top: 10pt;
+    margin-bottom: 12pt;
+  }
+
+  .toc-heading {
+    font-family: 'Noto Serif Telugu', 'Noto Sans Telugu', serif;
+    font-size: 12.5pt;
+    font-weight: 700;
+    color: #1B365D;
+    margin-bottom: 9pt;
+    padding-bottom: 5pt;
+    border-bottom: 1pt solid #E2DFD9;
+  }
+
+  .toc-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    padding: 4.5pt 0;
+    border-bottom: 0.5pt dotted #D4CFC7;
+    gap: 8pt;
+  }
+
+  .toc-row:last-child {
+    border-bottom: none;
+  }
+
+  .toc-left {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 6pt;
+  }
+
+  .toc-sec {
+    font-size: 7.8pt;
+    font-weight: 700;
+    color: #C85A32;
+    min-width: 50pt;
+  }
+
+  .toc-name {
+    font-weight: 700;
+    color: #1B365D;
+    font-size: 9.2pt;
+  }
+
+  .toc-desc {
+    font-size: 8.2pt;
+    color: #5A6577;
+    margin-left: 3pt;
+  }
+
+  .toc-page {
+    font-family: 'Noto Sans Telugu', sans-serif;
+    font-weight: 700;
+    color: #1B365D;
+    font-size: 9.2pt;
+    padding-left: 10pt;
+    flex-shrink: 0;
+  }
+
+  /* ================= TWO-COLUMN GRID FOR EU SUBREGIONS ================= */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10pt;
+    margin-top: 6pt;
+    margin-bottom: 10pt;
+  }
+
+  .mini-card {
+    background: #FAF8F5;
+    border: 0.8pt solid #E4DFD7;
+    border-radius: 5pt;
+    padding: 9pt 11pt;
+  }
+
+  .mini-card h4 {
+    font-family: 'Noto Serif Telugu', 'Noto Sans Telugu', serif;
+    font-size: 9.8pt;
+    color: #1B365D;
+    margin-bottom: 4pt;
+  }
+
+  .mini-card p {
+    font-size: 8.4pt;
+    line-height: 1.48;
+    margin-bottom: 0;
+    color: #343E4D;
+  }
+
+  /* ================= COMPARISON TABLE ================= */
+  table.compare-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 7.8pt;
+    line-height: 1.38;
+    margin-top: 7pt;
+    margin-bottom: 9pt;
+  }
+
+  table.compare-table th {
+    background: #1B365D;
+    color: #FFFFFF;
+    font-weight: 700;
+    text-align: left;
+    padding: 5.5pt 6pt;
+    border: 0.6pt solid #1B365D;
+    font-size: 8.0pt;
+  }
+
+  table.compare-table th:first-child {
+    width: 14%;
+    background: #142947;
+  }
+
+  table.compare-table td {
+    padding: 5pt 6pt;
+    border: 0.6pt solid #DDD8D0;
+    vertical-align: top;
+    color: #2A323D;
+  }
+
+  table.compare-table tr:nth-child(even) td {
+    background: #FAF8F5;
+  }
+
+  table.compare-table td:first-child {
+    font-weight: 700;
+    color: #1B365D;
+    background: #F2F5F9;
+  }
+
+  /* ================= QUIZ STYLING ================= */
+  .quiz-intro-bar {
+    background: #FAF8F5;
+    border: 1pt solid #E5E0D8;
+    border-left: 4pt solid #C85A32;
+    border-radius: 5pt;
+    padding: 9pt 13pt;
+    margin-bottom: 10pt;
+  }
+
+  .quiz-q {
+    margin-bottom: 7pt;
+    padding: 7pt 9.5pt;
+    border: 0.7pt solid #E4DFD7;
+    border-radius: 5pt;
+    background: #FFFFFF;
+  }
+
+  .quiz-q-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4pt;
+    gap: 6pt;
+  }
+
+  .quiz-q-num {
+    font-family: 'Noto Serif Telugu', 'Noto Sans Telugu', serif;
+    font-size: 10pt;
+    font-weight: 700;
+    color: #1B365D;
+  }
+
+  .quiz-q-tag {
+    font-size: 7.4pt;
+    font-weight: 600;
+    color: #2E6F6B;
+    background: #EAF3F2;
+    padding: 2pt 6pt;
+    border-radius: 3pt;
+    white-space: nowrap;
+  }
+
+  .quiz-q-stem {
+    font-size: 8.7pt;
+    font-weight: 700;
+    color: #1F2630;
+    margin-bottom: 4pt;
+  }
+
+  .quiz-options {
+    list-style: none;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .quiz-options li {
+    display: flex;
+    align-items: flex-start;
+    gap: 6pt;
+    font-size: 8.1pt;
+    line-height: 1.38;
+    margin-bottom: 2.2pt;
+    color: #2E3744;
+  }
+
+  .opt-letter {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 13pt;
+    height: 13pt;
+    border-radius: 50%;
+    border: 0.9pt solid #8A99AE;
+    color: #1B365D;
+    font-family: 'Inter', 'Noto Sans', sans-serif;
+    font-size: 7.4pt;
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 1pt;
+  }
+
+  /* ================= ANSWER KEY ================= */
+  .answer-item {
+    display: flex;
+    gap: 9pt;
+    padding: 4.5pt 8pt;
+    border-bottom: 0.5pt solid #E6E2DA;
+    align-items: flex-start;
+  }
+
+  .answer-item:nth-child(odd) {
+    background: #FAF8F5;
+    border-radius: 4pt;
+  }
+
+  .ans-badge {
+    min-width: 48pt;
+    text-align: center;
+    background: #1B365D;
+    color: #FFFFFF;
+    font-family: 'Noto Sans Telugu', sans-serif;
+    font-weight: 700;
+    font-size: 8.2pt;
+    padding: 3.5pt 6pt;
+    border-radius: 4pt;
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+
+  .ans-badge span {
+    color: #F2B880;
+    font-family: 'Inter', 'Noto Sans', sans-serif;
+  }
+
+  .ans-body {
+    font-size: 8.1pt;
+    line-height: 1.38;
+    color: #2A323D;
+  }
+
+  .ans-title {
+    font-weight: 700;
+    color: #1B365D;
+    margin-bottom: 2pt;
+  }
+
+  .closing-box {
+    margin-top: 9pt;
+    background: linear-gradient(135deg, #1B365D 0%, #244A70 100%);
+    color: #FFFFFF;
+    border-radius: 6pt;
+    padding: 10pt 14pt;
+  }
+
+  .closing-box h3 {
+    font-size: 11.5pt;
+    color: #F2B880;
+    margin-bottom: 4pt;
+  }
+
+  .closing-box p {
+    font-size: 8.7pt;
+    line-height: 1.5;
+    color: rgba(255,255,255,0.92);
+    margin-bottom: 0;
+  }
+
+  /* ================= WELCOME PRINCIPLES GRID ================= */
+  .principles-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 9pt;
+    margin-top: 9pt;
+    margin-bottom: 9pt;
+  }
+
+  .principle-card {
+    background: #F4F7FA;
+    border: 0.7pt solid #D9E2EC;
+    border-radius: 5pt;
+    padding: 8.5pt 9.5pt;
+  }
+
+  .principle-card h4 {
+    font-family: 'Noto Serif Telugu', 'Noto Sans Telugu', serif;
+    font-size: 9.5pt;
+    color: #1B365D;
+    margin-bottom: 3pt;
+  }
+
+  .principle-card p {
+    font-size: 8.2pt;
+    line-height: 1.46;
+    color: #3B4656;
+    margin-bottom: 0;
+  }
+
+body { font-size: 8.6pt; line-height: 1.50; }
+</style>
+</head>
+<body>
+
+<!-- ==================== PAGE 1: COVER ==================== -->
+<div class="cover">
+  <div class="cover-accent-bar"></div>
+  <svg class="cover-bg-shape" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="100" cy="100" r="92" stroke="white" stroke-width="2"/>
+    <circle cx="100" cy="100" r="68" stroke="white" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <circle cx="100" cy="100" r="42" stroke="white" stroke-width="1.5"/>
+    <line x1="100" y1="4" x2="100" y2="196" stroke="white" stroke-width="1.2"/>
+    <line x1="4" y1="100" x2="196" y2="100" stroke="white" stroke-width="1.2"/>
+    <polygon points="100,18 112,88 182,100 112,112 100,182 88,112 18,100 88,88" fill="white" fill-opacity="0.35"/>
+  </svg>
+
+  <div class="cover-top">
+    <div class="cover-kicker">కొత్తవారి పరిచయ పుస్తకం</div>
+    <div class="cover-edition">ఆచరణాత్మక సాంస్కృతిక మార్గదర్శి</div>
+  </div>
+
+  <div class="cover-hero">
+    <div class="cover-emblem">
+      <svg width="54" height="54" viewBox="0 0 54 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="27" cy="27" r="25" stroke="#F2B880" stroke-width="1.8"/>
+        <circle cx="27" cy="27" r="18" stroke="rgba(255,255,255,0.35)" stroke-width="1"/>
+        <polygon points="27,7 31,23 47,27 31,31 27,47 23,31 7,27 23,23" fill="#D96B43"/>
+        <circle cx="27" cy="27" r="3.5" fill="#FFFFFF"/>
+      </svg>
+    </div>
+
+    <h1 class="cover-title">కొత్త ఇంటికి స్వాగతం</h1>
+    <p class="cover-subtitle">నాలుగు ప్రధాన గమ్యస్థానాలలో రోజువారీ జీవితం, సామాజిక నియమాలు మరియు సమాజ మర్యాదలకు అలవాటు పడేందుకు కొత్తవారి కోసం ఆచరణాత్మక మార్గదర్శి.</p>
+
+    <div class="cover-regions">
+      <div class="cover-region-pill">
+        <div class="cover-region-code">ఉత్తర అమెరికా</div>
+        <div class="cover-region-name">అమెరికా (US)</div>
+      </div>
+      <div class="cover-region-pill">
+        <div class="cover-region-code">ఉత్తర అమెరికా</div>
+        <div class="cover-region-name">కెనడా</div>
+      </div>
+      <div class="cover-region-pill">
+        <div class="cover-region-code">ఓషియానియా</div>
+        <div class="cover-region-name">ఆస్ట్రేలియా</div>
+      </div>
+      <div class="cover-region-pill">
+        <div class="cover-region-code">27 సభ్య దేశాలు</div>
+        <div class="cover-region-name">యూరోపియన్ యూనియన్</div>
+      </div>
+    </div>
+
+    <div class="cover-topics-box">
+      <div class="cover-topics-label">ఈ పుస్తకంలో ఏమున్నాయి</div>
+      <div class="cover-topics-list">ప్రతి గమ్యస్థానానికి <strong>ఐదు రోజువారీ అంశాలు</strong>: స్థానిక ఆచారాలు · సాంస్కృతిక సంప్రదాయాలు · మర్యాదలు · వరుసలో నిలబడటం (క్యూ) · ఇతరుల పట్ల సౌజన్యం — అదనంగా <strong>ఒక్క చూపులో పోలిక పట్టిక</strong> మరియు వివరణాత్మక జవాబులతో <strong>10-ప్రశ్నల జ్ఞాన పరీక్ష (క్విజ్)</strong>.</div>
+    </div>
+  </div>
+
+  <div class="cover-footer">
+    <div class="cover-footer-note">కొత్త నివాసితులు, అంతర్జాతీయ విద్యార్థులు, ఉద్యోగరీత్యా మారిన నిపుణులు మరియు కొత్త సమాజంలో స్థిరపడుతున్న కుటుంబాల కోసం సులభమైన, ఆత్మీయమైన తెలుగులో రూపొందించబడింది.</div>
+    <div class="cover-badge">10-ప్రశ్నల క్విజ్ సహితం</div>
+  </div>
+</div>
+
+<!-- ==================== PAGE 2: WELCOME & TABLE OF CONTENTS ==================== -->
+<div class="page-break" id="sec_welcome">
+  <div class="section-eyebrow">పరిచయం</div>
+  <h1 class="page-title">మీ కొత్త ఇంటికి హృదయపూర్వక స్వాగతం</h1>
+  <p class="lead-text">కొత్త దేశానికి మారడం ఉత్సాహభరితంగా, విలువైనదిగా మరియు కొన్నిసార్లు ఆశ్చర్యకరంగా ఉంటుంది. స్థానిక భాష తెలిసినా కూడా, రోజువారీ అలవాట్లు—ప్రజలు ఒకరినొకరు ఎలా పలకరించుకుంటారు, కేఫ్‌లో క్యూ ఎలా ఏర్పడుతుంది, వెయిటర్‌కు టిప్ ఇవ్వాలా వద్దా, లేదా రైలులో ఎంత దూరం పాటించాలి—అలిఖిత నియమాలలా అనిపించవచ్చు. మీరు ఆత్మవిశ్వాసంతో, సులభంగా దైనందిన జీవితాన్ని సాగించేందుకు ఆ అలిఖిత నియమాలను ఈ పుస్తకం స్పష్టం చేస్తుంది.</p>
+
+  <div class="principles-grid">
+    <div class="principle-card">
+      <h4>సాధారణ ధోరణులు, మూసధోరణులు కావు</h4>
+      <p>ఏ దేశానికీ ఒకే వ్యక్తిత్వం ఉండదు. పెద్ద నగరాలు, చిన్న పట్టణాలు, తరాలు మరియు కుటుంబాల మధ్య తేడాలు ఉంటాయి. దీనిని కఠినమైన నియమావళిగా కాకుండా, ఉపయోగకరమైన ప్రాథమిక మార్గదర్శిగా భావించండి.</p>
+    </div>
+    <div class="principle-card">
+      <h4>గమనించండి & మర్యాదగా అడగండి</h4>
+      <p>సందేహం ఉన్నప్పుడు చుట్టుపక్కల స్థానికులు ఏమి చేస్తున్నారో చూడండి—లేదా సున్నితంగా అడగండి. నిజమైన ఆసక్తితో అడిగే కొత్తవారికి స్థానిక అలవాట్లను వివరించడానికి చాలామంది సంతోషిస్తారు.</p>
+    </div>
+    <div class="principle-card">
+      <h4>ఆత్మీయత ఎంతో తోడ్పడుతుంది</h4>
+      <p>చిన్నచిన్న పొరపాట్లు అందరికీ జరుగుతాయి. మర్యాదపూర్వక చిరునవ్వు, సరళమైన "ధన్యవాదాలు" మరియు ఉమ్మడి స్థలాల పట్ల గౌరవం ఈ పుస్తకంలోని ప్రతి దేశంలోనూ ప్రశంసించబడతాయి.</p>
+    </div>
+  </div>
+
+  <div class="toc-box">
+    <div class="toc-heading">విషయ సూచిక</div>
+    <div class="toc-row">
+      <div class="toc-left">
+        <span class="toc-sec">స్వాగతం</span>
+        <span class="toc-name">ఈ మార్గదర్శిని ఎలా ఉపయోగించాలి</span>
+        <span class="toc-desc">— మౌలిక సూత్రాలు & ప్రాంతీయ వైవిధ్యం</span>
+      </div>
+      <span class="toc-page">2</span>
+    </div>
+    <div class="toc-row">
+      <div class="toc-left">
+        <span class="toc-sec">భాగం 1</span>
+        <span class="toc-name">అమెరికా (యునైటెడ్ స్టేట్స్)</span>
+        <span class="toc-desc">— ఆచారాలు, సంప్రదాయాలు, మర్యాదలు, క్యూ & సౌజన్యం</span>
+      </div>
+      <span class="toc-page">3</span>
+    </div>
+    <div class="toc-row">
+      <div class="toc-left">
+        <span class="toc-sec">భాగం 2</span>
+        <span class="toc-name">కెనడా</span>
+        <span class="toc-desc">— ఆచారాలు, సంప్రదాయాలు, మర్యాదలు, క్యూ & సౌజన్యం</span>
+      </div>
+      <span class="toc-page">5</span>
+    </div>
+    <div class="toc-row">
+      <div class="toc-left">
+        <span class="toc-sec">భాగం 3</span>
+        <span class="toc-name">ఆస్ట్రేలియా</span>
+        <span class="toc-desc">— ఆచారాలు, సంప్రదాయాలు, మర్యాదలు, క్యూ & సౌజన్యం</span>
+      </div>
+      <span class="toc-page">7</span>
+    </div>
+    <div class="toc-row">
+      <div class="toc-left">
+        <span class="toc-sec">భాగం 4</span>
+        <span class="toc-name">యూరోపియన్ యూనియన్</span>
+        <span class="toc-desc">— ఉమ్మడి నియమాలు & 27 దేశాల్లో ప్రధాన ప్రాంతీయ తేడాలు</span>
+      </div>
+      <span class="toc-page">9</span>
+    </div>
+    <div class="toc-row">
+      <div class="toc-left">
+        <span class="toc-sec">సూచన</span>
+        <span class="toc-name">ఒక్క చూపులో ప్రాంతీయ పోలిక</span>
+        <span class="toc-desc">— నాలుగు గమ్యస్థానాల పక్కపక్కనే సారాంశం</span>
+      </div>
+      <span class="toc-page">12</span>
+    </div>
+    <div class="toc-row">
+      <div class="toc-left">
+        <span class="toc-sec">క్విజ్</span>
+        <span class="toc-name">కొత్తవారి జ్ఞాన పరీక్ష</span>
+        <span class="toc-desc">— 10 బహుళ-ఎంపిక ప్రశ్నలు (ప్రతిదానికి 5 ఎంపికలు, A–E)</span>
+      </div>
+      <span class="toc-page">13</span>
+    </div>
+    <div class="toc-row">
+      <div class="toc-left">
+        <span class="toc-sec">జవాబులు</span>
+        <span class="toc-name">జవాబుల పట్టిక & వివరణలు</span>
+        <span class="toc-desc">— మీ స్కోరును సరిచూసుకోండి & ముఖ్యాంశాలను సమీక్షించండి</span>
+      </div>
+      <span class="toc-page">16</span>
+    </div>
+  </div>
+
+  <div class="callout warm avoid-break">
+    <div class="callout-title">ప్రతి గమ్యస్థాన విభాగం ఎలా రూపొందించబడింది</div>
+    <p>ప్రతి గమ్యస్థాన అధ్యాయం ఒకే ఐదు-భాగాల నిర్మాణాన్ని అనుసరిస్తుంది—<strong>1. స్థానిక ఆచారాలు</strong>, <strong>2. సాంస్కృతిక సంప్రదాయాలు</strong>, <strong>3. మర్యాదలు</strong>, <strong>4. వరుసలో నిలబడటం (క్యూ)</strong>, మరియు <strong>5. ఇతరుల పట్ల సౌజన్యం</strong>—దీనివల్ల మీరు మీ గమ్యస్థానాన్ని వరుసగా చదవచ్చు లేదా పేజీ 12 లోని పోలిక పట్టికతో వివిధ అలవాట్లను పక్కపక్కనే పోల్చుకోవచ్చు.</p>
+  </div>
+</div>
+
+<!-- ==================== PART: US ==================== -->
+<div class="page-break" id="sec_us">
+  <div class="region-banner us">
+    <div class="region-banner-top">
+      <h1>అమెరికా (యునైటెడ్ స్టేట్స్)</h1>
+      <span class="region-tag">గమ్యస్థానం 01</span>
+    </div>
+    <p class="region-intro">అమెరికా యాభై రాష్ట్రాలలో విస్తరించి ఉంది, ఇందులో విస్తృత ప్రాంతీయ వైవిధ్యం ఉంది—వేగవంతమైన ఈశాన్య నగరాల నుండి దక్షిణాది ఆత్మీయ ఆతిథ్యం, మధ్య-పశ్చిమ ప్రాంత స్నేహపూర్వక పట్టణాలు మరియు పశ్చిమ తీర ప్రశాంత సమాజాల వరకు. ప్రాంతాలకు అతీతంగా, రోజువారీ జీవితం సాధారణంగా స్నేహభావం, వ్యక్తిగత చొరవ, ఆచరణాత్మక సామర్థ్యం మరియు స్పష్టమైన వ్యక్తిగత సరిహద్దులకు విలువ ఇస్తుంది.</p>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">1</span>
+      <h2 class="topic-title">స్థానిక ఆచారాలు</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>టిప్ మరియు అమ్మకపు పన్ను (సేల్స్ ట్యాక్స్):</strong> మెనూ మరియు షెల్ఫ్ ధరలలో సాధారణంగా స్థానిక సేల్స్ ట్యాక్స్ <em>ఉండదు</em>; అది కౌంటర్‌లో బిల్లు చేసేటప్పుడు కలుపుతారు. కూర్చుని తినే రెస్టారెంట్లలో పన్నుకు ముందు బిల్లుపై <strong>15%–20%</strong> టిప్ ఇవ్వడం సాధారణం, ఎందుకంటే చాలా మంది వెయిటర్లు తమ ఆదాయంలో ఎక్కువ భాగం టిప్‌లపై ఆధారపడతారు. బార్టెండర్లు, హెయిర్‌డ్రెస్సర్లు, రైడ్‌షేర్ డ్రైవర్లు మరియు ఫుడ్ డెలివరీకి కూడా టిప్ ఇవ్వడం ఆచారం—అయితే కౌంటర్-సర్వీస్ టిప్ స్క్రీన్లు ఐచ్ఛికం.</li>
+      <li><strong>రోజువారీ చిన్న సంభాషణలు (స్మాల్ టాక్):</strong> లిఫ్టులు, కిరాణా క్యూలు లేదా పార్కులలో అపరిచితులతో సంక్షిప్త, స్నేహపూర్వక సంభాషణలు సాధారణం, ముఖ్యంగా రద్దీ సమయాల వెలుపల. వాతావరణం, స్థానిక క్రీడలు మరియు వారాంతపు ప్రణాళికలు సురక్షిత అంశాలు; కొత్త పరిచయస్తులతో ఆదాయం, రాజకీయాలు మరియు వయస్సు గురించి మాట్లాడటం సాధారణంగా నివారించబడుతుంది.</li>
+      <li><strong>ఇంటికి అతిథిగా వెళ్ళడం:</strong> రాత్రి భోజనానికి ఆహ్వానించబడినప్పుడు ఆతిథ్యమిచ్చేవారి కోసం చిన్న బహుమతి (వైన్, పూలు లేదా స్వీట్లు వంటివి) తీసుకెళ్లండి. ఇంట్లో చెప్పుల అలవాటు కుటుంబాన్ని బట్టి మారుతుంది: కొందరు తలుపు వద్దే చెప్పులు విప్పుతారు, కొందరు వేసుకునే ఉంటారు—కాబట్టి ప్రవేశద్వారం వద్ద గమనించండి లేదా "నేను చెప్పులు విప్పాలా?" అని అడగండి.</li>
+      <li><strong>భోజనం మరియు మిగిలిన ఆహారం:</strong> రెస్టారెంట్లలో వడ్డించే పరిమాణం తరచుగా పెద్దదిగా ఉంటుంది, మరియు మిగిలిన ఆహారాన్ని ఇంటికి తీసుకెళ్లడానికి "టు-గో బాక్స్" అడగడం పూర్తిగా సాధారణం, పైగా ఆహార వృథాను నివారించడానికి ప్రోత్సహించబడుతుంది.</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">2</span>
+      <h2 class="topic-title">సాంస్కృతిక సంప్రదాయాలు</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>ప్రధాన జాతీయ సెలవులు:</strong> <strong>థ్యాంక్స్‌గివింగ్</strong> (నవంబర్ నాల్గవ గురువారం) కృతజ్ఞత మరియు కుటుంబ లేదా స్నేహితుల ("ఫ్రెండ్స్‌గివింగ్") విందులపై కేంద్రీకృతమై ఉంటుంది. <strong>స్వాతంత్ర్య దినోత్సవం (జూలై 4)</strong> పరేడ్లు, బార్బెక్యూలు మరియు బాణసంచాతో జరుపుకుంటారు. <strong>మెమోరియల్ డే</strong> (మే చివరలో) మరియు <strong>లేబర్ డే</strong> (సెప్టెంబర్ ప్రారంభంలో) వేసవి అనధికారిక ఆరంభం మరియు ముగింపును సూచిస్తాయి.</li>
+      <li><strong>సీజనల్ సమాజ జీవితం:</strong> <strong>హాలోవీన్</strong> (అక్టోబర్ 31) రోజున వేషధారణ చేసుకున్న పిల్లలు పోర్చ్ లైట్లు వెలుగుతున్న ఇళ్లకు "ట్రిక్-ఆర్-ట్రీట్" కోసం వెళ్తారు. డిసెంబర్‌లో క్రిస్మస్, హనుక్కా, క్వాంజా మరియు న్యూ ఇయర్ వేడుకలు కలిసి ఉంటాయి; ఎవరికైనా "హ్యాపీ హాలిడేస్" అని చెప్పడం అందరినీ కలుపుకునే సురక్షిత శుభాకాంక్ష.</li>
+      <li><strong>క్రీడలు, పాట్‌లక్ మరియు స్వచ్ఛంద సేవ:</strong> హైస్కూల్, కాలేజీ మరియు ప్రొఫెషనల్ క్రీడలు పొరుగువారిని ఒకటి చేస్తాయి. అనధికారిక "పాట్‌లక్" విందులలో ప్రతి అతిథి అందరితో పంచుకోవడానికి ఒక వంటకం తెస్తారు. పాఠశాలలు, స్థానిక స్వచ్ఛంద సంస్థలు లేదా కాలనీ బృందాలలో స్వచ్ఛంద సేవ చేయడం కొత్తవారు స్నేహాలు పెంచుకోవడానికి గొప్ప మార్గం.</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">3</span>
+      <h2 class="topic-title">మర్యాదలు</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>పలకరింపుగా "How are you?":</strong> క్యాషియర్ లేదా సహోద్యోగి "How are you?" లేదా "How's it going?" అన్నప్పుడు అది సాధారణంగా "హలో" లాంటి పలకరింపు మాత్రమే. సుదీర్ఘ వ్యక్తిగత వివరాల కంటే సంక్షిప్త, ఉత్సాహభరిత జవాబు—"Good, thanks! How about you?"—ఆశించబడుతుంది.</li>
+      <li><strong>మొదటి పేరు మరియు పరిచయాలు:</strong> అమెరికన్లు చాలా త్వరగా మొదటి పేరుతో పిలవడం ప్రారంభిస్తారు, చాలా కార్యాలయాలలో కూడా. వృత్తిపరమైన పరిచయంలో దృఢమైన కరచాలనం మరియు సహజమైన (తదేకంగా చూడకుండా) కంటి చూపు ఉంచండి; స్నేహితులు తరచుగా చిన్న ఆలింగనంతో పలకరించుకుంటారు.</li>
+      <li><strong>సమయపాలన మరియు RSVP:</strong> పని, డాక్టర్ అపాయింట్‌మెంట్లు మరియు డిన్నర్ రిజర్వేషన్లకు సమయానికి చేరుకోవాలి. అనధికారిక హౌస్ పార్టీలకు 10–15 నిమిషాలు ఆలస్యంగా వెళ్లడం ఫర్వాలేదు. "RSVP" ఆహ్వానాలకు తప్పకుండా సమాధానం ఇవ్వండి, తద్వారా ఆతిథ్యమిచ్చేవారు భోజనం మరియు సీటింగ్ ఏర్పాట్లు చేయగలరు.</li>
+      <li><strong>నేరుగా అయినా సానుకూల సంభాషణ:</strong> అభిప్రాయాలను తరచుగా సానుకూల పదాలతో మృదువుగా చెబుతారు ("ఇది మంచి ఆరంభం; ఒక చిన్న మార్పు..."). తరచుగా "ప్లీజ్", "థాంక్యూ" మరియు "ఎక్స్‌క్యూజ్ మీ" అనడం మౌలిక మర్యాదగా భావిస్తారు.</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">4</span>
+      <h2 class="topic-title">వరుసలో నిలబడటం (క్యూ)</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>కఠినమైన 'ముందు వచ్చిన వారికి ముందు' నియమం:</strong> కాఫీ షాప్, DMV ఆఫీసు, సూపర్‌మార్కెట్ లేదా థీమ్ పార్క్—ఎక్కడైనా అమెరికన్లు క్యూ క్రమాన్ని చాలా తీవ్రంగా పరిగణిస్తారు. మధ్యలో దూరడం ("లైన్ జంపింగ్") చాలా అమర్యాదగా భావించబడుతుంది మరియు నేరుగా అభ్యంతరం ఎదురుకావచ్చు.</li>
+      <li><strong>ఒకే వరుస vs. ప్రధాన ఫీడర్ క్యూ:</strong> అనేక బ్యాంకులు, ఎయిర్‌పోర్ట్ చెక్-ఇన్లు మరియు పెద్ద దుకాణాలలో అనేక కౌంటర్లకు దారితీసే ఒకే వంపుతిరిగిన క్యూ ఉంటుంది. ఖాళీగా ఉన్న కౌంటర్ వద్దకు వెళ్లే ముందు నేలపై గుర్తులు లేదా తాడు అడ్డంకులను గమనించండి.</li>
+      <li><strong>సౌకర్యవంతమైన దూరం:</strong> మీ ముందున్న వ్యక్తి వెనుక దాదాపు ఒక చేయి దూరం (2–3 అడుగులు / 60–90 సెం.మీ.) ఉంచండి—ముఖ్యంగా గోప్యత అవసరమైన ATMలు, ఫార్మసీలు మరియు చెక్అవుట్ కీప్యాడ్‌ల వద్ద.</li>
+      <li><strong>స్థానం ఉంచడం:</strong> మర్చిపోయిన వస్తువును తెచ్చుకోవడానికి వెళ్లినప్పుడు ఒక వ్యక్తి కోసం స్నేహితుడిని స్థానం ఉంచమని అడగడం సాధారణంగా అంగీకరించబడుతుంది, కానీ పొడవైన క్యూ ముందున్న ఒక్కరి దగ్గర పెద్ద బృందం వచ్చి చేరడం ఇష్టపడరు.</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">5</span>
+      <h2 class="topic-title">ఇతరుల పట్ల సౌజన్యం</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>తలుపు పట్టుకోవడం మరియు దారి ఇవ్వడం:</strong> తలుపు దాటుతున్నప్పుడు వెనుక చూడండి మరియు ఎవరైనా కొన్ని అడుగుల దూరంలో ఉంటే తలుపును కాసేపు పట్టుకోండి. ఎస్కలేటర్లు మరియు ఫుట్‌పాత్‌లపై <strong>కుడివైపు నిలబడండి లేదా నడవండి</strong> మరియు ఎడమవైపు నుండి దాటి వెళ్ళండి.</li>
+      <li><strong>ప్రజా రవాణా మర్యాద:</strong> రైలు లేదా బస్సు తలుపుల పక్కన నిలబడి, దిగే ప్రయాణికులు ముందుగా బయటకు వెళ్లేలా చూడండి. వృద్ధులు, గర్భిణులు మరియు దివ్యాంగులకు ప్రాధాన్యత సీట్లు ఇవ్వండి. ఫోన్ కాల్స్ సంక్షిప్తంగా ఉంచండి మరియు సంగీతం లేదా వీడియోల కోసం హెడ్‌ఫోన్లు వాడండి.</li>
+      <li><strong>డ్రైవింగ్ మరియు పాదచారుల గౌరవం:</strong> గుర్తించిన క్రాస్‌వాక్‌లపై సాధారణంగా పాదచారులకు మొదటి హక్కు ఉంటుంది, మరియు ఎర్ర లైట్లు వెలిగే స్కూల్ బస్సుల వద్ద డ్రైవర్లు పూర్తిగా ఆగాలి. షాపింగ్ తర్వాత షాపింగ్ కార్ట్‌ను పార్కింగ్‌లోని నిర్దేశిత స్థలంలో తిరిగి పెట్టడం ప్రశంసించబడే అలవాటు.</li>
+      <li><strong>మంచి పొరుగువారిగా ఉండటం:</strong> రాత్రిపూట (స్థానిక నియమాల ప్రకారం తరచుగా రాత్రి 10:00 తర్వాత) సంగీతం మరియు మరమ్మత్తు పనులు నిశ్శబ్దంగా ఉంచండి, పెంపుడు జంతువులను నడిపించేటప్పుడు శుభ్రం చేయండి మరియు కొత్త ఇంటికి వచ్చినప్పుడు పక్కంటివారికి మిమ్మల్ని మీరు పరిచయం చేసుకోండి.</li>
+    </ul>
+  </div>
+
+  <div class="callout avoid-break">
+    <div class="callout-title">ప్రాంతీయ వైవిధ్య గమనిక — అమెరికా</div>
+    <p>న్యూయార్క్ లేదా బోస్టన్ వంటి పెద్ద ఈశాన్య నగరాల్లో వేగవంతమైన నడక, త్వరిత లావాదేవీలు మరియు మరింత సూటిగా మాట్లాడే ధోరణిని ఆశించండి. దక్షిణ మరియు మధ్య-పశ్చిమ ప్రాంతాలలో సంభాషణలు మరింత ఆత్మీయంగా, నెమ్మదిగా సాగుతాయి మరియు గౌరవసూచకంగా "ma'am" లేదా "sir" ఎక్కువగా వినిపిస్తాయి. పశ్చిమ తీరంలో కార్యాలయ దుస్తులు మరియు సామాజిక పరిచయాలు గణనీయంగా అనధికారికంగా ఉంటాయి.</p>
+  </div>
+
+  <div class="callout warm avoid-break">
+    <div class="callout-title">అమెరికా కొత్తవారికి త్వరిత సూచన</div>
+    <p>ఎవరైనా వెంటనే తేదీ నిర్ణయించకుండా "ఎప్పుడైనా కలిసి కాఫీ తాగుదాం!" అంటే ఆశ్చర్యపోకండి. అది ఆత్మీయ సద్భావనకు చిహ్నం—మీరు నిజంగా కలవాలనుకుంటే, కొన్ని రోజుల తర్వాత ఒక నిర్దిష్ట రోజు మరియు సమయాన్ని సూచిస్తూ సందేశం పంపండి.</p>
+  </div>
+</div>
+
+<!-- ==================== PART: CA ==================== -->
+<div class="page-break ca-theme" id="sec_ca">
+  <div class="region-banner ca">
+    <div class="region-banner-top">
+      <h1>కెనడా</h1>
+      <span class="region-tag">గమ్యస్థానం 02</span>
+    </div>
+    <p class="region-intro">కెనడా అధికారికంగా ద్విభాషా దేశం (ఇంగ్లీష్ మరియు ఫ్రెంచ్) మరియు గర్వంగా బహుళ సాంస్కృతిక దేశం, టొరంటో, వాంకోవర్, మాంట్రియల్ మరియు కాల్గరీ వంటి నగరాల్లో పెద్ద వలస సమాజాలు ఉన్నాయి. రోజువారీ కెనడియన్ సంస్కృతి వినయం, ఏకాభిప్రాయం, ఇతరుల పట్ల ప్రశాంతమైన శ్రద్ధ మరియు ఉమ్మడి ప్రజా స్థలాల పట్ల గర్వానికి ప్రాధాన్యం ఇస్తుంది.</p>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">1</span>
+      <h2 class="topic-title">స్థానిక ఆచారాలు</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>ఇంట్లో చెప్పులు విప్పడం:</strong> కెనడాలోని దాదాపు ప్రతి ప్రైవేట్ ఇంటి ప్రవేశద్వారం వద్దే బూట్లు/చెప్పులు విప్పడం సార్వత్రిక ఆచారం—వర్షం, మంచు మరియు శీతాకాలపు ఉప్పు కారణంగా, అలాగే ఇంటి నేల పట్ల గౌరవంగా. చాలా మంది ఆతిథ్యమిచ్చేవారు ఇంట్లో వేసుకోవడానికి శుభ్రమైన స్లిప్పర్లు లేదా సాక్స్ అందిస్తారు.</li>
+      <li><strong>టిప్ మరియు పన్ను:</strong> అమెరికా మాదిరిగానే ప్రాంతీయ మరియు ఫెడరల్ సేల్స్ ట్యాక్స్ (GST/HST/PST) ధర ట్యాగ్‌లో కాకుండా చెక్అవుట్ వద్ద కలుపుతారు. కూర్చుని తినే రెస్టారెంట్లు, బార్లు, సెలూన్లు మరియు డెలివరీ సేవలలో <strong>15%–20%</strong> టిప్ ఇవ్వడం సాధారణం.</li>
+      <li><strong>ద్విభాషా అవగాహన (క్వెబెక్ మరియు ఇతర ప్రాంతాలు):</strong> క్వెబెక్‌లో—మరియు న్యూ బ్రన్స్విక్, ఒట్టావా, మానిటోబాలోని కొన్ని ప్రాంతాలలో—ఫ్రెంచ్ రోజువారీ జీవితంలో ప్రధానం. మాంట్రియల్ లేదా క్వెబెక్ సిటీలో స్నేహపూర్వక <em>"Bonjour"</em> (బొంజూర్) తో సంభాషణ ప్రారంభించి, అవసరమైతే ఇంగ్లీషుకు మారడం ఎంతో ప్రశంసించబడుతుంది.</li>
+      <li><strong>వాతావరణ సిద్ధత:</strong> కెనడియన్లు వాతావరణం గురించి తరచుగా మాట్లాడతారు—కేవలం సాధారణ కబుర్లుగా కాకుండా ఆచరణాత్మక అనుబంధంగా. శీతాకాలంలో వెచ్చని పొరల దుస్తులు ధరించడం మరియు మీ ఫుట్‌పాత్ లేదా డ్రైవ్‌వే నుండి మంచు తొలగించడం ముఖ్యమైన సమాజ ఆచారాలు.</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">2</span>
+      <h2 class="topic-title">సాంస్కృతిక సంప్రదాయాలు</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>జాతీయ మరియు పౌర సెలవులు:</strong> <strong>కెనడా డే (జూలై 1)</strong> సంగీత కచేరీలు, పిక్నిక్‌లు మరియు బాణసంచాతో జరుపుకుంటారు. <strong>కెనడియన్ థ్యాంక్స్‌గివింగ్</strong> అమెరికా కంటే ముందుగా—<em>అక్టోబర్ రెండవ సోమవారం</em> వస్తుంది. <strong>విక్టోరియా డే</strong> (మే చివరలో) క్యాంపింగ్ సీజన్‌ను ప్రారంభిస్తుంది, మరియు <strong>రిమెంబరెన్స్ డే (నవంబర్ 11)</strong> సైనికులను గౌరవిస్తుంది, చాలామంది ఎర్ర పాపీ పువ్వులు ధరిస్తారు.</li>
+      <li><strong>స్థానిక ఆదివాసీ గుర్తింపు:</strong> బహిరంగ కార్యక్రమాలు, పాఠశాలలు మరియు కార్యాలయాలు తరచుగా ఫస్ట్ నేషన్స్, ఇన్యుయిట్ మరియు మెటిస్ ప్రజల సంప్రదాయ భూములను గుర్తించే <strong>ల్యాండ్ అక్నాలెడ్జ్‌మెంట్</strong> తో ప్రారంభమవుతాయి. <strong>నేషనల్ డే ఫర్ ట్రూత్ అండ్ రికన్సిలియేషన్ (సెప్టెంబర్ 30)</strong>—దీనిని ఆరెంజ్ షర్ట్ డే అని కూడా పిలుస్తారు—అధ్యయనం మరియు ఆత్మపరిశీలనకు అంకితమైన గంభీర దినం.</li>
+      <li><strong>బహుళ సాంస్కృతిక పండుగలు & శీతాకాలపు క్రీడలు:</strong> ప్రధాన నగరాల బహిరంగ కూడళ్లలో లూనార్ న్యూ ఇయర్, దీపావళి, ఈద్, కారిబానా మరియు సెయింట్-జీన్-బాప్టిస్ట్ డే (క్వెబెక్‌లో జూన్ 24) ఉత్సాహంగా జరుపుకుంటారు. ఐస్ హాకీ, స్కేటింగ్ మరియు శీతాకాలపు ఉత్సవాలు ప్రియమైన సంప్రదాయాలు.</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">3</span>
+      <h2 class="topic-title">మర్యాదలు</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>కెనడియన్ "Sorry":</strong> కెనడియన్లు తరచుగా "sorry" అంటారు—కేవలం తప్పు ఒప్పుకోవడానికి కాదు, అభ్యర్థనను మృదువుగా చేయడానికి ("Sorry, నేను కాస్త పక్కనుండి వెళ్లవచ్చా?"), సానుభూతి చూపడానికి లేదా రద్దీ ఫుట్‌పాత్‌లో సామరస్యాన్ని నిలపడానికి. చిరునవ్వుతో ప్రతిస్పందించడం సహజం.</li>
+      <li><strong>వినయం మరియు మితభాషణం:</strong> సంపద, హోదా లేదా విజయాల గురించి గట్టిగా గొప్పలు చెప్పుకోవడం సాధారణంగా నిరుత్సాహపరచబడుతుంది. ప్రశాంతమైన ఆత్మవిశ్వాసం మరియు సహచరులకు గుర్తింపు ఇవ్వడం సామాజిక మరియు కార్యాలయ వాతావరణాలలో గౌరవించబడతాయి.</li>
+      <li><strong>పలకరింపులు:</strong> ఇంగ్లీష్ మాట్లాడే కెనడాలో స్నేహపూర్వక కరచాలనం మరియు మొదటి పేరు వాడకం సాధారణం. క్వెబెక్ మరియు ఫ్రెంచ్ మాట్లాడే వర్గాల్లో స్నేహితులు, కుటుంబ సభ్యులు తరచుగా <em>la bise</em> (రెండు బుగ్గల వద్ద తేలికపాటి ముద్దు) తో పలకరించుకుంటారు, వ్యాపార పరిచయాల్లో కరచాలనం మరియు మర్యాదపూర్వక <em>vous</em> ఉపయోగిస్తారు, <em>tu</em> వాడమని చెప్పే వరకు.</li>
+      <li><strong>సమయపాలన మరియు మర్యాదపూర్వక పరోక్షత:</strong> అపాయింట్‌మెంట్లు మరియు పనికి సమయానికి వెళ్లడం ముఖ్యం. అభిప్రాయాలు తరచుగా నైపుణ్యంగా చెబుతారు; "అది కాస్త కష్టం కావచ్చు" అంటే "కాదు, అది కుదరదు" అని అర్థం కావచ్చు.</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">4</span>
+      <h2 class="topic-title">వరుసలో నిలబడటం (క్యూ)</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>క్రమబద్ధమైన, ఓపికగల క్యూలు:</strong> బస్ స్టాప్‌లు, కాఫీ షాప్‌లు (టిమ్ హార్టన్స్ వంటివి), కిరాణా దుకాణాలు మరియు ట్రాన్సిట్ స్టేషన్లలో తాడులు లేదా అడ్డంకులు లేకపోయినా కెనడియన్లు చక్కటి ఒకే వరుసలో నిలబడతారు.</li>
+      <li><strong>బస్ స్టాప్ మర్యాద:</strong> రద్దీ బస్ స్టాప్‌లలో ప్రయాణికులు బస్సు వచ్చినప్పుడు రోడ్డు అంచున గుమిగూడకుండా, తాము వచ్చిన క్రమంలో ఫుట్‌పాత్ వెంట వరుసలో నిలబడతారు.</li>
+      <li><strong>వ్యక్తిగత స్థలాన్ని గౌరవించడం:</strong> ముందున్న వ్యక్తి వెనుక దాదాపు ఒక చేయి దూరం ఉంచండి. పొరపాటున మరీ దగ్గరగా వెళ్లినా లేదా ఎవరి బ్యాక్‌ప్యాక్‌కైనా తగిలినా, వెంటనే "Excuse me" లేదా "Sorry about that" అంటే పరిస్థితి వెంటనే సర్దుకుంటుంది.</li>
+      <li><strong>సెల్ఫ్-చెక్అవుట్ మరియు కౌంటర్లు:</strong> ముందున్న కస్టమర్ చెల్లింపు పూర్తి చేసి, తమ సంచులు తీసుకునే వరకు కార్డ్ టెర్మినల్ వద్దకు వెళ్లకుండా వేచి ఉండండి.</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">5</span>
+      <h2 class="topic-title">ఇతరుల పట్ల సౌజన్యం</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>బస్సు డ్రైవర్లకు ధన్యవాదాలు చెప్పడం:</strong> బస్సు దిగేటప్పుడు—వెనుక తలుపు నుండి అయినా సరే—డ్రైవర్‌కు ఉత్సాహంగా "Thank you!" అని చెప్పడం వాంకోవర్, ఒట్టావా మరియు హాలిఫాక్స్ సహా అనేక కెనడియన్ నగరాల్లో ఆత్మీయమైన అలవాటు.</li>
+      <li><strong>తలుపు పట్టుకోవడం మరియు ఉమ్మడి దారులు:</strong> వెనుక వచ్చే వారి కోసం తలుపు పట్టుకోవడం దాదాపు సహజం—కొన్నిసార్లు వారు చాలా అడుగులు వెనుక ఉన్నా కూడా! ఎస్కలేటర్లపై <strong>కుడివైపు నిలబడి, ఎడమవైపు నడవండి</strong>. మంచు ఉన్న ఫుట్‌పాత్‌లపై ఒకరి వెనుక ఒకరు నడవడం వల్ల ఎదురుగా వచ్చే పాదచారులు సురక్షితంగా వెళ్లగలరు.</li>
+      <li><strong>ప్రశాంతమైన ప్రజా స్థలాలు:</strong> రైళ్లు, బస్సులు మరియు అపార్ట్‌మెంట్ కారిడార్లలో స్వరం తక్కువగా ఉంచండి. రద్దీ సబ్‌వే లేదా బస్సులలో పెద్ద బ్యాక్‌ప్యాక్‌లను తీసి చేతిలో పట్టుకోండి, తద్వారా కూర్చున్న ప్రయాణికులకు తగలకుండా ఉంటాయి.</li>
+      <li><strong>పర్యావరణ శ్రద్ధ:</strong> చాలా మున్సిపాలిటీలలో రీసైక్లింగ్, కంపోస్ట్ ("గ్రీన్ బిన్") మరియు చెత్త వేరు చేసే స్పష్టమైన నియమాలు ఉన్నాయి. మీ భవనంలోని వేర్వేరు డబ్బాలను సరిగ్గా వాడటం మరియు పార్కులను శుభ్రంగా ఉంచడం మౌలిక పౌర సౌజన్యంగా భావిస్తారు.</li>
+    </ul>
+  </div>
+
+  <div class="callout avoid-break">
+    <div class="callout-title">ప్రాంతీయ వైవిధ్య గమనిక — కెనడా</div>
+    <p>కెనడా ప్రాంతాలకు విభిన్న శైలులు ఉన్నాయి: అట్లాంటిక్ ప్రావిన్సులు (నోవా స్కోటియా, న్యూఫౌండ్‌ల్యాండ్, న్యూ బ్రన్స్విక్, PEI) అత్యంత ఆత్మీయమైన, కబుర్లు చెప్పే పొరుగువారికి ప్రసిద్ధి; క్వెబెక్ ఉత్తర అమెరికా జీవితాన్ని ఫ్రెంచ్-యూరోపియన్ కేఫ్ మరియు పౌర సంస్కృతితో మేళవిస్తుంది; ఒంటారియో మరియు అల్బెర్టా చురుకైన వ్యాపార కేంద్రాలు; బ్రిటిష్ కొలంబియా ప్రకృతి-ప్రేమ మరియు సహజ జీవనశైలికి ప్రాధాన్యం ఇస్తుంది.</p>
+  </div>
+
+  <div class="callout warm avoid-break">
+    <div class="callout-title">కెనడా కొత్తవారికి త్వరిత సూచన</div>
+    <p>కెనడియన్ మర్యాదను తక్షణ గాఢ స్నేహంగా పొరబడకండి—కొత్త స్నేహాలు బలపడటానికి కాస్త సమయం పట్టవచ్చు. స్థానిక కమ్యూనిటీ సెంటర్ తరగతి, వినోద క్రీడా లీగ్ లేదా లైబ్రరీ గ్రూప్‌లో చేరడం పరిచయస్తులను సన్నిహిత మిత్రులుగా మార్చుకోవడానికి సులభమైన మార్గం.</p>
+  </div>
+</div>
+
+<!-- ==================== PART: AU ==================== -->
+<div class="page-break au-theme" id="sec_au">
+  <div class="region-banner au">
+    <div class="region-banner-top">
+      <h1>ఆస్ట్రేలియా</h1>
+      <span class="region-tag">గమ్యస్థానం 03</span>
+    </div>
+    <p class="region-intro">ఆస్ట్రేలియా ఎండతో కూడిన బహిరంగ జీవనశైలి, బలమైన కేఫ్ సంస్కృతి, బహుళ సాంస్కృతిక నగరాలు (సిడ్నీ, మెల్‌బోర్న్, బ్రిస్బేన్ మరియు పెర్త్ వంటివి) మరియు లోతైన సమానత్వ భావన—హోదా లేదా నేపథ్యంతో సంబంధం లేకుండా ప్రతి ఒక్కరికీ సమాన అవకాశం ("fair go") దక్కాలనే నమ్మకం—కోసం ప్రసిద్ధి చెందింది.</p>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">1</span>
+      <h2 class="topic-title">స్థానిక ఆచారాలు</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>తప్పనిసరి టిప్ లేదు & పన్ను కలిపిన ధరలు:</strong> ప్రదర్శించిన ధరలలో ఇప్పటికే GST (వస్తు మరియు సేవా పన్ను) కలిసి ఉంటుంది, కాబట్టి ట్యాగ్‌పై ఉన్న ధరే మీరు చెల్లించాలి. సేవా సిబ్బందికి చట్టబద్ధమైన కనీస వేతనం అందుతుంది కాబట్టి <strong>టిప్ ఆశించబడదు</strong>—అయితే అద్భుతమైన సేవకు బిల్లును రౌండ్-అప్ చేయడం లేదా 10% ఇవ్వడం ఎప్పుడూ ప్రశంసించబడుతుంది. కొన్ని రెస్టారెంట్లు ఆదివారాలు లేదా ప్రభుత్వ సెలవుల్లో 10%–15% అదనపు రుసుము (సర్‌ఛార్జ్) విధిస్తాయని గుర్తుంచుకోండి.</li>
+      <li><strong>"BYO" మరియు బార్బెక్యూలు:</strong> ఇంటి వెనుక బార్బెక్యూ ("బార్బీ") లేదా సాధారణ రెస్టారెంట్ ఆహ్వానాలలో తరచుగా <strong>BYO</strong> ("Bring Your Own" — మీ స్వంతం తెచ్చుకోండి) అని ఉంటుంది, అంటే మీ స్వంత పానీయాలు (మరియు కొన్నిసార్లు పంచుకోవడానికి మాంసం లేదా సలాడ్) తీసుకురండి. మిగిలిన పానీయాలను ఆతిథ్యమిచ్చేవారి వద్ద ఉంచడం మర్యాద.</li>
+      <li><strong>కేఫ్ మరియు పబ్ సంస్కృతి:</strong> ఆస్ట్రేలియాలో విశేషమైన కాఫీ సంస్కృతి ఉంది ("ఫ్లాట్ వైట్" లేదా "లాంగ్ బ్లాక్" రుచి చూడండి); కేఫ్‌లు తరచుగా ఉదయాన్నే (6:30–7:00 AM) తెరిచి మధ్యాహ్నానికి మూసివేస్తాయి. పబ్బులలో స్నేహితులు వంతులవారీగా అందరికీ పానీయాలు కొంటారు ("shouting a round")—ఎవరైనా మీకు పానీయం కొనిస్తే, తర్వాతి రౌండ్ మీరే ఇస్తానని చెప్పండి.</li>
+      <li><strong>ఎండ నుండి రక్షణ మరియు బహిరంగ అలవాట్లు:</strong> అధిక UV స్థాయిల కారణంగా సన్‌స్క్రీన్, సన్‌గ్లాసెస్ మరియు టోపీ ధరించడం రోజువారీ జాగ్రత్త. పర్యవేక్షణ ఉన్న బీచ్‌లలో ఎప్పుడూ <strong>ఎరుపు మరియు పసుపు జెండాల మధ్య</strong> మాత్రమే ఈత కొట్టండి.</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">2</span>
+      <h2 class="topic-title">సాంస్కృతిక సంప్రదాయాలు</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>ANZAC డే (ఏప్రిల్ 25):</strong> ఆస్ట్రేలియా మరియు న్యూజిలాండ్ సైనికులను గౌరవించే అత్యంత పవిత్రమైన రోజు; వేకువజామున ప్రార్థనలు (డాన్ సర్వీసెస్), కవాతులు మరియు సమాజ సమావేశాలతో నిర్వహిస్తారు.</li>
+      <li><strong>ఫస్ట్ నేషన్స్ (ఆదివాసీ) గౌరవం:</strong> అధికారిక కార్యక్రమాలు, సమావేశాలు మరియు పాఠశాలలు తరచుగా <strong>Acknowledgement of Country</strong> (లేదా సంప్రదాయ సంరక్షకులు అందించే <strong>Welcome to Country</strong>) తో ప్రారంభమవుతాయి, ఇది అబోరిజినల్ మరియు టోరెస్ స్ట్రెయిట్ ఐలాండర్ ప్రజలకు భూమి, జలాలతో ఉన్న నిరంతర అనుబంధాన్ని గౌరవిస్తుంది.</li>
+      <li><strong>వేసవి సెలవులు & క్రీడలు:</strong> దక్షిణ అర్ధగోళంలో రుతువులు వ్యతిరేకంగా ఉంటాయి కాబట్టి క్రిస్మస్ మరియు న్యూ ఇయర్ వేసవిలో వస్తాయి—వీటిని తరచుగా సీఫుడ్, బార్బెక్యూలు లేదా బీచ్ పిక్నిక్‌లతో జరుపుకుంటారు. ఆస్ట్రేలియన్ రూల్స్ ఫుట్‌బాల్ (AFL), క్రికెట్, రగ్బీ, సాకర్ మరియు టెన్నిస్ ఏడాది పొడవునా ప్రజలను ఏకం చేస్తాయి.</li>
+      <li><strong>ఆస్ట్రేలియా డే (జనవరి 26):</strong> చాలామంది పౌరసత్వ వేడుకలు మరియు వేసవి విందులతో దీనిని జరుపుకుంటారు, అదే సమయంలో మరికొందరు ఫస్ట్ నేషన్స్ ప్రజలకు శోకదినంగా సున్నితంగా భావిస్తారు—ఇది కొనసాగుతున్న జాతీయ సంభాషణకు ప్రతీక.</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">3</span>
+      <h2 class="topic-title">మర్యాదలు</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>సమానత్వం మరియు "మేట్‌షిప్":</strong> ఆస్ట్రేలియన్లు సీఈఓలు, బస్సు డ్రైవర్లు మరియు వెయిటర్లందరినీ ఒకే సహజ గౌరవంతో చూస్తారు. సంపదను ప్రదర్శించడం లేదా హోదా చూపించుకోవడం ("టాల్ పాపీ" ప్రవర్తన) ఇష్టపడరు; వినయం మరియు స్వీయ-హాస్యం విస్తృతంగా ప్రశంసించబడతాయి.</li>
+      <li><strong>సహజ భాష మరియు స్నేహపూర్వక హాస్యం:</strong> దాదాపు ఎక్కడైనా వెంటనే మొదటి పేరు వాడతారు. "mate", "no worries", "cheers" మరియు సంక్షిప్త పదాలు (మధ్యాహ్నానికి "arvo", అల్పాహారానికి "brekkie") ఆత్మీయంగా, సాధారణంగా ఉంటాయి. స్నేహితుల మధ్య తేలికపాటి సరదా ఆటపట్టింపులు ("banter") మిమ్మల్ని వారు ఇష్టపడుతున్నారని మరియు తమవాడిగా భావిస్తున్నారని సూచిస్తాయి.</li>
+      <li><strong>పలకరింపులు:</strong> తేలికపాటి కరచాలనం, చిరునవ్వు మరియు "G'day" లేదా "How are you going?" చాలా సందర్భాలలో సరిపోతాయి. అమెరికా లాగే "How are you going?" అనేది సాధారణ పలకరింపు మాత్రమే, సుదీర్ఘ జీవిత వివరాల కోసం కాదు.</li>
+      <li><strong>సమయపాలన:</strong> పని, అపాయింట్‌మెంట్లు మరియు రెస్టారెంట్ బుకింగ్‌లకు సమయానికి చేరుకోండి; సరదా బార్బెక్యూకు 10–15 నిమిషాలు ఆలస్యంగా వెళ్లడం పూర్తిగా సాధారణం.</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">4</span>
+      <h2 class="topic-title">వరుసలో నిలబడటం (క్యూ)</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>ఎస్కలేటర్లు మరియు దారులపై ఎడమవైపు ఉండండి:</strong> ఆస్ట్రేలియాలో <strong>రోడ్డుకు ఎడమవైపు</strong> వాహనాలు నడుపుతారు కాబట్టి, పాదచారుల నియమం కూడా అదే: ఎస్కలేటర్లపై <strong>ఎడమవైపు నిలబడి, కుడివైపు నుండి నడిచి వెళ్ళండి</strong>. రద్దీ ఫుట్‌పాత్‌లు మరియు ఉమ్మడి సైకిల్ దారులపై కూడా ఎడమవైపే ఉండండి.</li>
+      <li><strong>న్యాయమైన, క్రమబద్ధమైన క్యూలు:</strong> మీ వంతు కోసం ఓపికగా వేచి ఉండటం ఆస్ట్రేలియా యొక్క "fair go" ఆదర్శంతో నేరుగా ముడిపడి ఉంది. మధ్యలో దూరడం తీవ్రంగా వ్యతిరేకించబడుతుంది.</li>
+      <li><strong>పబ్ మరియు కేఫ్ కౌంటర్లు:</strong> రద్దీ పబ్ బార్ వద్ద ప్రజలు పొడవైన ఒకే వరుసలో కాకుండా కౌంటర్ వెంట పక్కపక్కనే నిలబడతారు, ముందు ఎవరు వచ్చారో బార్టెండర్లు గమనిస్తారు. ప్రశాంతంగా కంటి చూపు కలపండి—డబ్బు ఊపడం లేదా చిటికెలు వేయడం అమర్యాద.</li>
+      <li><strong>రవాణా ఎక్కడం:</strong> రైలు లేదా ట్రామ్ తలుపుల పక్కన చక్కగా నిలబడి ప్రయాణికులు ముందుగా దిగేలా చూడండి. గేట్ వద్ద క్యూ ఆగకుండా మీ ట్రాన్సిట్ కార్డ్ (సిడ్నీలో Opal లేదా మెల్‌బోర్న్‌లో Myki వంటివి) త్వరగా ట్యాప్ చేయండి.</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">5</span>
+      <h2 class="topic-title">ఇతరుల పట్ల సౌజన్యం</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>ట్యాక్సీ ముందు సీటులో కూర్చోవడం:</strong> మీరు ఒంటరిగా ట్యాక్సీ లేదా రైడ్‌షేర్‌లో ప్రయాణిస్తుంటే, డ్రైవర్ పక్కన ముందు సీటులో కూర్చోవడం ఆస్ట్రేలియాలో సాధారణం మరియు స్నేహపూర్వకం (అయితే వెనుక కూర్చోవడం కూడా పూర్తిగా సరిగ్గానే ఉంటుంది—మీకు ఏది సౌకర్యంగా ఉంటే అది చేయండి).</li>
+      <li><strong>సేవా సిబ్బందికి ధన్యవాదాలు చెప్పడం:</strong> బస్సు డ్రైవర్లు, బరిస్తాలు మరియు దుకాణ సిబ్బందికి "Cheers, thanks!" చెప్పడం రోజువారీ మర్యాద. సేవా సిబ్బందిని సమానులుగా గౌరవించడం చాలా ముఖ్యం.</li>
+      <li><strong>బీచ్, పార్క్ మరియు వన్యప్రాణుల సంరక్షణ:</strong> బీచ్‌లు మరియు జాతీయ ఉద్యానవనాల నుండి మీ చెత్త అంతా తిరిగి తీసుకెళ్లండి, వాడిన తర్వాత పబ్లిక్ ఎలక్ట్రిక్ బార్బెక్యూలను తర్వాతి కుటుంబం కోసం శుభ్రం చేయండి మరియు స్థానిక వన్యప్రాణులకు ఎప్పుడూ ఆహారం పెట్టకండి.</li>
+      <li><strong>నిశ్శబ్ద సమయాలు మరియు పొరుగువారి గౌరవం:</strong> మీ వీధిలోని పొరుగువారికి చేయి ఊపి పలకరించడం సాధారణం. రాత్రిపూట శబ్దం తగ్గించండి మరియు వేడి, పొడి వేసవి నెలల్లో స్థానిక అగ్ని నిషేధాల (ఫైర్ బ్యాన్స్) పట్ల అప్రమత్తంగా ఉండండి.</li>
+    </ul>
+  </div>
+
+  <div class="callout avoid-break">
+    <div class="callout-title">ప్రాంతీయ వైవిధ్య గమనిక — ఆస్ట్రేలియా</div>
+    <p>సిడ్నీ వేగవంతమైనది మరియు నౌకాశ్రయ-కేంద్రీకృతం; మెల్‌బోర్న్ కళలు, సందుల కేఫ్‌లు మరియు AFL ఫుట్‌బాల్‌కు ప్రసిద్ధి; బ్రిస్బేన్, పెర్త్ మరియు అడిలైడ్ కొంచెం ప్రశాంతంగా ఉంటాయి; మరియు ప్రాంతీయ లేదా గ్రామీణ పట్టణాలు ("కంట్రీ ఆస్ట్రేలియా") అత్యంత ఆత్మీయంగా, సమాజ-కేంద్రీకృతంగా ఉంటాయి—ప్రశాంతమైన గ్రామీణ రోడ్లపై డ్రైవర్లు ఎదురుపడినప్పుడు స్టీరింగ్ నుండి వేలు ఎత్తి స్నేహపూర్వకంగా పలకరిస్తారు కూడా.</p>
+  </div>
+
+  <div class="callout warm avoid-break">
+    <div class="callout-title">ఆస్ట్రేలియా కొత్తవారికి త్వరిత సూచన</div>
+    <p>ఆస్ట్రేలియన్ సహోద్యోగి మిమ్మల్ని సరదాగా ఆటపట్టించినా లేదా మీ పేరును చిన్నగా చేసి పిలిచినా, అది సాధారణంగా అగౌరవం కాదు, మిమ్మల్ని తమవాడిగా కలుపుకోవడానికి చిహ్నం. సహజమైన చిరునవ్వు లేదా స్నేహపూర్వక జోక్‌తో ప్రతిస్పందిస్తే తక్షణ అనుబంధం ఏర్పడుతుంది.</p>
+  </div>
+</div>
+
+<!-- ==================== PART: EU ==================== -->
+<div class="page-break eu-theme" id="sec_eu">
+  <div class="region-banner eu">
+    <div class="region-banner-top">
+      <h1>యూరోపియన్ యూనియన్</h1>
+      <span class="region-tag">గమ్యస్థానం 04</span>
+    </div>
+    <p class="region-intro">యూరోపియన్ యూనియన్ <strong>27 ప్రత్యేక సభ్య దేశాల</strong> కూటమి—స్వీడన్ మరియు జర్మనీ నుండి ఫ్రాన్స్, ఇటలీ, స్పెయిన్, పోలాండ్ మరియు ఐర్లాండ్ వరకు ప్రతి దేశానికీ దాని స్వంత భాష, చరిత్ర మరియు స్థానిక లయ ఉన్నాయి. ఒకే "యూరోపియన్ సంస్కృతి" లేకపోయినప్పటికీ, పని-జీవిత సమతుల్యత, ప్రజా రవాణా, పర్యావరణ స్థిరత్వం మరియు పౌర స్థలాల పట్ల ఉమ్మడి విలువలు—అలాగే క్రింద వివరించిన ముఖ్యమైన ప్రాంతీయ తేడాలను—కొత్తవారు స్పష్టంగా గమనిస్తారు.</p>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">1</span>
+      <h2 class="topic-title">స్థానిక ఆచారాలు</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>పన్ను కలిపిన ధరలు & మితమైన టిప్:</strong> యూరోపియన్ యూనియన్ అంతటా ప్రదర్శించిన ధరలలో VAT (విలువ ఆధారిత పన్ను) ఇప్పటికే కలిసి ఉంటుంది. సిబ్బందికి క్రమమైన జీతాలు ఉంటాయి కాబట్టి <strong>పెద్ద అమెరికన్-శైలి టిప్‌లు ఆశించబడవు</strong>. జర్మనీ, ఆస్ట్రియా, ఫ్రాన్స్ మరియు నెదర్లాండ్స్‌లో మంచి టేబుల్ సర్వీస్ కోసం బిల్లును రౌండ్-అప్ చేయడం లేదా <strong>5%–10%</strong> ఇవ్వడం సాధారణం; ఇటలీలో దానికి బదులుగా రసీదుపై వ్యక్తికి చిన్న కవర్ ఛార్జ్ (<em>coperto</em>) ఉండవచ్చు.</li>
+      <li><strong>భోజన వేగం మరియు బిల్లు అడగడం:</strong> భోజనాలు—ముఖ్యంగా రాత్రి భోజనాలు—ఆస్వాదించడానికి ఉద్దేశించినవి. మీరు అడిగే వరకు వెయిటర్లు బిల్లు తీసుకురారు, ఎందుకంటే అతిథులను తొందరపెట్టడం అమర్యాదగా భావిస్తారు. వెయిటర్ దృష్టిని ఆకర్షించి మర్యాదగా బిల్లు అడగండి.</li>
+      <li><strong>షాపింగ్ సమయాలు మరియు ఆదివారం మూసివేతలు:</strong> <strong>జర్మనీ మరియు ఆస్ట్రియా</strong> వంటి దేశాల్లో విశ్రాంతి మరియు కుటుంబ సమయాన్ని కాపాడటానికి ఆదివారాల్లో చాలా సూపర్‌మార్కెట్లు మరియు దుకాణాలు మూసి ఉంటాయి (<em>Sonntagsruhe</em>). <strong>ఉత్తర, తూర్పు మరియు దక్షిణ యూరప్</strong> లోని కొన్ని ప్రాంతాలలో (స్వీడన్, ఐర్లాండ్, లేదా స్పెయిన్, ఇటలీ పర్యాటక ప్రాంతాలు) ఆదివారం సమయాలు మరింత సౌకర్యవంతంగా ఉంటాయి. ఎల్లప్పుడూ తిరిగి వాడే షాపింగ్ బ్యాగులు తీసుకెళ్లండి—దుకాణాల్లో బ్యాగులకు డబ్బు తీసుకుంటారు.</li>
+      <li><strong>ఇంట్లో చెప్పులు:</strong> <strong>ఉత్తర, మధ్య మరియు తూర్పు యూరప్</strong> (జర్మనీ, స్వీడన్, ఫిన్లాండ్, పోలాండ్, చెకియా) లో తలుపు వద్దే చెప్పులు విప్పడం ఖచ్చితంగా ఆశించబడుతుంది, అయితే <strong>దక్షిణ యూరప్ మరియు ఐర్లాండ్</strong> లో కుటుంబాలను బట్టి మారుతుంది—ప్రవేశద్వారం వద్ద చూడండి లేదా అడగండి.</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">2</span>
+      <h2 class="topic-title">సాంస్కృతిక సంప్రదాయాలు</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>రక్షిత సెలవులు & సీజనల్ లయ:</strong> జీతంతో కూడిన వార్షిక సెలవు (తరచుగా 4–6 వారాలు) విస్తృతంగా గౌరవించబడుతుంది. <strong>ఆగస్టు</strong> నెలలో ఫ్రాన్స్, ఇటలీ మరియు స్పెయిన్‌లోని అనేక చిన్న వ్యాపారాలు మరియు కార్యాలయాలు వేసవి సెలవుల కోసం నెమ్మదిస్తాయి లేదా మూసి ఉంటాయి.</li>
+      <li><strong>స్థానిక మార్కెట్లు, కేఫ్‌లు & కూడళ్లు:</strong> వారాంతపు బహిరంగ రైతు మార్కెట్లు, స్థానిక బేకరీలు మరియు సాయంత్రపు నడకలు (ఇటలీలో <em>passeggiata</em> లేదా స్పెయిన్‌లో <em>paseo</em> వంటివి) రోజువారీ సామాజిక జీవితానికి మూలస్తంభాలు.</li>
+      <li><strong>జాతీయ & మతపరమైన పండుగల సమృద్ధ క్యాలెండర్:</strong> క్రిస్మస్ మార్కెట్లు, ఈస్టర్ మరియు న్యూ ఇయర్ విస్తృతంగా జరుపుకున్నప్పటికీ, ప్రతి దేశానికీ ప్రత్యేక సంప్రదాయాలు ఉన్నాయి—స్వీడన్, ఫిన్లాండ్‌లలో <strong>మిడ్‌సమ్మర్</strong>, ఫ్రాన్స్‌లో <strong>బాస్టిల్ డే (జూలై 14)</strong>, ఐర్లాండ్‌లో <strong>సెయింట్ పాట్రిక్స్ డే (మార్చి 17)</strong>, జర్మనీ, ఇటలీ, స్పెయిన్‌లలో <strong>కార్నివాల్</strong> మరియు కాథలిక్ ప్రాంతాల్లో <strong>ఆల్ సెయింట్స్ డే (నవంబర్ 1)</strong>.</li>
+      <li><strong>దుకాణదారులను పలకరించడం:</strong> ఫ్రాన్స్, ఇటలీ, జర్మనీ లేదా స్పెయిన్‌లోని చిన్న బేకరీ, ఫార్మసీ లేదా బొటిక్‌లోకి "హలో" (<em>Bonjour</em>, <em>Buongiorno</em>, <em>Guten Tag</em>, <em>Hola</em>) చెప్పకుండా ప్రవేశించడం తరచుగా రుక్షంగా భావించబడుతుంది—లోపలికి వెళ్లేటప్పుడు ఎప్పుడూ పలకరించండి, వెళ్లేటప్పుడు వీడ్కోలు చెప్పండి.</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">3</span>
+      <h2 class="topic-title">మర్యాదలు</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>అధికారిక vs. అనధికారిక "మీరు/నువ్వు":</strong> చాలా ఖండాంతర యూరోపియన్ భాషలు అధికారిక మరియు అనధికారిక "మీరు" మధ్య తేడా చూపుతాయి (ఫ్రెంచ్ <em>vous/tu</em>, జర్మన్ <em>Sie/du</em>, స్పానిష్ <em>usted/tú</em>, ఇటాలియన్ <em>Lei/tu</em>, పోలిష్ <em>Pan/Pani</em>). పెద్దలు, అధికారులు మరియు కొత్త వ్యాపార పరిచయస్తులతో అధికారిక రూపం మరియు ఇంటిపేరు/బిరుదుతో ప్రారంభించండి, వారు మార్చుకోమని ఆహ్వానించే వరకు. (స్వీడన్ మరియు డెన్మార్క్ ముఖ్యమైన మినహాయింపులు, అక్కడ దాదాపు ఎక్కడైనా మొదటి పేరు మరియు అనధికారిక <em>du</em> వాడతారు.)</li>
+      <li><strong>పలకరింపులు — కరచాలనం vs. బుగ్గపై ముద్దులు:</strong> వృత్తిపరమైన వాతావరణంలో సంక్షిప్త కరచాలనం సార్వత్రికం. స్నేహితుల మధ్య ఫ్రాన్స్ (<em>la bise</em>, సాధారణంగా 2 బుగ్గలు, ప్రాంతాన్ని బట్టి మారుతుంది), స్పెయిన్, ఇటలీ మరియు బెల్జియం (తరచుగా 2 లేదా 3) లో తేలికపాటి బుగ్గ ముద్దులు సాధారణం—అయితే జర్మనీ, నార్డిక్ దేశాలు మరియు ఐర్లాండ్‌లో కరచాలనం లేదా చిన్న ఆలింగనం ఎక్కువ. స్థానిక వ్యక్తిని ముందుగా నడిపించనివ్వండి.</li>
+      <li><strong>ప్రాంతాన్ని బట్టి సమయపాలన:</strong> <strong>ఉత్తర మరియు మధ్య యూరప్</strong> (జర్మనీ, నెదర్లాండ్స్, ఆస్ట్రియా, డెన్మార్క్, స్వీడన్) లో పని మరియు సామాజిక విందులు రెండింటికీ సరిగ్గా సమయానికి—లేదా 5 నిమిషాలు ముందుగా—చేరుకోవడం తప్పనిసరి. <strong>దక్షిణ యూరప్</strong> (స్పెయిన్, ఇటలీ, గ్రీస్, పోర్చుగల్) లో వ్యాపార సమావేశాలకు సమయపాలన ముఖ్యం, కానీ సామాజిక కలయికలలో 10–20 నిమిషాల వెసులుబాటు ఉంటుంది.</li>
+      <li><strong>సూటిదనం మరియు భోజన మర్యాద:</strong> డచ్, జర్మన్ మరియు నార్డిక్ సంభాషణ కొత్తవారికి చాలా సూటిగా అనిపించవచ్చు—అది కోపం కాదు, నిజాయితీ మరియు స్పష్టతకు సంకేతం. భోజన బల్ల వద్ద రెండు మణికట్లను బల్ల అంచున తేలికగా ఉంచండి (ఒక చేయి ఒడిలో దాచుకోకుండా), మరియు మొదటి గుక్క తీసుకునే ముందు ఆతిథ్యమిచ్చేవారి టోస్ట్ ("<em>Prost!</em>", "<em>Santé!</em>", "<em>¡Salud!</em>") కోసం వేచి ఉండండి.</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">4</span>
+      <h2 class="topic-title">వరుసలో నిలబడటం (క్యూ)</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>ఐర్లాండ్ (మరియు పొరుగు UK నియమాలు) vs. ఖండాంతర యూరప్:</strong> <strong>ఐర్లాండ్</strong>—ఇంగ్లీష్ మాట్లాడే EU సభ్య దేశం, దీని క్యూ సంస్కృతి పొరుగు UK (EU వెలుపల) ను పోలి ఉంటుంది—ఇక్కడ బస్ స్టాప్‌లు, కేఫ్‌లు మరియు దుకాణాల్లో క్రమబద్ధమైన, మర్యాదపూర్వక ఒకే వరుస క్యూలు ఖచ్చితంగా పాటించబడతాయి.</li>
+      <li><strong>టికెట్-నంబర్ విధానాలు:</strong> <strong>ఖండాంతర యూరప్</strong> లోని చాలా ప్రాంతాలలో (ముఖ్యంగా ఇటలీ, స్పెయిన్, ఫ్రాన్స్, స్వీడన్ మరియు జర్మనీలోని బేకరీలు, డెలీ కౌంటర్లు, ఫార్మసీలు, పోస్ట్ ఆఫీసులు మరియు ప్రభుత్వ కార్యాలయాల్లో) ప్రవేశద్వారం వద్ద <strong>కాగితపు నంబర్ డిస్పెన్సర్</strong> కోసం వెంటనే చూడండి. టికెట్ తీసుకుంటే జనం గదిలో చెల్లాచెదురుగా ఉన్నా మీ వంతు ఖాయమవుతుంది.</li>
+      <li><strong>అనధికారిక క్యూలలో "చివరివారు ఎవరు?":</strong> దక్షిణ మరియు తూర్పు యూరప్‌లోని కొన్ని ప్రాంతాల్లో చిన్న దుకాణాలు లేదా మార్కెట్ల వద్ద క్యూలు సరళ రేఖలా కాకుండా గుంపులా కనిపించవచ్చు. మర్యాదగా <em>"¿Quién es el último?"</em> (స్పెయిన్) లేదా <em>"Chi è l'ultimo?"</em> (ఇటలీ)—అంటే "చివరివారు ఎవరు?"—అని అడగడం వల్ల తోసుకోకుండా గౌరవంగా మీ వంతును నిర్ధారించుకోవచ్చు.</li>
+      <li><strong>ఎస్కలేటర్లు:</strong> ఖండాంతర యూరోపియన్ ఎస్కలేటర్లపై (మరియు ఐర్లాండ్/UK లో) <strong>కుడివైపు నిలబడి, ఎడమవైపు నడవండి</strong>.</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">5</span>
+      <h2 class="topic-title">ఇతరుల పట్ల సౌజన్యం</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>వ్యక్తిగత స్థలం & స్వర తీవ్రత:</strong> <strong>నార్డిక్ మరియు మధ్య యూరప్</strong> (ఫిన్లాండ్, స్వీడన్, జర్మనీ, ఆస్ట్రియా) లో వ్యక్తిగత దూరం ఎక్కువగా, బహిరంగ సంభాషణలు నిశ్శబ్దంగా ఉంటాయి, అయితే ఉత్సాహభరిత <strong>మధ్యధరా కూడళ్లు మరియు కేఫ్‌లలో</strong> (స్పెయిన్, ఇటలీ, గ్రీస్) ఉల్లాసమైన సంభాషణ మరియు సామీప్యం ఆత్మీయతను సూచిస్తాయి.</li>
+      <li><strong>ప్రజా రవాణా & సైకిల్ దారులు:</strong> రైళ్లు, ట్రామ్‌లు మరియు బస్సుల నుండి దిగే ప్రయాణికులను ఎల్లప్పుడూ ముందుగా వెళ్లనివ్వండి మరియు ప్రాధాన్యత సీట్లు ఇవ్వండి. నెదర్లాండ్స్, డెన్మార్క్ మరియు జర్మనీ వంటి సైకిల్ నగరాల్లో <strong>గుర్తించిన సైకిల్ లేన్లలో ఎప్పుడూ నడవకండి లేదా నిలబడకండి</strong>—సైకిలిస్టులు వేగంగా వస్తారు మరియు వారికి మొదటి హక్కు ఉంటుంది.</li>
+      <li><strong>నిశ్శబ్ద సమయాలు & రీసైక్లింగ్:</strong> అనేక యూరోపియన్ అపార్ట్‌మెంట్ భవనాలు కఠినమైన నిశ్శబ్ద సమయాలను పాటిస్తాయి (జర్మనీలోని <em>Ruhezeit</em> వారం రాత్రులు మరియు ఆదివారం రోజంతా—ఆదివారాల్లో వాక్యూమింగ్ లేదా డ్రిల్లింగ్ చేయకండి). EU అంతటా రీసైక్లింగ్ మరియు బాటిల్-డిపాజిట్ రిటర్న్ మెషీన్లను (<em>Pfand</em> / <em>Pant</em>) చాలా సీరియస్‌గా పాటిస్తారు.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="page-break eu-theme">
+  <div class="section-eyebrow">యూరోపియన్ యూనియన్ · ప్రాంతీయ సూక్ష్మతలు</div>
+  <h2 class="page-title" style="font-size: 16.5pt; margin-bottom: 8pt;">యూరప్ అంతటా ప్రధాన తేడాలను అర్థం చేసుకోవడం</h2>
+  <p class="lead-text" style="font-size: 9.1pt; margin-bottom: 10pt;">EU 27 సార్వభౌమ దేశాలను ఏకం చేస్తుంది కాబట్టి, ఒక దేశంలో పూర్తిగా సహజంగా అనిపించే అలవాట్లు మరొక దేశం నుండి వచ్చిన వారిని ఆశ్చర్యపరచవచ్చు. అత్యంత స్పష్టమైన రోజువారీ తేడాల త్వరిత చిత్రణ ఇక్కడ ఉంది:</p>
+
+  <div class="two-col">
+    <div class="mini-card">
+      <h4>ఉత్తర & మధ్య యూరప్</h4>
+      <p><em>ఉదాహరణలు: జర్మనీ, నెదర్లాండ్స్, స్వీడన్, ఫిన్లాండ్, డెన్మార్క్, ఆస్ట్రియా.</em><br><br><strong>సమయపాలన:</strong> పని మరియు సామాజిక ప్రణాళికలకు ఖచ్చితంగా సమయానికి.<br><strong>భోజనం:</strong> రాత్రి భోజనం త్వరగా (తరచుగా 6:00–7:30 PM).<br><strong>దూరం & శబ్దం:</strong> ఎక్కువ వ్యక్తిగత దూరం, నిశ్శబ్ద రైళ్లు, సూటి మరియు సంక్షిప్త మాటలు.<br><strong>ఇల్లు & ఆదివారాలు:</strong> ఇంట్లో చెప్పులు విప్పడం; నిశ్శబ్ద ఆదివారాలు (జర్మనీ/ఆస్ట్రియాలో దుకాణాలు ఖచ్చితంగా మూసివేత).</p>
+    </div>
+    <div class="mini-card">
+      <h4>దక్షిణ & మధ్యధరా యూరప్</h4>
+      <p><em>ఉదాహరణలు: స్పెయిన్, ఇటలీ, గ్రీస్, పోర్చుగల్.</em><br><br><strong>సమయపాలన:</strong> వ్యాపారానికి సమయానికి, సామాజిక కలయికలకు మరింత వెసులుబాటు.<br><strong>భోజనం:</strong> రాత్రి భోజనం ఆలస్యంగా (8:00–10:00 PM, ముఖ్యంగా స్పెయిన్‌లో).<br><strong>దూరం & శబ్దం:</strong> సంభాషణలో దగ్గరి దూరం, ఆత్మీయ హావభావాలు, సందడిగల కేఫ్‌లు మరియు కూడళ్లు.<br><strong>సామాజిక జీవితం:</strong> అన్ని తరాల సాయంత్రపు నడకలు మరియు సుదీర్ఘ ఉమ్మడి భోజనాలు.</p>
+    </div>
+    <div class="mini-card">
+      <h4>ఐర్లాండ్ (మరియు పొరుగు UK సందర్భం)</h4>
+      <p><em>EU సభ్య దేశం: ఐర్లాండ్. (గమనిక: UK EU వెలుపల ఉన్నా అనేక రోజువారీ సామాజిక నియమాలను పంచుకుంటుంది.)</em><br><br><strong>క్యూ:</strong> అత్యంత క్రమబద్ధమైన ఒకే వరుస క్యూలు; మధ్యలో దూరడం పెద్ద తప్పు.<br><strong>సంభాషణ:</strong> ఆత్మీయమైన, పరోక్షమైన, హాస్యభరితమైన మరియు చిన్న కబుర్లతో నిండినది.<br><strong>పబ్బులు & రౌండ్లు:</strong> మీ బృందానికి వంతులవారీగా పానీయాలు కొనడం ఆచారం; "please" మరియు "thank you" నిరంతరం వాడతారు.</p>
+    </div>
+    <div class="mini-card">
+      <h4>పశ్చిమ & మధ్య-తూర్పు యూరప్</h4>
+      <p><em>ఉదాహరణలు: ఫ్రాన్స్, బెల్జియం, పోలాండ్, చెకియా, హంగేరి, బాల్టిక్ దేశాలు.</em><br><br><strong>అధికారికత:</strong> మొదటి పరిచయంలో మర్యాదపూర్వక పలకరింపులు (<em>Bonjour</em>, <em>Dzień dobry</em>) మరియు అధికారిక బిరుదులు ముఖ్యం.<br><strong>ఆతిథ్యం:</strong> ఉదారమైన గృహ ఆతిథ్యం; పూలు (మధ్య/తూర్పు యూరప్‌లో తరచుగా బేసి సంఖ్యలో) లేదా స్వీట్లు తీసుకెళ్లడం ఆదరించబడుతుంది.<br><strong>ప్రజా జీవితం:</strong> బలమైన కేఫ్, బేకరీ మరియు స్థానిక మార్కెట్ సంప్రదాయాలు.</p>
+    </div>
+  </div>
+
+  <div class="callout warm avoid-break" style="margin-top: 10pt;">
+    <div class="callout-title">EU కొత్తవారికి త్వరిత సూచన</div>
+    <p>మీ కొత్త దేశపు స్థానిక భాషలో వెంటనే ఐదు మర్యాద పదాలు నేర్చుకోండి: <strong>హలో, దయచేసి, ధన్యవాదాలు, క్షమించండి, మరియు వీడ్కోలు.</strong> ఇంగ్లీష్ విస్తృతంగా మాట్లాడే నగరాల్లో కూడా స్థానిక పలకరింపుతో ప్రారంభించడం గౌరవాన్ని చూపుతుంది మరియు రోజువారీ పరిచయాలను వెంటనే ఆత్మీయం చేస్తుంది.</p>
+  </div>
+
+  <div class="callout avoid-break" style="margin-top: 10pt;">
+    <div class="callout-title">గుర్తుంచుకోండి: ఎక్కడైనా పెద్ద నగరాలు vs. చిన్న పట్టణాలు</div>
+    <p>ఈ పుస్తకంలోని నాలుగు గమ్యస్థానాలలోనూ—అమెరికా, కెనడా, ఆస్ట్రేలియా మరియు EU—ప్రపంచ స్థాయి మహానగరంలోని (న్యూయార్క్, టొరంటో, సిడ్నీ, పారిస్, బెర్లిన్) జీవితం అదే దేశంలోని గ్రామీణ పట్టణాల కంటే ఇతర పెద్ద నగరాలతో ఎక్కువ పోలి ఉంటుంది. గమనిస్తూ ఉండండి, ఆసక్తిగా ఉండండి మరియు మీ కొత్త పరిసరాల లయకు అలవాటు పడటానికి మీకు తగిన సమయం ఇచ్చుకోండి.</p>
+  </div>
+</div>
+
+<!-- ==================== AT-A-GLANCE COMPARISON TABLE ==================== -->
+<div class="page-break" id="sec_compare">
+  <div class="section-eyebrow">త్వరిత సూచన</div>
+  <h1 class="page-title">ఒక్క చూపులో ప్రాంతీయ పోలిక</h1>
+  <p class="lead-text" style="font-size: 9.0pt; margin-bottom: 9pt;">అమెరికా, కెనడా, ఆస్ట్రేలియా మరియు యూరోపియన్ యూనియన్‌లలో రోజువారీ అలవాట్లను పోల్చడానికి ఈ సారాంశ పట్టికను ఉపయోగించండి. నగరం, ప్రాంతం మరియు కుటుంబాన్ని బట్టి స్థానిక ఆచారాలు మారుతాయని గుర్తుంచుకోండి.</p>
+
+  <table class="compare-table">
+    <thead>
+      <tr>
+        <th>రోజువారీ అంశం</th>
+        <th>అమెరికా (US)</th>
+        <th>కెనడా</th>
+        <th>ఆస్ట్రేలియా</th>
+        <th>యూరోపియన్ యూనియన్ (27 దేశాలు)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>పన్ను & టిప్</td>
+        <td>చెక్అవుట్ వద్ద సేల్స్ ట్యాక్స్ కలుస్తుంది. రెస్టారెంట్లు & వ్యక్తిగత సేవల్లో <strong>15%–20%</strong> టిప్.</td>
+        <td>చెక్అవుట్ వద్ద సేల్స్ ట్యాక్స్ కలుస్తుంది. రెస్టారెంట్లు, బార్లు & సెలూన్లలో <strong>15%–20%</strong> టిప్.</td>
+        <td>ధరలో GST కలిసే ఉంటుంది. <strong>టిప్ ఆశించబడదు</strong> (అద్భుత సేవకు ఐచ్ఛిక 10%); ఆదివారం సర్‌ఛార్జ్ చూడండి.</td>
+        <td>ధరలో VAT కలిసే ఉంటుంది. <strong>మితమైన టిప్</strong>: రౌండ్-అప్ లేదా మంచి సేవకు 5%–10%; ఇటలీలో <em>coperto</em> చూడండి.</td>
+      </tr>
+      <tr>
+        <td>పలకరింపులు & పేర్లు</td>
+        <td>త్వరగా మొదటి పేరు; దృఢ కరచాలనం; "How are you?" సాధారణ పలకరింపు.</td>
+        <td>మొదటి పేరు సాధారణం; కరచాలనం; క్వెబెక్‌లో స్నేహితుల మధ్య బుగ్గ ముద్దులు (<em>la bise</em>).</td>
+        <td>చాలా సహజం; వెంటనే మొదటి పేరు; "G'day" / "How are you going?" & స్నేహపూర్వక హాస్యం.</td>
+        <td>చాలా ఖండాంతర దేశాల్లో అధికారిక ఆరంభం (<em>vous/Sie/usted</em>); వ్యాపారంలో కరచాలనం; బుగ్గ ముద్దులు దేశాన్ని బట్టి.</td>
+      </tr>
+      <tr>
+        <td>ఇంట్లో చెప్పులు</td>
+        <td>కుటుంబాన్ని బట్టి మారుతుంది—ప్రవేశద్వారం వద్ద చూడండి లేదా అడగండి.</td>
+        <td>ముందు తలుపు వద్దే <strong>చెప్పులు విప్పడం</strong> దాదాపు సార్వత్రికం.</td>
+        <td>సహజం; కార్పెట్లపై లేదా లోపల తరచుగా చెప్పులు విప్పుతారు, ఇంటిని బట్టి మారుతుంది.</td>
+        <td>ఉత్తర/మధ్య/తూర్పు యూరప్‌లో <strong>చెప్పులు విప్పడం</strong>; దక్షిణ యూరప్ & ఐర్లాండ్‌లో వైవిధ్యం.</td>
+      </tr>
+      <tr>
+        <td>సమయపాలన</td>
+        <td>పని & బుకింగ్‌లకు సమయానికి; సాధారణ పార్టీలకు 10–15 ని. వెసులుబాటు.</td>
+        <td>పని, అపాయింట్‌మెంట్లు & డిన్నర్ ఆహ్వానాలకు సమయానికి.</td>
+        <td>పని & బుకింగ్‌లకు సమయానికి; ఇంటి బార్బెక్యూలకు సహజం.</td>
+        <td>ఉత్తర/మధ్య యూరప్‌లో <strong>కఠినం</strong>; దక్షిణ యూరప్‌లో సామాజికంగా మరింత వెసులుబాటు.</td>
+      </tr>
+      <tr>
+        <td>వరుసలో నిలబడటం</td>
+        <td>కఠిన 'ముందు వచ్చిన వారికి ముందు'; ఒక చేయి దూరం; ఒకే ఫీడర్ క్యూ గమనించండి.</td>
+        <td>చక్కటి, ఓపికగల ఒకే వరుస—గుర్తులు లేని బస్ స్టాప్‌లలో కూడా.</td>
+        <td>న్యాయమైన క్యూలు; పబ్ బార్ వద్ద పక్కపక్కనే; <strong>ఎస్కలేటర్లపై ఎడమవైపు</strong>.</td>
+        <td>ఐర్లాండ్‌లో కఠిన క్యూలు; ఖండాంతర యూరప్‌లో <strong>నంబర్ టికెట్లు</strong> తీసుకోండి లేదా "చివరివారు ఎవరు?" అడగండి.</td>
+      </tr>
+      <tr>
+        <td>ఎస్కలేటర్లు & దారులు</td>
+        <td><strong>కుడివైపు</strong> నిలబడండి, ఎడమవైపు దాటండి.</td>
+        <td><strong>కుడివైపు</strong> నిలబడండి, ఎడమవైపు దాటండి.</td>
+        <td><strong>ఎడమవైపు</strong> నిలబడండి, కుడివైపు దాటండి (ఎడమవైపు డ్రైవింగ్ ప్రకారం).</td>
+        <td><strong>కుడివైపు</strong> నిలబడండి, ఎడమవైపు దాటండి (ఖండాంతర యూరప్ & ఐర్లాండ్).</td>
+      </tr>
+      <tr>
+        <td>వ్యక్తిగత దూరం & సౌజన్యం</td>
+        <td>ఒక చేయి దూరం; స్నేహపూర్వక స్మాల్ టాక్; తలుపు పట్టుకోవడం; కార్ట్ తిరిగి పెట్టడం.</td>
+        <td>తరచుగా మర్యాద "sorry"; బస్సు డ్రైవర్‌కు ధన్యవాదాలు; నిశ్శబ్ద రవాణా; జాగ్రత్తగా రీసైక్లింగ్.</td>
+        <td>సమానత్వం ("fair go"); సిబ్బందికి ధన్యవాదాలు ("cheers"); పబ్లిక్ BBQ శుభ్రత; జెండాల మధ్య ఈత.</td>
+        <td>ఉత్తరాన నిశ్శబ్దం/ఎక్కువ దూరం; దక్షిణాన సందడి/దగ్గర; సైకిల్ లేన్ బయట ఉండండి; ఆదివారం నిశ్శబ్ద సమయం.</td>
+      </tr>
+      <tr>
+        <td>ప్రధాన సంప్రదాయాలు</td>
+        <td>థ్యాంక్స్‌గివింగ్ (నవం), జూలై 4, హాలోవీన్, పాట్‌లక్, స్థానిక క్రీడలు.</td>
+        <td>కెనడా డే (జూలై 1), థ్యాంక్స్‌గివింగ్ (అక్టో), ల్యాండ్ అక్నాలెడ్జ్‌మెంట్, శీతాకాలపు క్రీడలు.</td>
+        <td>ANZAC డే (ఏప్రి 25), Acknowledgement of Country, వేసవి క్రిస్మస్, BYO బార్బీలు.</td>
+        <td>రక్షిత ఆగస్టు సెలవులు, వారాంతపు మార్కెట్లు, మిడ్‌సమ్మర్, బాస్టిల్ డే, సెయింట్ పాట్రిక్స్ డే, కార్నివాల్.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="callout avoid-break" style="margin-top: 9pt;">
+    <div class="callout-title">నాలుగు గమ్యస్థానాలలోనూ సార్వత్రిక సౌజన్యం</div>
+    <p>మీరు ఎక్కడ స్థిరపడినా, ఐదు అలవాట్లు ప్రతిచోటా స్వాగతించబడతాయి: <strong>1)</strong> రైళ్లు, బస్సులు మరియు లిఫ్టులలో ఎక్కే ముందు దిగే ప్రయాణికులను బయటకు వెళ్లనివ్వండి; <strong>2)</strong> అవసరమైన వారికి ప్రాధాన్యత సీట్లు ఇవ్వండి; <strong>3)</strong> ప్రజా స్థలాల్లో హెడ్‌ఫోన్లు వాడండి; <strong>4)</strong> స్థానిక రీసైక్లింగ్ మరియు చెత్త నియమాలను పాటించండి; మరియు <strong>5)</strong> సేవా సిబ్బందిని ఆత్మీయత మరియు ఓపికతో పలకరించండి.</p>
+  </div>
+</div>
+
+<!-- ==================== KNOWLEDGE QUIZ ==================== -->
+<div class="page-break" id="sec_quiz">
+  <div class="section-eyebrow">మీ అవగాహనను పరీక్షించుకోండి</div>
+  <h1 class="page-title">కొత్తవారి జ్ఞాన పరీక్ష</h1>
+  <div class="quiz-intro-bar">
+    <p style="margin-bottom: 0; font-size: 8.8pt;"><strong>సూచనలు:</strong> నాలుగు గమ్యస్థానాల గురించి మీరు నేర్చుకున్న దానిని పరీక్షించుకోండి. క్రింది <strong>10 బహుళ-ఎంపిక ప్రశ్నలలో</strong> ప్రతిదానికి <strong>ఐదు ఎంపికలు (A–E)</strong> ఉన్నాయి. ప్రతి ప్రశ్నకు ఉత్తమమైన ఒక సమాధానాన్ని ఎంచుకుని, ఆపై పేజీ 16 లోని జవాబుల పట్టికతో మీ ఫలితాలను సరిచూసుకోండి.</p>
+  </div>
+
+  <div class="quiz-q avoid-break">
+    <div class="quiz-q-header">
+      <span class="quiz-q-num">ప్రశ్న 1</span>
+      <span class="quiz-q-tag">అమెరికా · స్థానిక ఆచారాలు</span>
+    </div>
+    <div class="quiz-q-stem">అమెరికాలోని కూర్చుని తినే రెస్టారెంట్‌లో మీ భోజనం మెనూ ధర మొత్తం $40 అయింది. బిల్లు చెల్లించేటప్పుడు మీరు సాధారణంగా ఏమి ఆశించాలి?</div>
+    <ul class="quiz-options">
+      <li><span class="opt-letter">A</span><span>అమెరికా మెనూ ధరలలో సేల్స్ ట్యాక్స్ మరియు సర్వీస్ ఛార్జీలు ఎప్పుడూ కలిసే ఉంటాయి కాబట్టి మీరు సరిగ్గా $40 చెల్లిస్తారు.</span></li>
+      <li><span class="opt-letter">B</span><span>$40 కు స్థానిక సేల్స్ ట్యాక్స్ కలుపబడుతుంది, మరియు పన్నుకు ముందు మొత్తంపై దాదాపు 15%–20% టిప్ ఇవ్వడం సాధారణం.</span></li>
+      <li><span class="opt-letter">C</span><span>వెయిటర్లు మర్యాదపూర్వక ప్రశంసను ఇష్టపడతారు కాబట్టి టిప్ ఇవ్వడం అవమానకరంగా భావించబడుతుంది.</span></li>
+      <li><span class="opt-letter">D</span><span>మీరు టేబుల్‌పై సరిగ్గా 5% నాణేలు ఉంచాలి మరియు క్రెడిట్ కార్డ్ ద్వారా ఎప్పుడూ టిప్ ఇవ్వకూడదు.</span></li>
+      <li><span class="opt-letter">E</span><span>మీరు కొత్తవారు లేదా సందర్శకులు అయితే సేల్స్ ట్యాక్స్ తొలగించమని హోస్ట్‌ను అడగాలి.</span></li>
+    </ul>
+  </div>
+
+  <div class="quiz-q avoid-break">
+    <div class="quiz-q-header">
+      <span class="quiz-q-num">ప్రశ్న 2</span>
+      <span class="quiz-q-tag">అమెరికా · మర్యాదలు</span>
+    </div>
+    <div class="quiz-q-stem">అమెరికాలో ఒక కొత్త సహోద్యోగి కారిడార్‌లో మీ పక్కనుండి వెళుతూ చిరునవ్వుతో, "Hey, how are you doing?" అని అడిగారు. అత్యంత సాధారణ ప్రతిస్పందన ఏమిటి?</div>
+    <ul class="quiz-options">
+      <li><span class="opt-letter">A</span><span>వారిని ఐదు నిమిషాలు ఆపి మీ ఆరోగ్యం మరియు కుటుంబ చరిత్ర గురించి పూర్తిగా వివరించండి.</span></li>
+      <li><span class="opt-letter">B</span><span>ఆఫీసు కారిడార్లలో మాట్లాడటం అమర్యాద కాబట్టి ఆ ప్రశ్నను పట్టించుకోకండి.</span></li>
+      <li><span class="opt-letter">C</span><span>"Good, thanks! How about you?" వంటి సంక్షిప్త, స్నేహపూర్వక సమాధానం ఇచ్చి ముందుకు వెళ్ళండి.</span></li>
+      <li><span class="opt-letter">D</span><span>అధికారికంగా నమస్కరించి, జవాబు చెప్పే ముందు వారి మొదటి పేరు వాడటానికి అనుమతి అడగండి.</span></li>
+      <li><span class="opt-letter">E</span><span>ఎక్కువ వివరాలు చెప్పకుండా ఉండటానికి కేవలం "అవును" లేదా "కాదు" అని మాత్రమే జవాబు ఇవ్వండి.</span></li>
+    </ul>
+  </div>
+
+  <div class="quiz-q avoid-break">
+    <div class="quiz-q-header">
+      <span class="quiz-q-num">ప్రశ్న 3</span>
+      <span class="quiz-q-tag">కెనడా · స్థానిక ఆచారాలు</span>
+    </div>
+    <div class="quiz-q-stem">శరదృతువు వర్షపు సాయంత్రం కెనడాలో ఒక స్నేహితుడి ఇంటికి రాత్రి భోజనానికి మిమ్మల్ని ఆహ్వానించారు. ముందు తలుపు దాటి లోపలికి అడుగు పెట్టగానే అత్యంత విస్తృతంగా ఆశించబడే ఆచారం ఏమిటి?</div>
+    <ul class="quiz-options">
+      <li><span class="opt-letter">A</span><span>మీరు మరీ సొంత ఇంటిలా ప్రవర్తిస్తున్నారని హోస్ట్ అనుకోకుండా మీ బయటి బూట్లు వేసుకునే ఉండండి.</span></li>
+      <li><span class="opt-letter">B</span><span>బల్లపై భోజనం వడ్డించే వరకు బయట వరండాలోనే వేచి ఉండండి.</span></li>
+      <li><span class="opt-letter">C</span><span>హోస్ట్ ఏమి వండుతున్నారో చూడటానికి నేరుగా వంటగదిలోకి నడవండి.</span></li>
+      <li><span class="opt-letter">D</span><span>ఇంట్లోకి మరింత ముందుకు వెళ్లే ముందు ప్రవేశద్వారం వద్దే మీ బయటి బూట్లు/చెప్పులు విప్పండి.</span></li>
+      <li><span class="opt-letter">E</span><span>కిరాణా ఖర్చులో సహాయం చేయడానికి హోస్ట్ చేతిలో నగదు పెట్టండి.</span></li>
+    </ul>
+  </div>
+
+  <div class="quiz-q avoid-break">
+    <div class="quiz-q-header">
+      <span class="quiz-q-num">ప్రశ్న 4</span>
+      <span class="quiz-q-tag">కెనడా · మర్యాదలు & సౌజన్యం</span>
+    </div>
+    <div class="quiz-q-stem">రద్దీగా ఉన్న కెనడియన్ రైల్వే స్టేషన్‌లో నడుస్తున్నప్పుడు ఎవరో పొరపాటున మీ కోట్‌కు తగిలి వెంటనే "Sorry" అన్నారు, తర్వాత ఒక అపరిచితుడు మీ వెనుక ఉన్న బ్రోచర్ అందుకోవడానికి "Sorry" అన్నారు. ఈ అలవాటుకు సాధారణంగా అర్థం ఏమిటి?</div>
+    <ul class="quiz-options">
+      <li><span class="opt-letter">A</span><span>వారు తీవ్రమైన వ్యక్తిగత తప్పును అధికారికంగా ఒప్పుకుని వాదనను ఆశిస్తున్నారు.</span></li>
+      <li><span class="opt-letter">B</span><span>ఉమ్మడి స్థలాలను స్నేహపూర్వకంగా, సామరస్యంగా ఉంచడానికి వారు "sorry" ను మర్యాదపూర్వక సామాజిక సౌజన్యంగా వాడుతున్నారు.</span></li>
+      <li><span class="opt-letter">C</span><span>మీరు స్టేషన్‌లో నిలబడినందుకు వారు విసుగు చెంది మిమ్మల్ని వెళ్లిపోమంటున్నారు.</span></li>
+      <li><span class="opt-letter">D</span><span>మీకు ఇంగ్లీష్ లేదా ఫ్రెంచ్ రాదని వారు ఊహిస్తున్నారు.</span></li>
+      <li><span class="opt-letter">E</span><span>మీరు వారికి టిప్ లేదా ఏదైనా ఉపకారం చేయాలని సూచిస్తున్నారు.</span></li>
+    </ul>
+  </div>
+
+  <div class="quiz-q avoid-break">
+    <div class="quiz-q-header">
+      <span class="quiz-q-num">ప్రశ్న 5</span>
+      <span class="quiz-q-tag">ఆస్ట్రేలియా · ఆచారాలు & సంప్రదాయాలు</span>
+    </div>
+    <div class="quiz-q-stem">ఆస్ట్రేలియాలో ఒక పొరుగువారు మిమ్మల్ని శనివారం మధ్యాహ్నం ఇంటి వెనుక బార్బెక్యూ ("బార్బీ") కి ఆహ్వానించి సందేశంలో "BYO" అని రాశారు. దీని అర్థం ఏమిటి?</div>
+    <ul class="quiz-options">
+      <li><span class="opt-letter">A</span><span>"Be Youthful Only" — ఈ కార్యక్రమం కేవలం యువకులు మరియు విద్యార్థుల కోసం మాత్రమే.</span></li>
+      <li><span class="opt-letter">B</span><span>"Book Your Order" — నిర్ణీత మూడు-కోర్సుల మెనూ కోసం మీరు ముందుగానే హోస్ట్‌కు డబ్బు చెల్లించాలి.</span></li>
+      <li><span class="opt-letter">C</span><span>"Bring Your Own" — సహజమైన, అనధికారిక వాతావరణంలో మీ స్వంత పానీయాలు (మరియు కొన్నిసార్లు పంచుకోవడానికి మాంసం లేదా సైడ్ డిష్) తీసుకురండి.</span></li>
+      <li><span class="opt-letter">D</span><span>"Black-Tie Year-Round Occasion" — అధికారిక సాయంత్రపు దుస్తులు తప్పనిసరి.</span></li>
+      <li><span class="opt-letter">E</span><span>"Bring Your Official ID" — హోస్ట్ గేటు వద్ద పాస్‌పోర్ట్‌లు తనిఖీ చేస్తారు.</span></li>
+    </ul>
+  </div>
+
+  <div class="quiz-q avoid-break">
+    <div class="quiz-q-header">
+      <span class="quiz-q-num">ప్రశ్న 6</span>
+      <span class="quiz-q-tag">ఆస్ట్రేలియా · వరుసలో నిలబడటం</span>
+    </div>
+    <div class="quiz-q-stem">మీరు ఆస్ట్రేలియాలోని సిడ్నీ లేదా మెల్‌బోర్న్ రద్దీ రైల్వే స్టేషన్‌లో ఎస్కలేటర్‌పై వెళ్తున్నారు. తొందరలో ఉన్నవారు నడిచి దాటి వెళ్లడానికి మీరు ఏ వైపు నిలబడాలి?</div>
+    <ul class="quiz-options">
+      <li><span class="opt-letter">A</span><span>ఎడమవైపు నిలబడి, నడిచి వెళ్లేవారి కోసం కుడివైపు ఖాళీగా ఉంచండి.</span></li>
+      <li><span class="opt-letter">B</span><span>అమెరికా మరియు కెనడా లాగే కుడివైపు నిలబడి, ఎడమవైపు ఖాళీగా ఉంచండి.</span></li>
+      <li><span class="opt-letter">C</span><span>కదిలే మెట్లపై ఎవరూ నడవకుండా సరిగ్గా మధ్యలో నిలబడండి.</span></li>
+      <li><span class="opt-letter">D</span><span>ఎడమవైపు మీ బ్యాగ్ పట్టుకుని కుడివైపు వెనక్కి నడవండి.</span></li>
+      <li><span class="opt-letter">E</span><span>రోజు సమయాన్ని బట్టి ప్రతి రెండవ మెట్టుపై వైపు మార్చుకోండి.</span></li>
+    </ul>
+  </div>
+
+  <div class="quiz-q avoid-break">
+    <div class="quiz-q-header">
+      <span class="quiz-q-num">ప్రశ్న 7</span>
+      <span class="quiz-q-tag">యూరోపియన్ యూనియన్ · ప్రాంతీయ తేడాలు</span>
+    </div>
+    <div class="quiz-q-stem">మీరు యూరోపియన్ యూనియన్ లోపలే జర్మనీ నుండి స్పెయిన్‌కు మారుతున్నారు. రోజువారీ జీవనశైలిలో ఏ మార్పును మీరు ఎక్కువగా గమనించే అవకాశం ఉంది?</div>
+    <ul class="quiz-options">
+      <li><span class="opt-letter">A</span><span>స్పెయిన్‌లో రాత్రి భోజనం జర్మనీ కంటే చాలా త్వరగా (సుమారు సాయంత్రం 5:00 గంటలకు) వడ్డిస్తారు.</span></li>
+      <li><span class="opt-letter">B</span><span>జర్మనీ కంటే స్పెయిన్‌లో ఆదివారం సూపర్‌మార్కెట్ మూసివేత నియమాలు మరింత కఠినంగా ఉంటాయి.</span></li>
+      <li><span class="opt-letter">C</span><span>జర్మనీలోని త్వరగా చేసే భోజనం మరియు నిశ్శబ్ద ఆదివారాలతో పోలిస్తే, స్పెయిన్‌లో రాత్రి భోజన సమయాలు మరియు సామాజిక సాయంత్రాలు గణనీయంగా ఆలస్యంగా ప్రారంభమవుతాయి, కూడళ్లు మరియు కేఫ్ సంస్కృతి మరింత సందడిగా ఉంటాయి.</span></li>
+      <li><span class="opt-letter">D</span><span>జర్మనీకి భిన్నంగా, స్పెయిన్‌లో ప్రతి రెస్టారెంట్ రసీదుపై 25% టిప్ చట్టబద్ధంగా తప్పనిసరి.</span></li>
+      <li><span class="opt-letter">E</span><span>27 EU దేశాలూ ఒకే సమయపాలన మరియు ఆచారాలను పాటిస్తాయి కాబట్టి గమనించదగిన తేడాలు ఏవీ ఉండవు.</span></li>
+    </ul>
+  </div>
+
+  <div class="quiz-q avoid-break">
+    <div class="quiz-q-header">
+      <span class="quiz-q-num">ప్రశ్న 8</span>
+      <span class="quiz-q-tag">యూరోపియన్ యూనియన్ · మర్యాదలు</span>
+    </div>
+    <div class="quiz-q-stem">మీరు ఫ్రాన్స్ లేదా జర్మనీలో మొదటిసారి ఒక పెద్ద వయస్సు పొరుగువారిని లేదా కొత్త సూపర్‌వైజర్‌ను కలుస్తున్నారు. మొదట వారిని సంబోధించడానికి అత్యంత గౌరవప్రదమైన మార్గం ఏమిటి?</div>
+    <ul class="quiz-options">
+      <li><span class="opt-letter">A</span><span>స్నేహభావం చూపడానికి వెంటనే వారి మొదటి పేరు మరియు అనధికారిక "నువ్వు" (<em>tu</em> / <em>du</em>) వాడండి.</span></li>
+      <li><span class="opt-letter">B</span><span>వారు మార్చుకోమని ఆహ్వానించే వరకు అధికారిక "మీరు" (<em>vous</em> / <em>Sie</em>) తో పాటు మర్యాదపూర్వక బిరుదు మరియు ఇంటిపేరు వాడండి.</span></li>
+      <li><span class="opt-letter">C</span><span>వ్యాపార కార్యాలయంలో వెంటనే మూడు బుగ్గ ముద్దులతో పలకరించండి.</span></li>
+      <li><span class="opt-letter">D</span><span>వారు కనీసం రెండుసార్లు మీతో మాట్లాడే వరకు "హలో" చెప్పడం మానుకోండి.</span></li>
+      <li><span class="opt-letter">E</span><span>యూరప్‌లో ఎక్కడా అధికారిక సంబోధనలు లేవు కాబట్టి ఇంగ్లీషులో "mate" అని పిలవండి.</span></li>
+    </ul>
+  </div>
+
+  <div class="quiz-q avoid-break">
+    <div class="quiz-q-header">
+      <span class="quiz-q-num">ప్రశ్న 9</span>
+      <span class="quiz-q-tag">యూరోపియన్ యూనియన్ · వరుసలో నిలబడటం</span>
+    </div>
+    <div class="quiz-q-stem">ఐర్లాండ్ (మరియు పొరుగు UK నియమాలు) లో వరుసలో నిలబడే విధానం ఖండాంతర యూరప్‌లోని కొన్ని ప్రాంతాల చిన్న దుకాణాలు లేదా సర్వీస్ కౌంటర్లతో ఎలా పోల్చబడుతుంది?</div>
+    <ul class="quiz-options">
+      <li><span class="opt-letter">A</span><span>ఐర్లాండ్‌లో గాని, ఖండాంతర యూరప్‌లో గాని ఎలాంటి క్యూ లేదా వంతుల విధానం ఉండదు.</span></li>
+      <li><span class="opt-letter">B</span><span>ఐర్లాండ్‌లో ప్రతి బస్ స్టాప్ వద్ద కాగితపు టికెట్ మెషీన్లు ఉంటాయి, కానీ ఖండాంతర యూరప్‌లో ఎప్పుడూ టికెట్ డిస్పెన్సర్లు వాడరు.</span></li>
+      <li><span class="opt-letter">C</span><span>ఐర్లాండ్‌లో క్రమబద్ధమైన ఒకే వరుస క్యూలు ఖచ్చితంగా ఆశించబడతాయి, అయితే ఖండాంతర యూరప్‌లోని కొన్ని ప్రాంతాల్లో మీరు కాగితపు నంబర్ డిస్పెన్సర్ చూడాలి లేదా గుంపులలో మర్యాదగా "చివరివారు ఎవరు?" అని అడగాలి.</span></li>
+      <li><span class="opt-letter">D</span><span>ఐర్లాండ్‌లో ఆత్మవిశ్వాసానికి చిహ్నంగా క్యూ ముందుభాగంలోకి దూరడాన్ని ప్రోత్సహిస్తారు.</span></li>
+      <li><span class="opt-letter">E</span><span>ఖండాంతర యూరప్‌లో వచ్చిన క్రమంలో కాకుండా ఇంటిపేరు అక్షరక్రమంలో కస్టమర్లకు సేవ అందిస్తారు.</span></li>
+    </ul>
+  </div>
+
+  <div class="quiz-q avoid-break">
+    <div class="quiz-q-header">
+      <span class="quiz-q-num">ప్రశ్న 10</span>
+      <span class="quiz-q-tag">అన్ని నాలుగు గమ్యస్థానాలు · సౌజన్యం</span>
+    </div>
+    <div class="quiz-q-stem">న్యూయార్క్, టొరంటో, సిడ్నీ లేదా బెర్లిన్—ఎక్కడ ప్రయాణిస్తున్నా, మీరు ప్లాట్‌ఫారమ్‌పై వేచి ఉన్నప్పుడు రద్దీ రైలు వచ్చి తలుపులు తెరుచుకున్నాయి. సార్వత్రికంగా అత్యంత సౌజన్యవంతమైన పని ఏమిటి?</div>
+    <ul class="quiz-options">
+      <li><span class="opt-letter">A</span><span>తలుపుల సరిగ్గా మధ్యలో నిలబడి, సీటు దొరకడానికి వెంటనే లోపలికి తోసుకుని వెళ్ళండి.</span></li>
+      <li><span class="opt-letter">B</span><span>స్పీకర్‌ఫోన్‌లో గట్టిగా ఫోన్ కాల్ పూర్తి చేస్తూ మీ చేతితో తలుపులను ఆపి ఉంచండి.</span></li>
+      <li><span class="opt-letter">C</span><span>తలుపుల పక్కలకు చక్కగా తప్పుకుని, ఎక్కే ముందు దిగే ప్రయాణికులందరూ పూర్తిగా బయటకు వెళ్లేలా చూడండి.</span></li>
+      <li><span class="opt-letter">D</span><span>ప్లాట్‌ఫారమ్‌పై అడుగు పెట్టే ముందు రెండు పూర్తి రైళ్లు వెళ్లే వరకు వేచి ఉండండి.</span></li>
+      <li><span class="opt-letter">E</span><span>వెనుక తలుపుల నుండి ఎక్కే ముందు డ్రైవర్ అనుమతి అడగండి.</span></li>
+    </ul>
+  </div>
+</div>
+
+<!-- ==================== ANSWER KEY & EXPLANATIONS ==================== -->
+<div class="page-break" id="sec_answers">
+  <div class="section-eyebrow">క్విజ్ సమీక్ష</div>
+  <h1 class="page-title">జవాబుల పట్టిక & వివరణలు</h1>
+  <p class="lead-text" style="font-size: 9.0pt; margin-bottom: 9pt;">క్రింద మీ జవాబులను సరిచూసుకోండి. ప్రతి వివరణ సరైన ఎంపిక వెనుక ఉన్న రోజువారీ సాంస్కృతిక సూత్రాన్ని తెలియజేస్తుంది.</p>
+
+  <div class="answer-item avoid-break">
+    <div class="ans-badge">ప్ర.1 · <span>B</span></div>
+    <div class="ans-body">
+      <div class="ans-title">అమెరికాలో సేల్స్ ట్యాక్స్ మరియు 15%–20% టిప్</div>
+      అమెరికాలో మెనూ ధరలలో స్థానిక సేల్స్ ట్యాక్స్ ఉండదు, అది బిల్లులో కలుపుతారు. కూర్చుని తినే రెస్టారెంట్లలో పన్నుకు ముందు మొత్తంపై 15%–20% టిప్ ఇవ్వడం సాధారణం, ఎందుకంటే వెయిటర్లు తమ ఆదాయంలో ఎక్కువ భాగం టిప్‌లపై ఆధారపడతారు.
+    </div>
+  </div>
+
+  <div class="answer-item avoid-break">
+    <div class="ans-badge">ప్ర.2 · <span>C</span></div>
+    <div class="ans-body">
+      <div class="ans-title">స్నేహపూర్వక పలకరింపుగా "How are you?"</div>
+      అమెరికాలో (అలాగే కెనడా, ఆస్ట్రేలియాలో కూడా) దారిలో కలిసినప్పుడు "How are you doing?" అనేది ఆత్మీయ "హలో" లా పనిచేస్తుంది. సంక్షిప్త, ఉత్సాహభరిత సమాధానం ("Good, thanks! How about you?") ఆ క్షణం సహజ లయకు సరిపోతుంది.
+    </div>
+  </div>
+
+  <div class="answer-item avoid-break">
+    <div class="ans-badge">ప్ర.3 · <span>D</span></div>
+    <div class="ans-body">
+      <div class="ans-title">కెనడాలో ఇంట్లో చెప్పులు విప్పడం</div>
+      వర్షం, మంచు మరియు శీతాకాలపు ఉప్పు నుండి నేలను శుభ్రంగా ఉంచడానికి మరియు ఆతిథ్యమిచ్చేవారి పట్ల గౌరవం చూపడానికి కెనడియన్ ఇళ్లలో ప్రవేశద్వారం వద్దే బయటి బూట్లు విప్పడం దాదాపు సార్వత్రికం.
+    </div>
+  </div>
+
+  <div class="answer-item avoid-break">
+    <div class="ans-badge">ప్ర.4 · <span>B</span></div>
+    <div class="ans-body">
+      <div class="ans-title">కెనడియన్ల మర్యాదపూర్వక "Sorry"</div>
+      కెనడాలో "sorry" అనేది తీవ్రమైన తప్పును ఒప్పుకోవడం కంటే, చిన్న అభ్యర్థనను మృదువుగా చేయడానికి, రద్దీ క్షణాన్ని తేలికపరచడానికి లేదా సానుభూతి చూపడానికి మర్యాదపూర్వక సామాజిక సౌజన్యంగా తరచుగా ఉపయోగించబడుతుంది.
+    </div>
+  </div>
+
+  <div class="answer-item avoid-break">
+    <div class="ans-badge">ప్ర.5 · <span>C</span></div>
+    <div class="ans-body">
+      <div class="ans-title">ఆస్ట్రేలియన్ బార్బెక్యూలో "BYO"</div>
+      "BYO" అంటే "Bring Your Own" (మీ స్వంతం తెచ్చుకోండి). అనధికారిక ఆస్ట్రేలియన్ బార్బెక్యూలలో (మరియు కొన్ని రెస్టారెంట్లలో) అతిథులు తమ స్వంత పానీయాలు—కొన్నిసార్లు పంచుకోవడానికి మాంసం లేదా సలాడ్—తెచ్చుకుంటారు, ఇది ఆస్ట్రేలియా సహజ, సమానత్వ ఆతిథ్య శైలిని ప్రతిబింబిస్తుంది.
+    </div>
+  </div>
+
+  <div class="answer-item avoid-break">
+    <div class="ans-badge">ప్ర.6 · <span>A</span></div>
+    <div class="ans-body">
+      <div class="ans-title">ఆస్ట్రేలియన్ ఎస్కలేటర్లపై ఎడమవైపు నిలబడటం</div>
+      ఆస్ట్రేలియాలో రోడ్డుకు ఎడమవైపు వాహనాలు నడుపుతారు కాబట్టి పాదచారుల ప్రవాహం కూడా అదే వైపు ఉంటుంది: ఎస్కలేటర్లపై ఎడమవైపు నిలబడి, నడిచేవారి కోసం కుడివైపు ఖాళీగా ఉంచండి—ఇది అమెరికా, కెనడా మరియు యూరప్‌కు వ్యతిరేకం.
+    </div>
+  </div>
+
+  <div class="answer-item avoid-break">
+    <div class="ans-badge">ప్ర.7 · <span>C</span></div>
+    <div class="ans-body">
+      <div class="ans-title">ఉత్తర/మధ్య vs. దక్షిణ యూరోపియన్ జీవన లయలు</div>
+      EU లోని 27 సభ్య దేశాలకు విభిన్న దైనందిన సమయపాలనలు ఉన్నాయి. జర్మనీ నుండి స్పెయిన్‌కు వెళ్లడం వల్ల సాధారణంగా రాత్రి భోజనం ఆలస్యంగా (తరచుగా 8:30–10:00 PM) మరియు సందడిగల సాయంత్రపు కూడళ్లు కనిపిస్తాయి, జర్మనీలో త్వరగా భోజనం, కఠినమైన ఆదివారం నిశ్శబ్దం మరియు దుకాణాల మూసివేత ఉంటాయి.
+    </div>
+  </div>
+
+  <div class="answer-item avoid-break">
+    <div class="ans-badge">ప్ర.8 · <span>B</span></div>
+    <div class="ans-body">
+      <div class="ans-title">ఫ్రాన్స్ మరియు జర్మనీలో మొదటి పరిచయంలో అధికారిక "మీరు"</div>
+      ఫ్రాన్స్, జర్మనీ మరియు అనేక ఇతర ఖండాంతర యూరోపియన్ దేశాలలో అధికారిక "మీరు" (<em>vous</em> / <em>Sie</em>) మరియు మర్యాదపూర్వక బిరుదులతో ప్రారంభించడం గౌరవాన్ని చూపుతుంది. పెద్దవారు లేదా సీనియర్ సహోద్యోగి మొదటి పేరుకు మారమని సూచించే వరకు వేచి ఉండండి.
+    </div>
+  </div>
+
+  <div class="answer-item avoid-break">
+    <div class="ans-badge">ప్ర.9 · <span>C</span></div>
+    <div class="ans-body">
+      <div class="ans-title">ఐర్లాండ్ vs. ఖండాంతర యూరప్‌లో క్యూ</div>
+      ఐర్లాండ్ (పొరుగు UK లాగే) కఠినమైన, క్రమబద్ధమైన ఒకే వరుస క్యూను పాటిస్తుంది. ఖండాంతర యూరప్‌లోని చాలా ప్రాంతాల్లో రద్దీ బేకరీలు, ఫార్మసీలు మరియు కార్యాలయాలు తరచుగా కాగితపు నంబర్ డిస్పెన్సర్లను వాడుతాయి, లేదా గుంపులలో మీ వంతును కాపాడుకోవడానికి మర్యాదగా "చివరివారు ఎవరు?" అని అడగవచ్చు.
+    </div>
+  </div>
+
+  <div class="answer-item avoid-break">
+    <div class="ans-badge">ప్ర.10 · <span>C</span></div>
+    <div class="ans-body">
+      <div class="ans-title">సార్వత్రిక ప్రజా రవాణా సౌజన్యం</div>
+      అమెరికా, కెనడా, ఆస్ట్రేలియా మరియు EU అన్నింటిలోనూ పక్కకు తప్పుకుని దిగే ప్రయాణికులు రైలు లేదా బస్సు నుండి పూర్తిగా బయటకు వెళ్లేలా చూడటం ప్రయాణాన్ని అందరికీ సురక్షితంగా, సులభంగా మరియు గౌరవప్రదంగా ఉంచుతుంది.
+    </div>
+  </div>
+
+  <div class="closing-box avoid-break">
+    <h3>ఆత్మీయమైన & ఆత్మవిశ్వాసంతో కూడిన కొత్త అధ్యాయానికి శుభాకాంక్షలు</h3>
+    <p>కొత్త దేశానికి అలవాటు పడటానికి పరిపూర్ణత కాదు—ఓపిక అవసరం. మీరు నేర్చుకునే ప్రతి స్థానిక ఆచారం మీ కొత్త ప్రదేశాన్ని సొంత ఇల్లుగా భావించడానికి మరో వంతెన అవుతుంది. ఆసక్తితో ఉండండి, తరచుగా నవ్వండి, సందేహం ఉన్నప్పుడు అడగండి మరియు మీ స్వంత నేపథ్యం, సంప్రదాయాలు కూడా మీరు చేరుతున్న సమాజాన్ని మరింత సుసంపన్నం చేస్తాయని గుర్తుంచుకోండి. కొత్త ఇంటికి స్వాగతం!</p>
+  </div>
+</div>
+
+</body>
+</html>

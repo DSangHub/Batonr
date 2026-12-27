@@ -1,0 +1,1708 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>نئے گھر میں خوش آمدید — روزمرہ ثقافت اور آداب کے لیے نئے آنے والوں کی رہنما کتابچہ</title>
+<style>
+  /* ================= PAGE SETUP ================= */
+  @page {
+    size: letter portrait;
+    margin: 0.64in 0.60in 0.66in 0.60in;
+    @top-left {
+      content: "امریکہ · کینیڈا · آسٹریلیا · یورپی یونین";
+      font-family: 'Noto Naskh Arabic', 'Noto Sans Arabic', sans-serif;
+      font-size: 7.2pt;
+      font-weight: 600;
+      letter-spacing: 0;
+      white-space: nowrap;
+      color: #7A8699;
+      border-bottom: 0.5pt solid #E2DFD9;
+      padding-bottom: 5pt;
+      margin-bottom: 9pt;
+    }
+    @top-right {
+      content: "نئے گھر میں خوش آمدید · نئے آنے والوں کا رہنما";
+      font-family: 'Noto Naskh Arabic', 'Noto Sans Arabic', sans-serif;
+      font-size: 7.2pt;
+      font-weight: 600;
+      letter-spacing: 0;
+      white-space: nowrap;
+      color: #7A8699;
+      border-bottom: 0.5pt solid #E2DFD9;
+      padding-bottom: 5pt;
+      margin-bottom: 9pt;
+    }
+    @bottom-left {
+      content: "صفحہ " counter(page) " از " counter(pages) "";
+      font-family: 'Noto Naskh Arabic', 'Noto Sans Arabic', sans-serif;
+      font-size: 7.5pt; font-weight: 600; color: #1B365D;
+      letter-spacing: 0;
+      white-space: nowrap;
+      border-top: 0.5pt solid #E2DFD9;
+      padding-top: 5pt;
+    }
+    @bottom-right {
+      content: "مقامی روایات، ثقافتی تہوار، آداب، قطار اور شائستگی";
+      font-family: 'Noto Naskh Arabic', 'Noto Sans Arabic', sans-serif;
+      font-size: 7.2pt; color: #8A94A6;
+      letter-spacing: 0;
+      white-space: nowrap;
+      border-top: 0.5pt solid #E2DFD9;
+      padding-top: 5pt;
+    }
+  }
+
+  @page :first {
+    margin: 0;
+    @top-left { content: none; border: none; }
+    @top-right { content: none; border: none; }
+    @bottom-left { content: none; border: none; }
+    @bottom-right { content: none; border: none; }
+  }
+
+  /* ================= BASE TYPOGRAPHY ================= */
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
+    font-size: 8.9pt;
+    line-height: 1.48;
+    color: #232931;
+    background: #FFFFFF;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    letter-spacing: 0;
+  }
+
+  h1, h2, h3, .serif {
+    font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
+    letter-spacing: 0;
+  }
+
+  p {
+    margin-bottom: 7pt;
+  }
+
+  strong {
+    color: #1B365D;
+    font-weight: 700;
+  }
+
+  .page-break {
+    page-break-before: always;
+    break-before: page;
+  }
+
+  .avoid-break {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  /* ================= COVER PAGE ================= */
+  .cover {
+    width: 8.5in;
+    height: 11in;
+    background: linear-gradient(155deg, #162C4E 0%, #1B365D 55%, #23496D 100%);
+    color: #FFFFFF;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 0.82in 0.80in 0.78in 0.80in;
+  }
+
+  .cover-accent-bar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0.22in;
+    height: 100%;
+    background: linear-gradient(180deg, #D96B43 0%, #E6A15C 50%, #3E8E87 100%);
+  }
+
+  .cover-bg-shape {
+    position: absolute;
+    right: -1.1in;
+    top: -0.9in;
+    width: 5.2in;
+    height: 5.2in;
+    opacity: 0.08;
+    pointer-events: none;
+  }
+
+  .cover-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1pt solid rgba(255,255,255,0.2);
+    padding-bottom: 14pt;
+    position: relative;
+    z-index: 2;
+  }
+
+  .cover-kicker {
+    font-size: 9pt;
+    font-weight: 700;
+    color: #F2B880;
+  }
+
+  .cover-edition {
+    font-size: 8.5pt;
+    color: rgba(255,255,255,0.78);
+  }
+
+  .cover-hero {
+    margin-top: 0.45in;
+    position: relative;
+    z-index: 2;
+  }
+
+  .cover-emblem {
+    margin-bottom: 18pt;
+  }
+
+  .cover-title {
+    font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
+    font-size: 36pt;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #FFFFFF;
+    margin-bottom: 14pt;
+  }
+
+  .cover-subtitle {
+    font-size: 12.5pt;
+    font-weight: 400;
+    line-height: 1.55;
+    color: rgba(255,255,255,0.90);
+    max-width: 5.8in;
+    margin-bottom: 24pt;
+  }
+
+  .cover-regions {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10pt;
+    margin-bottom: 24pt;
+  }
+
+  .cover-region-pill {
+    background: rgba(255,255,255,0.1);
+    border: 1pt solid rgba(255,255,255,0.22);
+    border-radius: 6pt;
+    padding: 9pt 8pt;
+    text-align: center;
+  }
+
+  .cover-region-code {
+    font-size: 7.5pt;
+    font-weight: 700;
+    color: #F2B880;
+    margin-bottom: 3pt;
+  }
+
+  .cover-region-name {
+    font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
+    font-size: 10.5pt;
+    font-weight: 700;
+    color: #FFFFFF;
+  }
+
+  .cover-topics-box {
+    background: rgba(255,255,255,0.07);
+    border-left: 3pt solid #D96B43;
+    border-radius: 0 6pt 6pt 0;
+    padding: 13pt 16pt;
+    max-width: 6.3in;
+  }
+
+  .cover-topics-label {
+    font-size: 8.2pt;
+    font-weight: 700;
+    color: #F2B880;
+    margin-bottom: 6pt;
+  }
+
+  .cover-topics-list {
+    font-size: 9.5pt;
+    line-height: 1.6;
+    color: rgba(255,255,255,0.92);
+  }
+
+  .cover strong {
+    color: #FFFFFF;
+    font-weight: 700;
+  }
+
+  .cover-footer {
+    border-top: 1pt solid rgba(255,255,255,0.2);
+    padding-top: 13pt;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 12pt;
+    position: relative;
+    z-index: 2;
+  }
+
+  .cover-footer-note {
+    font-size: 8.3pt;
+    line-height: 1.5;
+    color: rgba(255,255,255,0.78);
+    max-width: 4.5in;
+  }
+
+  .cover-badge {
+    background: #D96B43;
+    color: #FFFFFF;
+    font-size: 8.2pt;
+    font-weight: 700;
+    padding: 6pt 12pt;
+    border-radius: 4pt;
+    white-space: nowrap;
+  }
+
+  /* ================= SECTION & CHAPTER HEADERS ================= */
+  .section-eyebrow {
+    font-size: 8pt;
+    font-weight: 700;
+    color: #C85A32;
+    margin-bottom: 3pt;
+  }
+
+  .page-title {
+    font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
+    font-size: 20pt;
+    font-weight: 700;
+    color: #1B365D;
+    line-height: 1.25;
+    margin-bottom: 9pt;
+  }
+
+  .lead-text {
+    font-size: 9.6pt;
+    line-height: 1.56;
+    color: #3B4656;
+    margin-bottom: 12pt;
+  }
+
+  .region-banner {
+    background: #FAF8F5;
+    border: 1pt solid #E5E0D8;
+    border-left: 4.5pt solid #1B365D;
+    border-radius: 6pt;
+    padding: 10pt 14pt;
+    margin-bottom: 10pt;
+  }
+
+  .region-banner.us { border-left-color: #1B365D; }
+  .region-banner.ca { border-left-color: #B83A3A; }
+  .region-banner.au { border-left-color: #2E6F6B; }
+  .region-banner.eu { border-left-color: #C85A32; }
+
+  .region-banner-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5pt;
+    gap: 8pt;
+  }
+
+  .region-banner h1 {
+    font-size: 19pt;
+    color: #1B365D;
+    line-height: 1.25;
+  }
+
+  .region-tag {
+    font-size: 7.8pt;
+    font-weight: 700;
+    color: #FFFFFF;
+    background: #1B365D;
+    padding: 3pt 8pt;
+    border-radius: 3pt;
+    white-space: nowrap;
+  }
+
+  .region-banner.ca .region-tag { background: #B83A3A; }
+  .region-banner.au .region-tag { background: #2E6F6B; }
+  .region-banner.eu .region-tag { background: #C85A32; }
+
+  .region-intro {
+    font-size: 9pt;
+    line-height: 1.52;
+    color: #3B4656;
+    margin-bottom: 0;
+  }
+
+  /* ================= TOPIC BLOCKS ================= */
+  .topic-card {
+    margin-bottom: 8pt;
+    padding-bottom: 6.5pt;
+    border-bottom: 0.6pt solid #EAE6DF;
+  }
+
+  .topic-card:last-of-type {
+    border-bottom: none;
+    margin-bottom: 7pt;
+  }
+
+  .topic-header {
+    display: flex;
+    align-items: center;
+    gap: 7pt;
+    margin-bottom: 4.5pt;
+  }
+
+  .topic-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 18pt;
+    height: 18pt;
+    border-radius: 50%;
+    background: #1B365D;
+    color: #FFFFFF;
+    font-family: 'Noto Naskh Arabic', 'Noto Sans Arabic', sans-serif;
+    font-size: 8pt;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  .ca-theme .topic-num { background: #B83A3A; }
+  .au-theme .topic-num { background: #2E6F6B; }
+  .eu-theme .topic-num { background: #C85A32; }
+
+  .topic-title {
+    font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
+    font-size: 11.8pt;
+    font-weight: 700;
+    color: #1B365D;
+  }
+
+  .topic-list {
+    margin-left: 15pt;
+    margin-top: 3pt;
+    margin-bottom: 3pt;
+  }
+
+  .topic-list li {
+    margin-bottom: 3pt;
+    padding-left: 2pt;
+  }
+
+  .topic-list li::marker {
+    color: #C85A32;
+  }
+
+  /* ================= CALLOUT BOXES ================= */
+  .callout {
+    background: #F4F7FA;
+    border: 0.8pt solid #D5E0EC;
+    border-left: 3.5pt solid #2E6F6B;
+    border-radius: 5pt;
+    padding: 9pt 12pt;
+    margin-top: 7pt;
+    margin-bottom: 9pt;
+  }
+
+  .callout.warm {
+    background: #FDF7F2;
+    border-color: #F0D9C8;
+    border-left-color: #C85A32;
+  }
+
+  .callout-title {
+    font-size: 8.4pt;
+    font-weight: 700;
+    color: #2E6F6B;
+    margin-bottom: 4pt;
+  }
+
+  .callout.warm .callout-title {
+    color: #B64924;
+  }
+
+  .callout p {
+    font-size: 8.7pt;
+    line-height: 1.5;
+    margin-bottom: 0;
+    color: #2D3748;
+  }
+
+  /* ================= TABLE OF CONTENTS ================= */
+  .toc-box {
+    background: #FAF8F5;
+    border: 1pt solid #E5E0D8;
+    border-radius: 7pt;
+    padding: 13pt 16pt;
+    margin-top: 10pt;
+    margin-bottom: 12pt;
+  }
+
+  .toc-heading {
+    font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
+    font-size: 12.5pt;
+    font-weight: 700;
+    color: #1B365D;
+    margin-bottom: 9pt;
+    padding-bottom: 5pt;
+    border-bottom: 1pt solid #E2DFD9;
+  }
+
+  .toc-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    padding: 4.5pt 0;
+    border-bottom: 0.5pt dotted #D4CFC7;
+    gap: 8pt;
+  }
+
+  .toc-row:last-child {
+    border-bottom: none;
+  }
+
+  .toc-left {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 6pt;
+  }
+
+  .toc-sec {
+    font-size: 7.8pt;
+    font-weight: 700;
+    color: #C85A32;
+    min-width: 50pt;
+  }
+
+  .toc-name {
+    font-weight: 700;
+    color: #1B365D;
+    font-size: 9.2pt;
+  }
+
+  .toc-desc {
+    font-size: 8.2pt;
+    color: #5A6577;
+    margin-left: 3pt;
+  }
+
+  .toc-page {
+    font-family: 'Noto Naskh Arabic', 'Noto Sans Arabic', sans-serif;
+    font-weight: 700;
+    color: #1B365D;
+    font-size: 9.2pt;
+    padding-left: 10pt;
+    flex-shrink: 0;
+  }
+
+  /* ================= TWO-COLUMN GRID FOR EU SUBREGIONS ================= */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10pt;
+    margin-top: 6pt;
+    margin-bottom: 10pt;
+  }
+
+  .mini-card {
+    background: #FAF8F5;
+    border: 0.8pt solid #E4DFD7;
+    border-radius: 5pt;
+    padding: 9pt 11pt;
+  }
+
+  .mini-card h4 {
+    font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
+    font-size: 9.8pt;
+    color: #1B365D;
+    margin-bottom: 4pt;
+  }
+
+  .mini-card p {
+    font-size: 8.4pt;
+    line-height: 1.48;
+    margin-bottom: 0;
+    color: #343E4D;
+  }
+
+  /* ================= COMPARISON TABLE ================= */
+  table.compare-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 7.8pt;
+    line-height: 1.38;
+    margin-top: 7pt;
+    margin-bottom: 9pt;
+  }
+
+  table.compare-table th {
+    background: #1B365D;
+    color: #FFFFFF;
+    font-weight: 700;
+    text-align: left;
+    padding: 5.5pt 6pt;
+    border: 0.6pt solid #1B365D;
+    font-size: 8.0pt;
+  }
+
+  table.compare-table th:first-child {
+    width: 14%;
+    background: #142947;
+  }
+
+  table.compare-table td {
+    padding: 5pt 6pt;
+    border: 0.6pt solid #DDD8D0;
+    vertical-align: top;
+    color: #2A323D;
+  }
+
+  table.compare-table tr:nth-child(even) td {
+    background: #FAF8F5;
+  }
+
+  table.compare-table td:first-child {
+    font-weight: 700;
+    color: #1B365D;
+    background: #F2F5F9;
+  }
+
+  /* ================= QUIZ STYLING ================= */
+  .quiz-intro-bar {
+    background: #FAF8F5;
+    border: 1pt solid #E5E0D8;
+    border-left: 4pt solid #C85A32;
+    border-radius: 5pt;
+    padding: 9pt 13pt;
+    margin-bottom: 10pt;
+  }
+
+  .quiz-q {
+    margin-bottom: 7pt;
+    padding: 7pt 9.5pt;
+    border: 0.7pt solid #E4DFD7;
+    border-radius: 5pt;
+    background: #FFFFFF;
+  }
+
+  .quiz-q-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4pt;
+    gap: 6pt;
+  }
+
+  .quiz-q-num {
+    font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
+    font-size: 10pt;
+    font-weight: 700;
+    color: #1B365D;
+  }
+
+  .quiz-q-tag {
+    font-size: 7.4pt;
+    font-weight: 600;
+    color: #2E6F6B;
+    background: #EAF3F2;
+    padding: 2pt 6pt;
+    border-radius: 3pt;
+    white-space: nowrap;
+  }
+
+  .quiz-q-stem {
+    font-size: 8.7pt;
+    font-weight: 700;
+    color: #1F2630;
+    margin-bottom: 4pt;
+  }
+
+  .quiz-options {
+    list-style: none;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .quiz-options li {
+    display: flex;
+    align-items: flex-start;
+    gap: 6pt;
+    font-size: 8.1pt;
+    line-height: 1.38;
+    margin-bottom: 2.2pt;
+    color: #2E3744;
+  }
+
+  .opt-letter {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 13pt;
+    height: 13pt;
+    border-radius: 50%;
+    border: 0.9pt solid #8A99AE;
+    color: #1B365D;
+    font-family: 'Inter', 'Noto Sans', sans-serif;
+    font-size: 7.4pt;
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 1pt;
+  }
+
+  /* ================= ANSWER KEY ================= */
+  .answer-item {
+    display: flex;
+    gap: 9pt;
+    padding: 4.5pt 8pt;
+    border-bottom: 0.5pt solid #E6E2DA;
+    align-items: flex-start;
+  }
+
+  .answer-item:nth-child(odd) {
+    background: #FAF8F5;
+    border-radius: 4pt;
+  }
+
+  .ans-badge {
+    min-width: 48pt;
+    text-align: center;
+    background: #1B365D;
+    color: #FFFFFF;
+    font-family: 'Noto Naskh Arabic', 'Noto Sans Arabic', sans-serif;
+    font-weight: 700;
+    font-size: 8.2pt;
+    padding: 3.5pt 6pt;
+    border-radius: 4pt;
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+
+  .ans-badge span {
+    color: #F2B880;
+    font-family: 'Inter', 'Noto Sans', sans-serif;
+  }
+
+  .ans-body {
+    font-size: 8.1pt;
+    line-height: 1.38;
+    color: #2A323D;
+  }
+
+  .ans-title {
+    font-weight: 700;
+    color: #1B365D;
+    margin-bottom: 2pt;
+  }
+
+  .closing-box {
+    margin-top: 9pt;
+    background: linear-gradient(135deg, #1B365D 0%, #244A70 100%);
+    color: #FFFFFF;
+    border-radius: 6pt;
+    padding: 10pt 14pt;
+  }
+
+  .closing-box h3 {
+    font-size: 11.5pt;
+    color: #F2B880;
+    margin-bottom: 4pt;
+  }
+
+  .closing-box p {
+    font-size: 8.7pt;
+    line-height: 1.5;
+    color: rgba(255,255,255,0.92);
+    margin-bottom: 0;
+  }
+
+  /* ================= WELCOME PRINCIPLES GRID ================= */
+  .principles-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 9pt;
+    margin-top: 9pt;
+    margin-bottom: 9pt;
+  }
+
+  .principle-card {
+    background: #F4F7FA;
+    border: 0.7pt solid #D9E2EC;
+    border-radius: 5pt;
+    padding: 8.5pt 9.5pt;
+  }
+
+  .principle-card h4 {
+    font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
+    font-size: 9.5pt;
+    color: #1B365D;
+    margin-bottom: 3pt;
+  }
+
+  .principle-card p {
+    font-size: 8.2pt;
+    line-height: 1.46;
+    color: #3B4656;
+    margin-bottom: 0;
+  }
+
+  /* ================= RTL MIRRORING ================= */
+  .cover-accent-bar { left: auto; right: 0; }
+  .cover-bg-shape { right: auto; left: -1.1in; }
+  .cover-topics-box {
+    border-left: none;
+    border-right: 3pt solid #D96B43;
+    border-radius: 6pt 0 0 6pt;
+  }
+  .region-banner {
+    border-left: 1pt solid #E5E0D8;
+    border-right: 4.5pt solid #1B365D;
+  }
+  .region-banner.us { border-left-color: #E5E0D8; border-right-color: #1B365D; }
+  .region-banner.ca { border-left-color: #E5E0D8; border-right-color: #B83A3A; }
+  .region-banner.au { border-left-color: #E5E0D8; border-right-color: #2E6F6B; }
+  .region-banner.eu { border-left-color: #E5E0D8; border-right-color: #C85A32; }
+  .callout {
+    border-left: 0.8pt solid #D5E0EC;
+    border-right: 3.5pt solid #2E6F6B;
+  }
+  .callout.warm {
+    border-left-color: #F0D9C8;
+    border-right-color: #C85A32;
+  }
+  .quiz-intro-bar {
+    border-left: 1pt solid #E5E0D8;
+    border-right: 4pt solid #C85A32;
+  }
+  .topic-list {
+    margin-left: 0;
+    margin-right: 16pt;
+  }
+  .topic-list li {
+    padding-left: 0;
+    padding-right: 2pt;
+  }
+  .toc-desc {
+    margin-left: 0;
+    margin-right: 4pt;
+  }
+  .toc-page {
+    padding-left: 0;
+    padding-right: 10pt;
+  }
+  table.compare-table th {
+    text-align: right;
+  }
+  table.compare-table td {
+    text-align: right;
+  }
+  .ans-badge {
+    direction: rtl;
+  }
+
+
+  body { font-size: 8.1pt; line-height: 2.02; }
+  .cover-title { font-size: 32pt; line-height: 1.65; margin-bottom: 10pt; }
+  .cover-subtitle { font-size: 10.8pt; line-height: 1.95; margin-bottom: 18pt; }
+  .cover-region-name { font-size: 9.5pt; line-height: 1.7; }
+  .cover-topics-list { font-size: 8.5pt; line-height: 1.95; }
+  .cover-footer-note { font-size: 7.6pt; line-height: 1.85; }
+  .page-title { font-size: 17pt; line-height: 1.7; margin-bottom: 6pt; }
+  .lead-text { font-size: 8.4pt; line-height: 2.02; margin-bottom: 9pt; }
+  .region-banner h1 { font-size: 16.5pt; line-height: 1.65; }
+  .region-intro { font-size: 8.2pt; line-height: 1.95; }
+  .topic-title { font-size: 10.5pt; line-height: 1.75; }
+  .topic-card { margin-bottom: 6pt; padding-bottom: 5pt; }
+  .topic-list li { margin-bottom: 2.5pt; }
+  .callout p { font-size: 7.9pt; line-height: 1.92; }
+  .callout-title { font-size: 8.0pt; line-height: 1.7; }
+  .principle-card h4 { font-size: 8.8pt; line-height: 1.75; }
+  .principle-card p { font-size: 7.6pt; line-height: 1.9; }
+  .toc-box { padding: 10pt 14pt; }
+  .toc-row { padding: 3pt 0; }
+  .toc-name { font-size: 8.4pt; }
+  .toc-desc { font-size: 7.5pt; }
+  .mini-card h4 { font-size: 8.8pt; line-height: 1.75; }
+  .mini-card p { font-size: 7.7pt; line-height: 1.9; }
+  table.compare-table { font-size: 7.1pt; line-height: 1.82; }
+  table.compare-table th { font-size: 7.4pt; padding: 4pt 5pt; line-height: 1.7; }
+  table.compare-table td { padding: 3.5pt 5pt; }
+  .quiz-q { padding: 5.5pt 8.5pt; margin-bottom: 5.5pt; }
+  .quiz-q-num { font-size: 9pt; line-height: 1.65; }
+  .quiz-q-stem { font-size: 7.9pt; line-height: 1.92; margin-bottom: 3pt; }
+  .quiz-options li { font-size: 7.4pt; line-height: 1.85; margin-bottom: 1.5pt; }
+  .opt-letter { margin-top: 4pt; }
+  .answer-item { padding: 3.5pt 7pt; }
+  .ans-body { font-size: 7.4pt; line-height: 1.86; }
+  .ans-title { font-size: 7.8pt; line-height: 1.75; }
+  .closing-box h3 { font-size: 10pt; line-height: 1.7; }
+  .closing-box p { font-size: 7.9pt; line-height: 1.92; }
+
+</style>
+</head>
+<body>
+
+<!-- ==================== PAGE 1: COVER ==================== -->
+<div class="cover">
+  <div class="cover-accent-bar"></div>
+  <svg class="cover-bg-shape" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="100" cy="100" r="92" stroke="white" stroke-width="2"/>
+    <circle cx="100" cy="100" r="68" stroke="white" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <circle cx="100" cy="100" r="42" stroke="white" stroke-width="1.5"/>
+    <line x1="100" y1="4" x2="100" y2="196" stroke="white" stroke-width="1.2"/>
+    <line x1="4" y1="100" x2="196" y2="100" stroke="white" stroke-width="1.2"/>
+    <polygon points="100,18 112,88 182,100 112,112 100,182 88,112 18,100 88,88" fill="white" fill-opacity="0.35"/>
+  </svg>
+
+  <div class="cover-top">
+    <div class="cover-kicker">نئے آنے والوں کے لیے تعارفی کتابچہ</div>
+    <div class="cover-edition">عملی ثقافتی رہنما</div>
+  </div>
+
+  <div class="cover-hero">
+    <div class="cover-emblem">
+      <svg width="54" height="54" viewBox="0 0 54 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="27" cy="27" r="25" stroke="#F2B880" stroke-width="1.8"/>
+        <circle cx="27" cy="27" r="18" stroke="rgba(255,255,255,0.35)" stroke-width="1"/>
+        <polygon points="27,7 31,23 47,27 31,31 27,47 23,31 7,27 23,23" fill="#D96B43"/>
+        <circle cx="27" cy="27" r="3.5" fill="#FFFFFF"/>
+      </svg>
+    </div>
+
+    <h1 class="cover-title">نئے گھر میں خوش آمدید</h1>
+    <p class="cover-subtitle">چار بڑے ممالک اور خطوں میں روزمرہ زندگی، سماجی اصولوں اور معاشرتی شائستگی سے ہم آہنگ ہونے کے لیے نئے آنے والوں کا عملی رہنما۔</p>
+
+    <div class="cover-regions">
+      <div class="cover-region-pill">
+        <div class="cover-region-code">شمالی امریکہ</div>
+        <div class="cover-region-name">ریاست ہائے متحدہ امریکہ</div>
+      </div>
+      <div class="cover-region-pill">
+        <div class="cover-region-code">شمالی امریکہ</div>
+        <div class="cover-region-name">کینیڈا</div>
+      </div>
+      <div class="cover-region-pill">
+        <div class="cover-region-code">اوشیانا</div>
+        <div class="cover-region-name">آسٹریلیا</div>
+      </div>
+      <div class="cover-region-pill">
+        <div class="cover-region-code">27 رکن ممالک</div>
+        <div class="cover-region-name">یورپی یونین</div>
+      </div>
+    </div>
+
+    <div class="cover-topics-box">
+      <div class="cover-topics-label">اس کتابچے میں شامل</div>
+      <div class="cover-topics-list">ہر منزل کے لیے <strong>پانچ روزمرہ ستون</strong>: مقامی رسم و رواج · ثقافتی روایات · آدابِ معاشرت · قطار میں کھڑے ہونا · دوسروں کے ساتھ شائستگی — ساتھ میں <strong>ایک نظر میں تقابلی جدول</strong> اور تفصیلی جوابات سمیت <strong>10 سوالات کا معلوماتی کوئز</strong>۔</div>
+    </div>
+  </div>
+
+  <div class="cover-footer">
+    <div class="cover-footer-note">نئے رہائشیوں، بین الاقوامی طلبہ، نئی جگہ منتقل ہونے والے پیشہ ور افراد اور نئے معاشرے میں بسنے والے خاندانوں کے لیے سادہ اور پُرخلوص اردو میں تیار کیا گیا۔</div>
+    <div class="cover-badge">10 سوالات کا کوئز شامل ہے</div>
+  </div>
+</div>
+
+<!-- ==================== PAGE 2: WELCOME & TABLE OF CONTENTS ==================== -->
+<div class="page-break" id="sec_welcome">
+  <div class="section-eyebrow">تعارف</div>
+  <h1 class="page-title">اپنے نئے گھر میں خوش آمدید</h1>
+  <p class="lead-text">نئے ملک میں منتقل ہونا پُرجوش، مفید اور کبھی کبھار حیران کن تجربہ ہوتا ہے۔ مقامی زبان آنے کے باوجود روزمرہ عادتیں—جیسے لوگ کیسے سلام دعا کرتے ہیں، کیفے میں قطار کیسے بنتی ہے، ویٹر کو ٹپ دینی ہے یا نہیں، یا ٹرین میں کتنا فاصلہ رکھنا ہے—ان کہے اصول لگ سکتے ہیں۔ یہ کتابچہ انہی غیر تحریری اصولوں کو واضح کرتا ہے تاکہ آپ اعتماد اور سہولت کے ساتھ روزمرہ زندگی گزار سکیں۔</p>
+
+  <div class="principles-grid">
+    <div class="principle-card">
+      <h4>عمومی رجحانات، دقیانوسی تصورات نہیں</h4>
+      <p>کسی ایک ملک کا ایک ہی مزاج نہیں ہوتا۔ بڑے شہر، چھوٹے قصبے، نسلیں اور خاندان سب مختلف ہوتے ہیں۔ اس رہنما کو سخت قانون نہیں بلکہ ایک کارآمد ابتدائی نقشہ سمجھیں۔</p>
+    </div>
+    <div class="principle-card">
+      <h4>مشاہدہ کریں اور نرمی سے پوچھیں</h4>
+      <p>جب یقین نہ ہو تو آس پاس کے مقامی لوگوں کو دیکھیں—یا سادگی سے پوچھ لیں۔ زیادہ تر لوگ حقیقی دلچسپی رکھنے والے نئے فرد کو مقامی عادت سمجھا کر خوش ہوتے ہیں۔</p>
+    </div>
+    <div class="principle-card">
+      <h4>خوش اخلاقی بہت کام آتی ہے</h4>
+      <p>چھوٹی غلطیاں سب سے ہوتی ہیں۔ ایک شائستہ مسکراہٹ، سادہ سا «شکریہ» اور مشترکہ جگہوں کا احترام اس کتابچے کے ہر ملک میں سراہا جاتا ہے۔</p>
+    </div>
+  </div>
+
+  <div class="toc-box">
+    <div class="toc-heading">فہرستِ مضامین</div>
+    <div class="toc-row">
+      <div class="toc-left">
+        <span class="toc-sec">خوش آمدید</span>
+        <span class="toc-name">اس رہنما کو کیسے استعمال کریں</span>
+        <span class="toc-desc">— بنیادی اصول اور علاقائی تنوع</span>
+      </div>
+      <span class="toc-page">2</span>
+    </div>
+    <div class="toc-row">
+      <div class="toc-left">
+        <span class="toc-sec">حصہ 1</span>
+        <span class="toc-name">ریاست ہائے متحدہ امریکہ</span>
+        <span class="toc-desc">— رسم و رواج، روایات، آداب، قطار اور شائستگی</span>
+      </div>
+      <span class="toc-page">3</span>
+    </div>
+    <div class="toc-row">
+      <div class="toc-left">
+        <span class="toc-sec">حصہ 2</span>
+        <span class="toc-name">کینیڈا</span>
+        <span class="toc-desc">— رسم و رواج، روایات، آداب، قطار اور شائستگی</span>
+      </div>
+      <span class="toc-page">5</span>
+    </div>
+    <div class="toc-row">
+      <div class="toc-left">
+        <span class="toc-sec">حصہ 3</span>
+        <span class="toc-name">آسٹریلیا</span>
+        <span class="toc-desc">— رسم و رواج، روایات، آداب، قطار اور شائستگی</span>
+      </div>
+      <span class="toc-page">7</span>
+    </div>
+    <div class="toc-row">
+      <div class="toc-left">
+        <span class="toc-sec">حصہ 4</span>
+        <span class="toc-name">یورپی یونین</span>
+        <span class="toc-desc">— مشترکہ اصول اور 27 ممالک میں اہم علاقائی فرق</span>
+      </div>
+      <span class="toc-page">9</span>
+    </div>
+    <div class="toc-row">
+      <div class="toc-left">
+        <span class="toc-sec">حوالہ</span>
+        <span class="toc-name">ایک نظر میں علاقائی تقابل</span>
+        <span class="toc-desc">— چاروں منزلوں کا پہلو بہ پہلو خلاصہ</span>
+      </div>
+      <span class="toc-page">12</span>
+    </div>
+    <div class="toc-row">
+      <div class="toc-left">
+        <span class="toc-sec">کوئز</span>
+        <span class="toc-name">نئے آنے والوں کا معلوماتی کوئز</span>
+        <span class="toc-desc">— 10 کثیر الانتخابی سوالات (ہر سوال کے 5 اختیارات، A–E)</span>
+      </div>
+      <span class="toc-page">13</span>
+    </div>
+    <div class="toc-row">
+      <div class="toc-left">
+        <span class="toc-sec">جوابات</span>
+        <span class="toc-name">جوابات اور وضاحتیں</span>
+        <span class="toc-desc">— اپنا اسکور جانچیں اور اہم نکات دہرائیں</span>
+      </div>
+      <span class="toc-page">16</span>
+    </div>
+  </div>
+
+  <div class="callout warm avoid-break">
+    <div class="callout-title">ہر منزل کے باب کی ترتیب</div>
+    <p>ہر منزل کا باب بعینہ ایک ہی پانچ حصوں پر مشتمل ہے—<strong>1. مقامی رسم و رواج</strong>، <strong>2. ثقافتی روایات</strong>، <strong>3. آدابِ معاشرت</strong>، <strong>4. قطار میں کھڑے ہونا</strong>، اور <strong>5. دوسروں کے ساتھ شائستگی</strong>—تاکہ آپ اپنی منزل کا پورا باب پڑھ سکیں یا صفحہ 12 کے تقابلی جدول سے مختلف عادتوں کا موازنہ کر سکیں۔</p>
+  </div>
+</div>
+
+<!-- ==================== PART: US ==================== -->
+<div class="page-break" id="sec_us">
+  <div class="region-banner us">
+    <div class="region-banner-top">
+      <h1>ریاست ہائے متحدہ امریکہ</h1>
+      <span class="region-tag">منزل 01</span>
+    </div>
+    <p class="region-intro">امریکہ پچاس ریاستوں پر پھیلا ہوا ہے جن میں وسیع علاقائی تنوع ہے—تیز رفتار شمال مشرقی شہروں سے لے کر جنوبی ریاستوں کی گرم جوش میزبانی، مڈویسٹ کے ملنسار قصبوں اور مغربی ساحل کے پُرسکون معاشروں تک۔ تمام خطوں میں روزمرہ زندگی عموماً دوستانہ رویے، انفرادی پہل، عملی کارکردگی اور واضح ذاتی حدود کو اہمیت دیتی ہے۔</p>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">1</span>
+      <h2 class="topic-title">مقامی رسم و رواج</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>ٹپ (بخشش) اور سیلز ٹیکس:</strong> مینو اور دکان کی قیمتوں میں عموماً مقامی سیلز ٹیکس شامل <em>نہیں</em> ہوتا، بلکہ بل بناتے وقت شامل کیا جاتا ہے۔ بیٹھ کر کھانے والے ریستورانوں میں ٹیکس سے پہلے کے بل کا <strong>15%–20%</strong> ٹپ دینا معمول ہے کیونکہ بہت سے ویٹرز کی آمدنی کا بڑا حصہ ٹپ پر منحصر ہوتا ہے۔ بارٹینڈرز، حجام، رائیڈ شیئر ڈرائیورز اور فوڈ ڈیلیوری کے لیے بھی ٹپ رائج ہے—البتہ کاؤنٹر سروس کی ٹپ اسکرینیں اختیاری ہوتی ہیں۔</li>
+      <li><strong>روزمرہ مختصر گفتگو (Small Talk):</strong> لفٹ، گروسری کی قطار یا پارک میں اجنبیوں سے مختصر اور دوستانہ بات چیت عام ہے، خاص طور پر مصروف اوقات کے علاوہ۔ موسم، مقامی کھیل اور ویک اینڈ کے منصوبے محفوظ موضوعات ہیں؛ نئے جاننے والوں سے آمدنی، سیاست اور عمر پر بات کرنے سے گریز کیا جاتا ہے۔</li>
+      <li><strong>کسی کے گھر جانا:</strong> رات کے کھانے پر مدعو ہوں تو میزبان کے لیے چھوٹا تحفہ (جیسے پھول یا مٹھائی) لے جائیں۔ گھر میں جوتوں کی عادت ہر خاندان میں مختلف ہوتی ہے: کچھ لوگ دروازے پر جوتے اتارتے ہیں اور کچھ پہنے رکھتے ہیں، اس لیے داخلی راستے پر دیکھیں یا پوچھ لیں: «کیا میں جوتے اتار دوں؟»</li>
+      <li><strong>کھانا اور بچا ہوا کھانا:</strong> ریستورانوں میں کھانے کی مقدار اکثر زیادہ ہوتی ہے، اور بچا ہوا کھانا گھر لے جانے کے لیے «ٹو-گو باکس» مانگنا بالکل عام ہے اور رزق کے ضیاع سے بچنے کے لیے سراہا جاتا ہے۔</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">2</span>
+      <h2 class="topic-title">ثقافتی روایات</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>بڑی قومی تعطیلات:</strong> <strong>تھینکس گیونگ</strong> (نومبر کی چوتھی جمعرات) شکر گزاری اور خاندان یا دوستوں («Friendsgiving») کی بڑی دعوت پر مرکوز ہوتی ہے۔ <strong>یومِ آزادی (4 جولائی)</strong> پریڈ، باربی کیو اور آتش بازی کے ساتھ منایا جاتا ہے۔ <strong>میموریل ڈے</strong> (مئی کے آخر میں) اور <strong>لیبر ڈے</strong> (ستمبر کے آغاز میں) موسمِ گرما کے غیر رسمی آغاز اور اختتام کی علامت ہیں۔</li>
+      <li><strong>موسمی معاشرتی زندگی:</strong> <strong>ہالووین (31 اکتوبر)</strong> پر مخصوص لباس پہنے بچے ان گھروں میں «ٹرک اور ٹریٹ» کے لیے جاتے ہیں جن کی برآمدے کی بتی جل رہی ہو۔ دسمبر میں کرسمس، ہنوکا، کوانزا اور نئے سال کی خوشیاں مل جاتی ہیں؛ کسی کو «Happy Holidays» کہنا سب کو شامل کرنے والی محفوظ مبارکباد ہے۔</li>
+      <li><strong>کھیل، پاٹ لک اور رضاکارانہ کام:</strong> اسکول، کالج اور پیشہ ورانہ کھیل محلوں کو جوڑتے ہیں۔ غیر رسمی «پاٹ لک» (potluck) دعوتوں میں ہر مہمان بانٹنے کے لیے ایک ڈش لاتا ہے۔ اسکولوں، مقامی فلاحی اداروں یا محلے کی تنظیموں میں رضاکارانہ کام نئے آنے والوں کے لیے دوستی بڑھانے کا بہترین ذریعہ ہے۔</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">3</span>
+      <h2 class="topic-title">آدابِ معاشرت</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>بطور سلام «How are you?»:</strong> جب کوئی کیشیئر یا ساتھی «How are you?» یا «How's it going?» کہے تو اس کا مطلب عموماً «سلام» ہوتا ہے۔ تفصیلی ذاتی احوال کے بجائے مختصر اور خوشگوار جواب—«Good, thanks! How about you?»—متوقع ہوتا ہے۔</li>
+      <li><strong>پہلا نام اور تعارف:</strong> امریکی بہت جلد پہلے نام سے مخاطب کرنے لگتے ہیں، یہاں تک کہ بہت سے دفاتر میں بھی۔ پیشہ ورانہ ملاقات میں مضبوط مصافحہ اور قدرتی (گھورے بغیر) آنکھوں کا رابطہ رکھیں؛ دوست اکثر مختصر گلے ملتے ہیں۔</li>
+      <li><strong>وقت کی پابندی اور RSVP:</strong> کام، ڈاکٹر کے وقت اور ڈنر ریزرویشن کے لیے عین وقت پر پہنچنا ضروری ہے۔ غیر رسمی گھریلو پارٹی میں 10–15 منٹ تاخیر قابلِ قبول ہے۔ «RSVP» دعوت نامے کا جواب ضرور دیں تاکہ میزبان کھانے اور نشستوں کا انتظام کر سکے۔</li>
+      <li><strong>براہِ راست مگر مثبت انداز:</strong> تنقید یا مشورہ اکثر مثبت الفاظ میں نرم کر کے دیا جاتا ہے («آغاز عمدہ ہے؛ ایک چھوٹی تبدیلی...»)۔ بار بار «پلیز»، «تھینک یو» اور «ایکسکیوز می» کہنا بنیادی تہذیب سمجھا جاتا ہے۔</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">4</span>
+      <h2 class="topic-title">قطار میں کھڑے ہونا</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>سخت «پہلے آئیے، پہلے پائیے» ترتیب:</strong> کافی شاپ، ڈی ایم وی دفتر، سپرمارکیٹ یا تفریحی پارک—امریکی قطار کی ترتیب کو بہت سنجیدگی سے لیتے ہیں۔ بیچ میں گھسنا («line jumping») سخت بدتمیزی سمجھی جاتی ہے اور براہِ راست ٹوکا جا سکتا ہے۔</li>
+      <li><strong>ایک قطار بمقابلہ متعدد کاؤنٹر:</strong> بہت سے بینکوں، ایئرپورٹ چیک ان اور بڑے اسٹورز میں ایک ہی بل کھاتی قطار ہوتی ہے جو کئی کاؤنٹرز کو جاتی ہے۔ خالی کلرک کے پاس جانے سے پہلے فرش کے نشانات یا رسی کی رکاوٹیں دیکھ لیں۔</li>
+      <li><strong>مناسب فاصلہ:</strong> آگے کھڑے شخص سے تقریباً ایک بازو کا فاصلہ (60–90 سینٹی میٹر) رکھیں—خاص طور پر اے ٹی ایم، فارمیسی اور ادائیگی کے کی پیڈ پر جہاں رازداری ضروری ہے۔</li>
+      <li><strong>جگہ روکنا:</strong> بھولی ہوئی چیز لانے کے لیے کسی دوست سے ایک شخص کی جگہ روکنے کو کہنا عام جگہوں پر قابلِ قبول ہے، لیکن لمبی قطار کے آگے کھڑے ایک شخص کے ساتھ پورے بڑے گروہ کا آ ملنا ناپسند کیا جاتا ہے۔</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">5</span>
+      <h2 class="topic-title">دوسروں کے ساتھ شائستگی</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>دروازہ تھامنا اور راستہ دینا:</strong> دروازے سے گزرتے وقت پیچھے دیکھیں اور اگر کوئی چند قدم پیچھے ہو تو دروازہ لمحے بھر کے لیے تھام لیں۔ برقی زینوں (ایسکلیٹر) اور فٹ پاتھ پر <strong>دائیں طرف کھڑے ہوں یا چلیں</strong> اور بائیں طرف سے آگے نکلیں۔</li>
+      <li><strong>عوامی سواری کے آداب:</strong> ٹرین یا بس کے دروازوں کے کنارے ہٹ کر کھڑے ہوں تاکہ اترنے والے مسافر پہلے نکل سکیں۔ بزرگوں، حاملہ خواتین اور معذور مسافروں کو ترجیحی نشستیں دیں۔ فون کال مختصر رکھیں اور موسیقی یا ویڈیو کے لیے ہیڈ فون استعمال کریں۔</li>
+      <li><strong>ڈرائیونگ اور پیدل چلنے والوں کا احترام:</strong> نشان زدہ کراس واک پر عموماً پیدل چلنے والوں کا پہلا حق ہوتا ہے، اور سرخ بتی چمکاتی اسکول بس کے لیے ڈرائیوروں کو مکمل رکنا لازم ہے۔ خریداری کے بعد شاپنگ کارٹ کو پارکنگ کے مقررہ حصے میں واپس رکھنا اچھی عادت سمجھا جاتا ہے۔</li>
+      <li><strong>اچھا ہمسایہ بننا:</strong> رات دیر (مقامی قوانین کے مطابق اکثر رات 10:00 بجے کے بعد) موسیقی اور مرمت کا شور کم رکھیں، پالتو جانور کو سیر کراتے وقت صفائی کریں، اور نئے گھر میں منتقل ہونے پر قریبی ہمسایوں سے تعارف کرائیں۔</li>
+    </ul>
+  </div>
+
+  <div class="callout avoid-break">
+    <div class="callout-title">علاقائی تنوع نوٹ — ریاست ہائے متحدہ امریکہ</div>
+    <p>نیویارک یا بوسٹن جیسے بڑے شمال مشرقی شہروں میں تیز چال، فوری لین دین اور زیادہ سیدھی گفتگو کی توقع رکھیں۔ جنوب اور مڈویسٹ میں گفتگو زیادہ گرم جوش اور پُرسکون ہوتی ہے، اور احترام کے لیے «ma'am» یا «sir» زیادہ بولا جاتا ہے۔ مغربی ساحل پر دفتری لباس اور سماجی میل جول کافی غیر رسمی ہوتا ہے۔</p>
+  </div>
+
+  <div class="callout warm avoid-break">
+    <div class="callout-title">امریکہ آنے والوں کے لیے فوری مشورہ</div>
+    <p>اگر کوئی فوراً تاریخ طے کیے بغیر کہے «کسی دن ساتھ کافی پیتے ہیں!» تو حیران نہ ہوں۔ یہ خیرسگالی کا گرم جوش اظہار ہے—اگر آپ واقعی ملنا چاہتے ہیں تو چند دن بعد ایک مخصوص دن اور وقت کی تجویز بھیجیں۔</p>
+  </div>
+</div>
+
+<!-- ==================== PART: CA ==================== -->
+<div class="page-break ca-theme" id="sec_ca">
+  <div class="region-banner ca">
+    <div class="region-banner-top">
+      <h1>کینیڈا</h1>
+      <span class="region-tag">منزل 02</span>
+    </div>
+    <p class="region-intro">کینیڈا سرکاری طور پر دو لسانی (انگریزی اور فرانسیسی) اور فخریہ کثیر الثقافتی ملک ہے، جہاں ٹورنٹو، وینکوور، مانٹریال اور کیلگری جیسے شہروں میں بڑی تارکینِ وطن برادریاں آباد ہیں۔ روزمرہ کینیڈین ثقافت شائستگی، باہمی اتفاق، دوسروں کے خاموش احترام اور مشترکہ عوامی جگہوں پر فخر کو اہمیت دیتی ہے۔</p>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">1</span>
+      <h2 class="topic-title">مقامی رسم و رواج</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>گھر کے اندر جوتے اتارنا:</strong> کینیڈا کے تقریباً ہر نجی گھر کے داخلی دروازے پر جوتے اتار دینا عام دستور ہے—بارش، برف اور سردیوں کے نمک کی وجہ سے بھی اور میزبان کے فرش کے احترام میں بھی۔ کئی میزبان گھر کے اندر پہننے کے لیے صاف چپل یا موزے دیتے ہیں۔</li>
+      <li><strong>ٹپ اور ٹیکس:</strong> امریکہ کی طرح صوبائی اور وفاقی سیلز ٹیکس (GST/HST/PST) قیمت کے ٹیگ کے بجائے بل بناتے وقت شامل ہوتے ہیں۔ بیٹھ کر کھانے والے ریستورانوں، بارز، سیلونز اور ڈیلیوری سروسز میں <strong>15%–20%</strong> ٹپ دینا معمول ہے۔</li>
+      <li><strong>دو لسانی آگاہی (کیوبیک اور دیگر علاقے):</strong> کیوبیک—اور نیو برنزوک، اوٹاوا اور مینیٹوبا کے بعض حصوں—میں فرانسیسی روزمرہ زندگی کا مرکز ہے۔ مانٹریال یا کیوبیک سٹی میں دوستانہ <em>«Bonjour»</em> سے گفتگو شروع کرنا اور ضرورت پڑنے پر انگریزی میں آنا بہت سراہا جاتا ہے۔</li>
+      <li><strong>موسمی تیاری:</strong> کینیڈین موسم کے بارے میں کثرت سے بات کرتے ہیں—صرف گپ شپ کے لیے نہیں بلکہ عملی اپنائیت کے طور پر۔ سردیوں میں گرم تہہ دار کپڑے پہننا اور اپنے فٹ پاتھ یا ڈرائیو وے سے برف صاف کرنا اہم سماجی رواج ہیں۔</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">2</span>
+      <h2 class="topic-title">ثقافتی روایات</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>قومی اور شہری تعطیلات:</strong> <strong>کینیڈا ڈے (1 جولائی)</strong> کنسرٹس، عوامی پکنک اور آتش بازی کے ساتھ منایا جاتا ہے۔ <strong>کینیڈین تھینکس گیونگ</strong> امریکہ سے پہلے—<em>اکتوبر کے دوسرے پیر</em> کو آتی ہے۔ <strong>وکٹوریہ ڈے</strong> (مئی کے آخر میں) کیمپنگ سیزن کا آغاز کرتا ہے، اور <strong>ریمیمبرنس ڈے (11 نومبر)</strong> فوجیوں کی یاد میں منایا جاتا ہے جب بہت سے لوگ سرخ پوست کا پھول لگاتے ہیں۔</li>
+      <li><strong>مقامی آبادی کا اعتراف:</strong> عوامی تقاریب، اسکول اور دفاتر اکثر <strong>لینڈ ایکنالجمنٹ</strong> سے شروع ہوتے ہیں جو فرسٹ نیشنز، انوئٹ اور میٹس اقوام کی روایتی سرزمین کا احترام کرتا ہے۔ <strong>نیشنل ڈے فار ٹروتھ اینڈ ریکنسیلی ایشن (30 ستمبر)</strong>—جسے اورنج شرٹ ڈے بھی کہا جاتا ہے—سیکھنے اور غور و فکر کا سنجیدہ دن ہے۔</li>
+      <li><strong>کثیر الثقافتی تہوار اور سرمائی کھیل:</strong> بڑے شہروں کے عوامی چوکوں میں قمری نیا سال، دیوالی، عید، کیریبانا اور سینٹ ژاں بپٹسٹ ڈے (کیوبیک میں 24 جون) کھلے عام منائے جاتے ہیں۔ آئس ہاکی، اسکیٹنگ اور سرمائی میلے محبوب روایات ہیں۔</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">3</span>
+      <h2 class="topic-title">آدابِ معاشرت</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>کینیڈین «Sorry»:</strong> کینیڈین بار بار «sorry» کہتے ہیں—صرف غلطی ماننے کے لیے نہیں، بلکہ درخواست کو نرم کرنے («Sorry، کیا میں ذرا گزر سکتا ہوں؟»)، ہمدردی جتانے یا مصروف فٹ پاتھ پر ہم آہنگی رکھنے کے لیے۔ مسکراہٹ کے ساتھ جواب دینا فطری ردعمل ہے۔</li>
+      <li><strong>عاجزی اور سادگی:</strong> دولت، عہدے یا کامیابیوں کا شور مچا کر دکھاوا کرنا ناپسند کیا جاتا ہے۔ پُرسکون اعتماد اور ٹیم کے ساتھیوں کو کریڈٹ دینا سماجی اور دفتری دونوں ماحول میں قدر کی نگاہ سے دیکھا جاتا ہے۔</li>
+      <li><strong>سلام دعا:</strong> انگریزی بولنے والے کینیڈا میں دوستانہ مصافحہ اور پہلا نام عام ہے۔ کیوبیک اور فرانسیسی حلقوں میں دوست اور اہلِ خانہ اکثر <em>la bise</em> (دونوں گالوں کے قریب ہلکا بوسہ) سے ملتے ہیں، جبکہ کاروباری ملاقاتوں میں مصافحہ اور شائستہ <em>vous</em> استعمال ہوتا ہے جب تک <em>tu</em> کی اجازت نہ دی جائے۔</li>
+      <li><strong>وقت کی پابندی اور شائستہ بالواسطہ انداز:</strong> ملاقاتوں اور کام پر وقت کی پابندی ضروری ہے۔ رائے اکثر سفارتی انداز میں دی جاتی ہے؛ «یہ ذرا مشکل ہو سکتا ہے» کا مطلب «نہیں، یہ ممکن نہیں ہوگا» بھی ہو سکتا ہے۔</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">4</span>
+      <h2 class="topic-title">قطار میں کھڑے ہونا</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>منظم اور صبر آزما قطاریں:</strong> کینیڈین عموماً بس اسٹاپ، کافی شاپس (جیسے ٹم ہارٹنز)، گروسری اسٹورز اور ٹرانزٹ اسٹیشنوں پر سیدھی ایک قطار بناتے ہیں—چاہے کوئی رسی یا نشان نہ لگا ہو۔</li>
+      <li><strong>بس اسٹاپ کے آداب:</strong> مصروف بس اسٹاپ پر مسافر بس آنے پر سڑک کنارے ہجوم کرنے کے بجائے اپنی آمد کی ترتیب سے فٹ پاتھ کے ساتھ قطار میں کھڑے رہتے ہیں۔</li>
+      <li><strong>ذاتی فاصلے کا احترام:</strong> آگے والے شخص سے تقریباً ایک بازو کا فاصلہ رکھیں۔ اگر غلطی سے بہت قریب ہو جائیں یا کسی کے بیگ سے ٹکرا جائیں تو فوراً «Excuse me» یا «Sorry about that» کہنا ماحول فوراً خوشگوار کر دیتا ہے۔</li>
+      <li><strong>سیلف چیک آؤٹ اور کاؤنٹرز:</strong> کارڈ مشین کے پاس آگے بڑھنے سے پہلے انتظار کریں کہ اگلا گاہک ادائیگی مکمل کر کے اپنے تھیلے سمیٹ لے۔</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">5</span>
+      <h2 class="topic-title">دوسروں کے ساتھ شائستگی</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>بس ڈرائیور کا شکریہ ادا کرنا:</strong> بس سے اترتے وقت—حتیٰ کہ پچھلے دروازے سے بھی—ڈرائیور کو خوشدلی سے «Thank you!» کہنا وینکوور، اوٹاوا اور ہیلی فیکس سمیت کئی کینیڈین شہروں کی پیاری عادت ہے۔</li>
+      <li><strong>دروازہ تھامنا اور مشترکہ راستے:</strong> پیچھے آنے والے کے لیے دروازہ تھامنا تقریباً خودکار عادت ہے—بعض اوقات تب بھی جب وہ کئی قدم پیچھے ہوں! برقی زینے پر <strong>دائیں طرف کھڑے ہوں اور بائیں طرف چلیں</strong>۔ برفیلے فٹ پاتھ پر ایک کے پیچھے ایک چلنا سامنے آنے والوں کے لیے محفوظ راستہ بناتا ہے۔</li>
+      <li><strong>پُرسکون عوامی مقامات:</strong> ٹرین، بس اور اپارٹمنٹ کی راہداریوں میں آواز دھیمی رکھیں۔ بھرے ہوئے سب وے یا بس میں بڑا بیگ کندھے سے اتار کر ہاتھ میں پکڑ لیں تاکہ بیٹھے مسافروں کو نہ لگے۔</li>
+      <li><strong>ماحولیاتی خیال:</strong> زیادہ تر بلدیات میں ری سائیکلنگ، کمپوسٹ («گرین بن») اور کچرا الگ کرنے کے واضح اصول ہیں۔ عمارت کے مقررہ ڈبوں کا خیال رکھنا اور پارک صاف رکھنا بنیادی شہری تہذیب ہے۔</li>
+    </ul>
+  </div>
+
+  <div class="callout avoid-break">
+    <div class="callout-title">علاقائی تنوع نوٹ — کینیڈا</div>
+    <p>کینیڈا کے خطوں کا اپنا رنگ ہے: اٹلانٹک صوبے (نووا اسکوشیا، نیو فاؤنڈ لینڈ، نیو برنزوک، پی ای آئی) غیر معمولی گرم جوشی اور ملنساری کے لیے مشہور ہیں؛ کیوبیک میں شمالی امریکی زندگی کے ساتھ فرانسیسی-یورپی کیفے اور شہری ثقافت کا حسین امتزاج ہے؛ اونٹاریو اور البرٹا تیز تجارتی مراکز ہیں؛ اور برٹش کولمبیا فطرت دوست اور سادہ مزاج ہے۔</p>
+  </div>
+
+  <div class="callout warm avoid-break">
+    <div class="callout-title">کینیڈا آنے والوں کے لیے فوری مشورہ</div>
+    <p>کینیڈین شائستگی کو فوری گہری دوستی نہ سمجھ بیٹھیں—نئی دوستیوں کو گہرا ہونے میں تھوڑا وقت لگ سکتا ہے۔ مقامی کمیونٹی سینٹر کی کلاس، تفریحی اسپورٹس لیگ یا لائبریری گروپ میں شمولیت خوش اخلاق جاننے والوں کو قریبی دوست بنانے کا آسان ترین طریقہ ہے۔</p>
+  </div>
+</div>
+
+<!-- ==================== PART: AU ==================== -->
+<div class="page-break au-theme" id="sec_au">
+  <div class="region-banner au">
+    <div class="region-banner-top">
+      <h1>آسٹریلیا</h1>
+      <span class="region-tag">منزل 03</span>
+    </div>
+    <p class="region-intro">آسٹریلیا اپنے دھوپ بھرے بیرونی طرزِ زندگی، مضبوط کیفے کلچر، کثیر الثقافتی شہروں (جیسے سڈنی، میلبورن، برسبین اور پرتھ) اور گہرے مساواتی جذبے—اس یقین کہ عہدے یا پس منظر سے قطع نظر ہر ایک کو برابر کا موقع («fair go») ملنا چاہیے—کے لیے جانا جاتا ہے۔</p>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">1</span>
+      <h2 class="topic-title">مقامی رسم و رواج</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>لازمی ٹپ نہیں اور ٹیکس شامل قیمتیں:</strong> لکھی گئی قیمتوں میں GST پہلے سے شامل ہوتا ہے، اس لیے ٹیگ پر درج رقم ہی ادا کرنی ہوتی ہے۔ چونکہ عملے کو مقررہ کم از کم اجرت ملتی ہے، <strong>ٹپ متوقع نہیں</strong>—البتہ غیر معمولی خدمت پر بل راؤنڈ اپ کرنا یا 10% چھوڑنا ہمیشہ سراہا جاتا ہے۔ یاد رکھیں بعض ریستوران اتوار یا سرکاری تعطیلات پر 10%–15% اضافی چارج (سرچارج) شامل کرتے ہیں۔</li>
+      <li><strong>«BYO» اور باربی کیو:</strong> گھریلو باربی کیو («barbie») یا سادہ ریستوران کی دعوت میں اکثر <strong>BYO</strong> («Bring Your Own» — اپنا خود لائیں) لکھا ہوتا ہے، یعنی اپنے مشروبات (اور کبھی کبھار بانٹنے کے لیے گوشت یا سلاد) ساتھ لائیں۔ بچے ہوئے مشروبات میزبان کے پاس چھوڑ دینا شائستگی ہے۔</li>
+      <li><strong>کیفے اور پب کلچر:</strong> آسٹریلیا میں اسپیشلٹی کافی کا زبردست شوق ہے («flat white» یا «long black» آزمائیں)؛ کیفے اکثر صبح سویرے (6:30–7:00) کھلتے اور سہ پہر کے وسط تک بند ہو جاتے ہیں۔ پب میں دوست باری باری سب کے لیے مشروب خریدتے ہیں («shouting a round»)—اگر کوئی آپ کو پلائے تو اگلی باری خود لینے کی پیشکش کریں۔</li>
+      <li><strong>دھوپ سے بچاؤ اور بیرونی عادتیں:</strong> تیز UV شعاعوں کے باعث سن اسکرین، دھوپ کا چشمہ اور ٹوپی پہننا روزمرہ سمجھداری ہے۔ نگرانی والے ساحلوں پر ہمیشہ <strong>سرخ اور پیلے جھنڈوں کے درمیان</strong> ہی تیریں۔</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">2</span>
+      <h2 class="topic-title">ثقافتی روایات</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>اینزیک ڈے (25 اپریل):</strong> آسٹریلیا اور نیوزی لینڈ کے فوجیوں کی یاد میں گہرے احترام سے منایا جانے والا دن، جس میں سحری کی دعائیہ تقاریب (Dawn Services)، پریڈ اور عوامی اجتماعات ہوتے ہیں۔</li>
+      <li><strong>مقامی اقوام (First Nations) کا احترام:</strong> رسمی تقاریب، اجلاس اور اسکول اکثر <strong>Acknowledgement of Country</strong> (یا روایتی نگہبان کی جانب سے <strong>Welcome to Country</strong>) سے شروع ہوتے ہیں، جو ابوریجنل اور ٹورس اسٹریٹ آئی لینڈر اقوام کے زمین اور پانی سے دائمی رشتے کا احترام ہے۔</li>
+      <li><strong>گرمیوں کی تعطیلات اور کھیل:</strong> جنوبی نصف کرہ میں موسم الٹ ہونے کے باعث کرسمس اور نیا سال گرمیوں میں آتے ہیں—اور اکثر سمندری کھانوں، باربی کیو یا ساحلی پکنک کے ساتھ منائے جاتے ہیں۔ آسٹریلین رولز فٹبال (AFL)، کرکٹ، رگبی، فٹبال اور ٹینس سال بھر لوگوں کو جوڑے رکھتے ہیں۔</li>
+      <li><strong>آسٹریلیا ڈے (26 جنوری):</strong> بہت سے لوگ اسے شہریت کی تقاریب اور گرمیوں کے میل جول سے مناتے ہیں، جبکہ دیگر اسے مقامی اقوام کے لیے یومِ سوگ کے طور پر حساسیت سے دیکھتے ہیں—جو جاری قومی مکالمے کی یاد دہانی ہے۔</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">3</span>
+      <h2 class="topic-title">آدابِ معاشرت</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>مساوات اور رفاقت («Mateship»):</strong> آسٹریلوی سی ای او، بس ڈرائیور اور ویٹر سب کے ساتھ ایک جیسا بے تکلف احترام رکھتے ہیں۔ دولت کا دکھاوا یا رعب جمانا («tall poppy» رویہ) ناپسند کیا جاتا ہے؛ عاجزی اور اپنے اوپر ہلکا مزاح بہت پسند کیا جاتا ہے۔</li>
+      <li><strong>بے تکلف زبان اور دوستانہ مذاق:</strong> تقریباً ہر جگہ فوراً پہلا نام استعمال ہوتا ہے۔ «mate»، «no worries»، «cheers» اور مختصر الفاظ (سہ پہر کے لیے «arvo»، ناشتے کے لیے «brekkie») پُرخلوص اور عام ہیں۔ دوستوں میں ہلکی پھلکی چھیڑ چھاڑ («banter») عموماً اپنائیت اور پسندیدگی کی علامت ہوتی ہے۔</li>
+      <li><strong>سلام دعا:</strong> آرام دہ مصافحہ، مسکراہٹ اور «G'day» یا «How are you going?» زیادہ تر مواقع پر مناسب ہیں۔ امریکہ کی طرح «How are you going?» ایک عام سلام ہے، طویل حال احوال کا سوال نہیں۔</li>
+      <li><strong>وقت کی پابندی:</strong> کام، ملاقاتوں اور ریستوران بکنگ کے لیے وقت پر پہنچیں؛ پُرسکون گھریلو باربی کیو میں 10–15 منٹ تاخیر بالکل معمول ہے۔</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">4</span>
+      <h2 class="topic-title">قطار میں کھڑے ہونا</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>برقی زینوں اور راستوں پر بائیں رہیں:</strong> چونکہ آسٹریلیا میں گاڑی <strong>سڑک کے بائیں جانب</strong> چلائی جاتی ہے، پیدل چلنے کا اصول بھی یہی ہے: برقی زینے پر <strong>بائیں جانب کھڑے ہوں اور دائیں جانب سے آگے نکلیں</strong>۔ مصروف فٹ پاتھ اور سائیکل راستوں پر بھی بائیں رہیں۔</li>
+      <li><strong>منصفانہ اور منظم قطاریں:</strong> اپنی باری کا انتظار کرنا آسٹریلیا کے «fair go» اصول سے جڑا ہے۔ بیچ میں گھسنا سخت ناپسند کیا جاتا ہے۔</li>
+      <li><strong>پب اور کیفے کاؤنٹر:</strong> مصروف پب بار پر لوگ لمبی قطار کے بجائے کاؤنٹر کے ساتھ پہلو بہ پہلو کھڑے ہوتے ہیں، اور عملہ یاد رکھتا ہے کہ پہلے کون آیا۔ اطمینان سے آنکھوں کا رابطہ کریں—پیسے لہرانا یا چٹکی بجانا بدتمیزی ہے۔</li>
+      <li><strong>سواری پر چڑھنا:</strong> ٹرین یا ٹرام کے دروازوں کے کنارے منظم کھڑے ہوں تاکہ مسافر پہلے اتر سکیں۔ گیٹ کی قطار رکنے سے بچانے کے لیے اپنا ٹرانزٹ کارڈ (سڈنی میں Opal یا میلبورن میں Myki) فوراً ٹیپ کریں۔</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">5</span>
+      <h2 class="topic-title">دوسروں کے ساتھ شائستگی</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>ٹیکسی کی اگلی نشست پر بیٹھنا:</strong> اگر آپ اکیلے ٹیکسی یا رائیڈ شیئر میں سفر کر رہے ہوں تو ڈرائیور کے ساتھ اگلی نشست پر بیٹھنا آسٹریلیا میں عام اور دوستانہ سمجھا جاتا ہے (البتہ پیچھے بیٹھنا بھی بالکل درست ہے—جس میں سہولت ہو)۔</li>
+      <li><strong>خدماتی عملے کا شکریہ:</strong> بس ڈرائیوروں، کافی بنانے والوں اور دکانداروں کو «Cheers, thanks!» کہنا روزمرہ تہذیب ہے۔ خدماتی عملے کو برابر سمجھنا بہت اہمیت رکھتا ہے۔</li>
+      <li><strong>ساحل، پارک اور جنگلی حیات کی حفاظت:</strong> ساحلوں اور قومی پارکوں سے سارا کچرا اپنے ساتھ واپس لیں، استعمال کے بعد عوامی برقی باربی کیو اگلے خاندان کے لیے صاف چھوڑیں، اور کبھی مقامی جنگلی جانوروں کو کھانا نہ کھلائیں۔</li>
+      <li><strong>خاموشی کے اوقات اور ہمسایوں کا احترام:</strong> گلی کے ہمسایوں کو ہاتھ ہلا کر سلام کرنا معمول ہے۔ رات کو شور کم رکھیں اور گرم خشک گرمیوں میں آگ جلانے کی مقامی پابندیوں (fire bans) کا خیال رکھیں۔</li>
+    </ul>
+  </div>
+
+  <div class="callout avoid-break">
+    <div class="callout-title">علاقائی تنوع نوٹ — آسٹریلیا</div>
+    <p>سڈنی تیز رفتار اور بندرگاہ سے جڑا شہر ہے؛ میلبورن فنون، گلیوں کے کیفے اور AFL فٹبال کے لیے مشہور ہے؛ برسبین، پرتھ اور ایڈیلیڈ قدرے زیادہ پُرسکون ہیں؛ اور دیہی یا علاقائی قصبے («Country Australia») نہایت گرم جوش اور ملنسار ہوتے ہیں—خاموش دیہی سڑکوں پر ڈرائیور گزرتے وقت اسٹیئرنگ سے انگلی اٹھا کر دوستانہ سلام بھی کرتے ہیں۔</p>
+  </div>
+
+  <div class="callout warm avoid-break">
+    <div class="callout-title">آسٹریلیا آنے والوں کے لیے فوری مشورہ</div>
+    <p>اگر کوئی آسٹریلوی ساتھی آپ سے ہلکا مذاق کرے یا آپ کے نام کا مختصر روپ استعمال کرے تو یہ عموماً بے ادبی نہیں بلکہ اپنائیت کی علامت ہے۔ پُرسکون مسکراہٹ یا دوستانہ جملے سے جواب دینا فوراً قربت پیدا کرتا ہے۔</p>
+  </div>
+</div>
+
+<!-- ==================== PART: EU ==================== -->
+<div class="page-break eu-theme" id="sec_eu">
+  <div class="region-banner eu">
+    <div class="region-banner-top">
+      <h1>یورپی یونین</h1>
+      <span class="region-tag">منزل 04</span>
+    </div>
+    <p class="region-intro">یورپی یونین <strong>27 الگ رکن ممالک</strong> کا اتحاد ہے—جن میں سے ہر ایک کی اپنی زبان، تاریخ اور مقامی طرزِ زندگی ہے، سویڈن اور جرمنی سے لے کر فرانس، اٹلی، اسپین، پولینڈ اور آئرلینڈ تک۔ اگرچہ کوئی ایک «یورپی ثقافت» نہیں، نئے آنے والے کام اور زندگی کے توازن، عوامی ٹرانسپورٹ، ماحولیاتی پائیداری اور شہری جگہوں کے مشترکہ اقدار—اور نیچے دیے گئے اہم علاقائی فرق—کو بخوبی محسوس کریں گے۔</p>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">1</span>
+      <h2 class="topic-title">مقامی رسم و رواج</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>ٹیکس شامل قیمتیں اور مناسب ٹپ:</strong> پورے یورپی یونین میں دکھائی گئی قیمتوں میں VAT پہلے سے شامل ہوتا ہے۔ عملے کو باقاعدہ تنخواہ ملتی ہے، اس لیے <strong>بڑی امریکی طرز کی ٹپ متوقع نہیں</strong>۔ جرمنی، آسٹریا، فرانس اور نیدرلینڈز میں اچھی خدمت پر بل راؤنڈ اپ کرنا یا <strong>5%–10%</strong> چھوڑنا عام ہے؛ اٹلی میں اس کی بجائے رسید پر فی کس چھوٹا کور چارج (<em>coperto</em>) ہو سکتا ہے۔</li>
+      <li><strong>کھانے کا اطمینان اور بل مانگنا:</strong> کھانے—خاص طور پر رات کا کھانا—اطمینان سے لطف اندوز ہونے کے لیے ہوتے ہیں۔ ویٹر تب تک بل نہیں لاتے جب تک آپ نہ مانگیں، کیونکہ مہمانوں کو جلدی کرانا بدتمیزی سمجھی جاتی ہے۔ ویٹر سے آنکھوں کا رابطہ کر کے شائستگی سے بل مانگیں۔</li>
+      <li><strong>خریداری کے اوقات اور اتوار کی بندش:</strong> <strong>جرمنی اور آسٹریا</strong> جیسے ممالک میں آرام اور خاندانی وقت کے تحفظ کے لیے اتوار کو بیشتر سپرمارکیٹ اور دکانیں بند رہتی ہیں (<em>Sonntagsruhe</em>)۔ <strong>شمالی، مشرقی اور جنوبی یورپ</strong> کے بعض حصوں (جیسے سویڈن، آئرلینڈ، یا اسپین و اٹلی کے سیاحتی علاقے) میں اتوار کے اوقات زیادہ لچکدار ہیں۔ ہمیشہ دوبارہ قابلِ استعمال تھیلے ساتھ رکھیں—دکانیں تھیلوں کے پیسے لیتی ہیں۔</li>
+      <li><strong>گھر میں جوتے:</strong> <strong>شمالی، وسطی اور مشرقی یورپ</strong> (جرمنی، سویڈن، فن لینڈ، پولینڈ، چیکیا) میں دروازے پر جوتے اتارنا سختی سے متوقع ہے، جبکہ <strong>جنوبی یورپ اور آئرلینڈ</strong> میں ہر گھر کا دستور مختلف ہو سکتا ہے—داخلی راستہ دیکھیں یا میزبان سے پوچھ لیں۔</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">2</span>
+      <h2 class="topic-title">ثقافتی روایات</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>محفوظ تعطیلات اور موسمی رفتار:</strong> تنخواہ سمیت سالانہ چھٹی (اکثر 4–6 ہفتے) کا وسیع احترام کیا جاتا ہے۔ <strong>اگست</strong> میں فرانس، اٹلی اور اسپین کے کئی چھوٹے کاروبار اور دفاتر گرمیوں کی چھٹیوں کے باعث سست یا بند رہتے ہیں۔</li>
+      <li><strong>مقامی بازار، کیفے اور چوک:</strong> ہفتہ وار کھلے کسان بازار، محلے کی بیکریاں اور شام کی چہل قدمی (جیسے اٹلی کی <em>passeggiata</em> یا اسپین کا <em>paseo</em>) روزمرہ سماجی زندگی کے ستون ہیں۔</li>
+      <li><strong>قومی اور مذہبی تہواروں کا بھرپور کیلنڈر:</strong> کرسمس مارکیٹس، ایسٹر اور نئے سال کے ساتھ ہر ملک کی اپنی نمایاں روایات ہیں—جیسے سویڈن اور فن لینڈ میں <strong>مڈ سمر</strong>، فرانس میں <strong>باسٹیل ڈے (14 جولائی)</strong>، آئرلینڈ میں <strong>سینٹ پیٹرک ڈے (17 مارچ)</strong>، جرمنی، اٹلی اور اسپین میں <strong>کارنیول</strong>، اور کیتھولک علاقوں میں <strong>آل سینٹس ڈے (1 نومبر)</strong>۔</li>
+      <li><strong>دکانداروں کو سلام:</strong> فرانس، اٹلی، جرمنی یا اسپین کی چھوٹی بیکری، فارمیسی یا بوتیک میں «سلام» (<em>Bonjour</em>، <em>Buongiorno</em>، <em>Guten Tag</em>، <em>Hola</em>) کہے بغیر داخل ہونا اکثر روکھا سمجھا جاتا ہے—داخل ہوتے وقت سلام اور نکلتے وقت الوداع ضرور کہیں۔</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">3</span>
+      <h2 class="topic-title">آدابِ معاشرت</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>رسمی «آپ» بمقابلہ بے تکلف «تم»:</strong> بیشتر براعظمی یورپی زبانیں رسمی اور غیر رسمی مخاطب میں فرق کرتی ہیں (فرانسیسی <em>vous/tu</em>، جرمن <em>Sie/du</em>، ہسپانوی <em>usted/tú</em>، اطالوی <em>Lei/tu</em>، پولش <em>Pan/Pani</em>)۔ بزرگوں، افسران اور نئے کاروباری رابطوں کے ساتھ رسمی صیغہ اور القاب/خاندانی نام سے آغاز کریں جب تک وہ تبدیلی کی دعوت نہ دیں۔ (سویڈن اور ڈنمارک مستثنیٰ ہیں جہاں تقریباً ہر جگہ پہلا نام اور <em>du</em> رائج ہے۔)</li>
+      <li><strong>سلام دعا — مصافحہ بمقابلہ گال پر بوسہ:</strong> پیشہ ورانہ ماحول میں مختصر مصافحہ عالمگیر ہے۔ دوستوں میں فرانس (<em>la bise</em>، عموماً 2 گال، علاقے کے مطابق مختلف)، اسپین، اٹلی اور بیلجیم (اکثر 2 یا 3) میں ہلکا گال بوسہ عام ہے—جبکہ جرمنی، نارڈک ممالک اور آئرلینڈ میں مصافحہ یا مختصر گلے ملنا زیادہ رائج ہے۔ مقامی شخص کو پہل کرنے دیں۔</li>
+      <li><strong>علاقے کے مطابق وقت کی پابندی:</strong> <strong>شمالی اور وسطی یورپ</strong> (جرمنی، نیدرلینڈز، آسٹریا، ڈنمارک، سویڈن) میں کام اور سماجی دعوت دونوں کے لیے عین وقت پر—یا 5 منٹ پہلے—پہنچنا لازمی ہے۔ <strong>جنوبی یورپ</strong> (اسپین، اٹلی، یونان، پرتگال) میں کاروباری میٹنگز وقت کی پابند ہیں، مگر سماجی محفلوں میں 10–20 منٹ کی لچک ہوتی ہے۔</li>
+      <li><strong>صاف گوئی اور میز کے آداب:</strong> ڈچ، جرمن اور نارڈک گفتگو نئے آنے والوں کو بہت سیدھی لگ سکتی ہے—یہ غصہ نہیں بلکہ دیانتداری اور وضاحت ہے۔ کھانے کی میز پر دونوں کلائیاں میز کے کنارے پر ہلکے سے رکھیں (ایک ہاتھ گود میں چھپانے کے بجائے) اور پہلے گھونٹ سے پہلے میزبان کے ٹوسٹ («<em>Prost!</em>»، «<em>Santé!</em>»، «<em>¡Salud!</em>») کا انتظار کریں۔</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">4</span>
+      <h2 class="topic-title">قطار میں کھڑے ہونا</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>آئرلینڈ (اور ہمسایہ برطانیہ کے اصول) بمقابلہ براعظمی یورپ:</strong> <strong>آئرلینڈ</strong>—انگریزی بولنے والا یورپی یونین رکن جس کا قطار کلچر ہمسایہ برطانیہ (یورپی یونین سے باہر) سے ملتا ہے—میں بس اسٹاپ، کیفے اور دکانوں پر منظم ایک قطار کی سختی سے پابندی کی جاتی ہے۔</li>
+      <li><strong>ٹکٹ نمبر نظام:</strong> <strong>براعظمی یورپ</strong> کے بیشتر حصوں (خاص طور پر اٹلی، اسپین، فرانس، سویڈن اور جرمنی کی بیکریوں، فارمیسیوں، ڈاک خانوں اور سرکاری دفاتر) میں داخلی دروازے پر فوراً <strong>کاغذی نمبر مشین</strong> تلاش کریں۔ ٹکٹ لینے سے آپ کی باری محفوظ ہو جاتی ہے چاہے لوگ ادھر ادھر کھڑے ہوں۔</li>
+      <li><strong>غیر رسمی قطاروں میں «آخری کون ہے؟»:</strong> جنوبی اور مشرقی یورپ کے بعض حصوں میں چھوٹی دکانوں کی قطاریں سیدھی لکیر کے بجائے کھلے جھرمٹ جیسی لگ سکتی ہیں۔ شائستگی سے <em>«¿Quién es el último?»</em> (اسپین) یا <em>«Chi è l'ultimo?»</em> (اٹلی)—یعنی «آخری کون ہے؟»—پوچھنے سے دھکم پیل کے بغیر آپ کی باری طے ہو جاتی ہے۔</li>
+      <li><strong>برقی زینے:</strong> براعظمی یورپ (اور آئرلینڈ/برطانیہ) کے برقی زینوں پر <strong>دائیں طرف کھڑے ہوں اور بائیں طرف چلیں</strong>۔</li>
+    </ul>
+  </div>
+
+  <div class="topic-card avoid-break">
+    <div class="topic-header">
+      <span class="topic-num">5</span>
+      <h2 class="topic-title">دوسروں کے ساتھ شائستگی</h2>
+    </div>
+    <ul class="topic-list">
+      <li><strong>ذاتی فاصلہ اور آواز کی شدت:</strong> <strong>نارڈک اور وسطی یورپ</strong> (فن لینڈ، سویڈن، جرمنی، آسٹریا) میں ذاتی فاصلہ زیادہ اور عوامی گفتگو دھیمی ہوتی ہے، جبکہ پُرجوش <strong>بحیرہ روم کے چوکوں اور کیفے</strong> (اسپین، اٹلی، یونان) میں زندہ دل گفتگو اور قربت گرم جوشی کی علامت ہے۔</li>
+      <li><strong>عوامی ٹرانسپورٹ اور سائیکل لین:</strong> ٹرین، ٹرام اور بس سے اترنے والوں کو ہمیشہ پہلے نکلنے دیں اور ترجیحی نشستیں دیں۔ نیدرلینڈز، ڈنمارک اور جرمنی جیسے سائیکل شہروں میں <strong>نشان زدہ سائیکل لین میں کبھی نہ چلیں اور نہ کھڑے ہوں</strong>—سائیکل سوار تیز آتے ہیں اور ان کا پہلا حق ہے۔</li>
+      <li><strong>خاموشی کے اوقات اور ری سائیکلنگ:</strong> بہت سی یورپی اپارٹمنٹ عمارتوں میں سخت خاموشی کے اوقات ہوتے ہیں (جیسے جرمنی کا <em>Ruhezeit</em> ہفتے کی راتوں اور پورے اتوار—اتوار کو ویکیوم یا ڈرلنگ سے بچیں)۔ پورے یورپی یونین میں ری سائیکلنگ اور بوتل واپسی مشینوں (<em>Pfand</em> / <em>Pant</em>) کو سنجیدگی سے لیا جاتا ہے۔</li>
+    </ul>
+  </div>
+</div>
+
+<div class="page-break eu-theme">
+  <div class="section-eyebrow">یورپی یونین · علاقائی باریکیاں</div>
+  <h2 class="page-title" style="font-size: 16.5pt; margin-bottom: 8pt;">یورپ بھر میں اہم فرق سمجھنا</h2>
+  <p class="lead-text" style="font-size: 9.1pt; margin-bottom: 10pt;">چونکہ یورپی یونین 27 خود مختار ممالک کو یکجا کرتا ہے، ایک ملک کی بالکل عام عادتیں دوسرے ملک سے آنے والے کو حیران کر سکتی ہیں۔ سب سے نمایاں روزمرہ فرق کا فوری نقشہ یہ ہے:</p>
+
+  <div class="two-col">
+    <div class="mini-card">
+      <h4>شمالی اور وسطی یورپ</h4>
+      <p><em>مثالیں: جرمنی، نیدرلینڈز، سویڈن، فن لینڈ، ڈنمارک، آسٹریا۔</em><br><br><strong>وقت کی پابندی:</strong> کام اور سماجی پروگراموں کے لیے سختی سے وقت پر۔<br><strong>کھانا:</strong> رات کا کھانا جلدی (اکثر شام 6:00–7:30 بجے)۔<br><strong>فاصلہ اور آواز:</strong> زیادہ ذاتی فاصلہ، خاموش ٹرینیں، سیدھی اور مختصر گفتگو۔<br><strong>گھر اور اتوار:</strong> گھر میں جوتے اتارنا؛ خاموش اتوار (جرمنی/آسٹریا میں دکانیں سختی سے بند)۔</p>
+    </div>
+    <div class="mini-card">
+      <h4>جنوبی اور بحیرہ روم کا یورپ</h4>
+      <p><em>مثالیں: اسپین، اٹلی، یونان، پرتگال۔</em><br><br><strong>وقت کی پابندی:</strong> کاروبار میں وقت پر، سماجی ملاقاتوں میں زیادہ لچک۔<br><strong>کھانا:</strong> رات کا کھانا دیر سے (8:00–10:00 بجے، خاص طور پر اسپین میں)۔<br><strong>فاصلہ اور آواز:</strong> گفتگو میں زیادہ قربت، پُرجوش اشارے، رونق بھرے کیفے اور چوک۔<br><strong>سماجی زندگی:</strong> تمام نسلوں کی شام کی سیر اور طویل مشترکہ کھانے۔</p>
+    </div>
+    <div class="mini-card">
+      <h4>آئرلینڈ (اور ہمسایہ برطانیہ کا تناظر)</h4>
+      <p><em>یورپی یونین رکن: آئرلینڈ۔ (نوٹ: برطانیہ یورپی یونین سے باہر ہے مگر بہت سے روزمرہ اصول مشترک ہیں۔)</em><br><br><strong>قطار:</strong> نہایت منظم ایک قطار؛ بیچ میں گھسنا بڑی سماجی غلطی ہے۔<br><strong>گفتگو:</strong> گرم جوش، بالواسطہ، ظریفانہ اور گپ شپ سے بھرپور۔<br><strong>پب اور باری:</strong> اپنے گروپ کے لیے باری باری مشروب خریدنا معمول ہے؛ «please» اور «thank you» مسلسل بولے جاتے ہیں۔</p>
+    </div>
+    <div class="mini-card">
+      <h4>مغربی اور وسطی-مشرقی یورپ</h4>
+      <p><em>مثالیں: فرانس، بیلجیم، پولینڈ، چیکیا، ہنگری، بالٹک ریاستیں۔</em><br><br><strong>رسمیت:</strong> پہلی ملاقات میں شائستہ سلام (<em>Bonjour</em>، <em>Dzień dobry</em>) اور رسمی القاب اہم ہیں۔<br><strong>میزبانی:</strong> فیاضانہ گھریلو میزبانی؛ پھول (وسطی/مشرقی یورپ میں اکثر طاق تعداد) یا مٹھائی لے جانا پسند کیا جاتا ہے۔<br><strong>عوامی زندگی:</strong> مضبوط کیفے، بیکری اور مقامی بازار کی روایات۔</p>
+    </div>
+  </div>
+
+  <div class="callout warm avoid-break" style="margin-top: 10pt;">
+    <div class="callout-title">یورپی یونین آنے والوں کے لیے فوری مشورہ</div>
+    <p>اپنے میزبان ملک کی مقامی زبان میں فوراً پانچ شائستہ الفاظ سیکھ لیں: <strong>سلام، براہِ کرم، شکریہ، معاف کیجیے، اور خدا حافظ۔</strong> جن شہروں میں انگریزی عام ہے وہاں بھی مقامی سلام سے آغاز کرنا احترام ظاہر کرتا ہے اور روزمرہ معاملات کو فوراً خوشگوار بنا دیتا ہے۔</p>
+  </div>
+
+  <div class="callout avoid-break" style="margin-top: 10pt;">
+    <div class="callout-title">یاد رکھیں: ہر جگہ بڑے شہر بمقابلہ چھوٹے قصبے</div>
+    <p>اس کتابچے کی چاروں منزلوں—امریکہ، کینیڈا، آسٹریلیا اور یورپی یونین—میں کسی عالمی بڑے شہر (نیویارک، ٹورنٹو، سڈنی، پیرس، برلن) کی زندگی اکثر اسی ملک کے دیہی قصبوں کے بجائے دوسرے بڑے شہروں سے زیادہ ملتی جلتی ہے۔ مشاہدہ کرتے رہیں، متجسس رہیں اور اپنے نئے محلے کی رفتار سے مانوس ہونے کے لیے خود کو وقت دیں۔</p>
+  </div>
+</div>
+
+<!-- ==================== AT-A-GLANCE COMPARISON TABLE ==================== -->
+<div class="page-break" id="sec_compare">
+  <div class="section-eyebrow">فوری حوالہ</div>
+  <h1 class="page-title">ایک نظر میں علاقائی تقابل</h1>
+  <p class="lead-text" style="font-size: 9.0pt; margin-bottom: 9pt;">امریکہ، کینیڈا، آسٹریلیا اور یورپی یونین میں روزمرہ عادتوں کا موازنہ کرنے کے لیے یہ خلاصہ جدول استعمال کریں۔ یاد رکھیں کہ مقامی رواج شہر، خطے اور خاندان کے مطابق بدلتے ہیں۔</p>
+
+  <table class="compare-table">
+    <thead>
+      <tr>
+        <th>روزمرہ موضوع</th>
+        <th>امریکہ</th>
+        <th>کینیڈا</th>
+        <th>آسٹریلیا</th>
+        <th>یورپی یونین (27 ممالک)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>ٹیکس اور ٹپ</td>
+        <td>چیک آؤٹ پر سیلز ٹیکس لگتا ہے۔ ریستوران اور ذاتی خدمات میں <strong>15%–20%</strong> ٹپ۔</td>
+        <td>چیک آؤٹ پر سیلز ٹیکس لگتا ہے۔ ریستوران، بار اور سیلون میں <strong>15%–20%</strong> ٹپ۔</td>
+        <td>قیمت میں GST شامل۔ <strong>ٹپ متوقع نہیں</strong> (عمدہ خدمت پر اختیاری 10%)؛ اتوار سرچارج دیکھیں۔</td>
+        <td>قیمت میں VAT شامل۔ <strong>مناسب ٹپ</strong>: راؤنڈ اپ یا 5%–10%؛ اٹلی میں <em>coperto</em> دیکھیں۔</td>
+      </tr>
+      <tr>
+        <td>سلام اور نام</td>
+        <td>جلد پہلا نام؛ مضبوط مصافحہ؛ «How are you?» عام سلام ہے۔</td>
+        <td>پہلا نام عام؛ مصافحہ؛ کیوبیک میں دوستوں کے درمیان گال بوسہ (<em>la bise</em>)۔</td>
+        <td>نہایت بے تکلف؛ فوراً پہلا نام؛ «G'day» / «How are you going?» اور دوستانہ مذاق۔</td>
+        <td>بیشتر براعظم میں رسمی آغاز (<em>vous/Sie/usted</em>)؛ کاروبار میں مصافحہ؛ گال بوسہ ملک کے مطابق۔</td>
+      </tr>
+      <tr>
+        <td>گھر میں جوتے</td>
+        <td>خاندان پر منحصر—داخلی راستہ دیکھیں یا میزبان سے پوچھیں۔</td>
+        <td>دروازے پر <strong>جوتے اتارنا</strong> تقریباً عالمگیر ہے۔</td>
+        <td>بے تکلف؛ قالین یا اندر اکثر جوتے اتارتے ہیں، گھر کے مطابق مختلف۔</td>
+        <td>شمالی/وسطی/مشرقی یورپ میں <strong>جوتے اتارنا</strong>؛ جنوب اور آئرلینڈ میں زیادہ تنوع۔</td>
+      </tr>
+      <tr>
+        <td>وقت کی پابندی</td>
+        <td>کام اور بکنگ پر وقت کی پابندی؛ عام پارٹیوں میں 10–15 منٹ کی گنجائش۔</td>
+        <td>کام، ملاقاتوں اور ڈنر دعوتوں پر وقت کی پابندی۔</td>
+        <td>کام اور بکنگ پر وقت کی پابندی؛ گھریلو باربی کیو میں نرمی۔</td>
+        <td>شمالی/وسطی یورپ میں <strong>سخت</strong>؛ جنوبی یورپ میں سماجی طور پر زیادہ لچکدار۔</td>
+      </tr>
+      <tr>
+        <td>قطار میں کھڑے ہونا</td>
+        <td>سخت «پہلے آئیے» اصول؛ ایک بازو فاصلہ؛ واحد قطار پر دھیان دیں۔</td>
+        <td>منظم اور صبر آزما ایک قطار—بغیر نشان والے بس اسٹاپ پر بھی۔</td>
+        <td>منصفانہ قطاریں؛ پب بار پر پہلو بہ پہلو؛ <strong>برقی زینے پر بائیں</strong>۔</td>
+        <td>آئرلینڈ میں سخت قطاریں؛ براعظمی یورپ میں <strong>نمبر ٹکٹ</strong> لیں یا «آخری کون ہے؟» پوچھیں۔</td>
+      </tr>
+      <tr>
+        <td>برقی زینے اور راستے</td>
+        <td><strong>دائیں</strong> کھڑے ہوں، بائیں سے گزریں۔</td>
+        <td><strong>دائیں</strong> کھڑے ہوں، بائیں سے گزریں۔</td>
+        <td><strong>بائیں</strong> کھڑے ہوں، دائیں سے گزریں (بائیں ڈرائیونگ کے مطابق)۔</td>
+        <td><strong>دائیں</strong> کھڑے ہوں، بائیں سے گزریں (براعظمی یورپ اور آئرلینڈ)۔</td>
+      </tr>
+      <tr>
+        <td>ذاتی فاصلہ اور شائستگی</td>
+        <td>ایک بازو فاصلہ؛ دوستانہ گپ شپ؛ دروازہ تھامنا؛ کارٹ واپس رکھنا۔</td>
+        <td>کثرت سے شائستہ «sorry»؛ بس ڈرائیور کا شکریہ؛ خاموش سفر؛ محتاط ری سائیکلنگ۔</td>
+        <td>مساوات («fair go»)؛ عملے کا شکریہ («cheers»)؛ عوامی BBQ صفائی؛ جھنڈوں کے بیچ تیراکی۔</td>
+        <td>شمال میں خاموشی/زیادہ فاصلہ؛ جنوب میں رونق/قربت؛ سائیکل لین سے باہر رہیں؛ اتوار کا سکون مانیں۔</td>
+      </tr>
+      <tr>
+        <td>نمایاں روایات</td>
+        <td>تھینکس گیونگ (نومبر)، 4 جولائی، ہالووین، پاٹ لک، مقامی کھیل۔</td>
+        <td>کینیڈا ڈے (1 جولائی)، تھینکس گیونگ (اکتوبر)، لینڈ ایکنالجمنٹ، سرمائی کھیل۔</td>
+        <td>اینزیک ڈے (25 اپریل)، Acknowledgement of Country، گرمیوں کا کرسمس، BYO باربی۔</td>
+        <td>محفوظ اگست تعطیلات، ہفتہ وار بازار، مڈ سمر، باسٹیل ڈے، سینٹ پیٹرک ڈے، کارنیول۔</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="callout avoid-break" style="margin-top: 9pt;">
+    <div class="callout-title">چاروں منزلوں میں عالمگیر شائستگی</div>
+    <p>آپ کہیں بھی بسیں، پانچ عادتوں کا ہر جگہ خیر مقدم کیا جاتا ہے: <strong>1)</strong> ٹرین، بس اور لفٹ میں چڑھنے سے پہلے اترنے والے مسافروں کو نکلنے دیں؛ <strong>2)</strong> ضرورت مندوں کو ترجیحی نشستیں دیں؛ <strong>3)</strong> عوامی جگہوں پر ہیڈ فون استعمال کریں؛ <strong>4)</strong> مقامی ری سائیکلنگ اور صفائی کے اصول مانیں؛ اور <strong>5)</strong> خدماتی عملے سے گرم جوشی اور صبر سے پیش آئیں۔</p>
+  </div>
+</div>
+
+<!-- ==================== KNOWLEDGE QUIZ ==================== -->
+<div class="page-break" id="sec_quiz">
+  <div class="section-eyebrow">اپنی سمجھ جانچیں</div>
+  <h1 class="page-title">نئے آنے والوں کا معلوماتی کوئز</h1>
+  <div class="quiz-intro-bar">
+    <p style="margin-bottom: 0; font-size: 8.8pt;"><strong>ہدایات:</strong> چاروں منزلوں کے بارے میں جو کچھ آپ نے سیکھا ہے اسے آزمائیں۔ نیچے دیے گئے <strong>10 کثیر الانتخابی سوالات</strong> میں سے ہر ایک کے <strong>پانچ اختیارات (A–E)</strong> ہیں۔ ہر سوال کے لیے ایک بہترین جواب منتخب کریں، پھر صفحہ 16 پر دیے گئے جوابات سے اپنا نتیجہ ملائیں۔</p>
+  </div>
+
+  <div class="quiz-q avoid-break">
+    <div class="quiz-q-header">
+      <span class="quiz-q-num">سوال 1</span>
+      <span class="quiz-q-tag">امریکہ · مقامی رسم و رواج</span>
+    </div>
+    <div class="quiz-q-stem">امریکہ کے کسی بیٹھ کر کھانے والے ریستوران میں آپ کے کھانے کی مینو قیمت کل $40 ہے۔ بل ادا کرتے وقت آپ کو عموماً کیا توقع رکھنی چاہیے؟</div>
+    <ul class="quiz-options">
+      <li><span class="opt-letter">A</span><span>آپ بالکل $40 ادا کریں گے کیونکہ امریکی مینو قیمتوں میں سیلز ٹیکس اور سروس چارج ہمیشہ شامل ہوتے ہیں۔</span></li>
+      <li><span class="opt-letter">B</span><span>$40 پر مقامی سیلز ٹیکس شامل کیا جائے گا، اور ٹیکس سے پہلے کی رقم کا تقریباً 15%–20% ٹپ دینا معمول ہے۔</span></li>
+      <li><span class="opt-letter">C</span><span>ٹپ چھوڑنا توہین سمجھا جاتا ہے کیونکہ ویٹرز اس کے بجائے شائستہ تعریف پسند کرتے ہیں۔</span></li>
+      <li><span class="opt-letter">D</span><span>آپ کو میز پر بالکل 5% سکے چھوڑنے چاہئیں اور کریڈٹ کارڈ سے کبھی ٹپ نہیں دینی چاہیے۔</span></li>
+      <li><span class="opt-letter">E</span><span>اگر آپ نئے آئے ہیں یا مہمان ہیں تو آپ کو میزبان سے سیلز ٹیکس ہٹانے کا کہنا ہوگا۔</span></li>
+    </ul>
+  </div>
+
+  <div class="quiz-q avoid-break">
+    <div class="quiz-q-header">
+      <span class="quiz-q-num">سوال 2</span>
+      <span class="quiz-q-tag">امریکہ · آدابِ معاشرت</span>
+    </div>
+    <div class="quiz-q-stem">امریکہ میں ایک نیا ساتھی راہداری میں آپ کے پاس سے گزرتے ہوئے مسکرا کر پوچھتا ہے، «Hey, how are you doing?» سب سے عام ردعمل کیا ہے؟</div>
+    <ul class="quiz-options">
+      <li><span class="opt-letter">A</span><span>اسے پانچ منٹ روک کر اپنی صحت اور خاندان کا پورا حال سنائیں۔</span></li>
+      <li><span class="opt-letter">B</span><span>سوال کو نظرانداز کر دیں کیونکہ دفتری راہداری میں بات کرنا بدتمیزی ہے۔</span></li>
+      <li><span class="opt-letter">C</span><span>مختصر اور دوستانہ جواب دیں جیسے «Good, thanks! How about you?» اور چلتے رہیں۔</span></li>
+      <li><span class="opt-letter">D</span><span>باقاعدہ جھک کر سلام کریں اور جواب دینے سے پہلے اس کا پہلا نام لینے کی اجازت مانگیں۔</span></li>
+      <li><span class="opt-letter">E</span><span>صرف «ہاں» یا «نہیں» میں جواب دیں تاکہ زیادہ بات نہ کرنی پڑے۔</span></li>
+    </ul>
+  </div>
+
+  <div class="quiz-q avoid-break">
+    <div class="quiz-q-header">
+      <span class="quiz-q-num">سوال 3</span>
+      <span class="quiz-q-tag">کینیڈا · مقامی رسم و رواج</span>
+    </div>
+    <div class="quiz-q-stem">خزاں کی ایک بارش بھری شام کو کینیڈا میں آپ کو کسی دوست کے گھر رات کے کھانے پر بلایا گیا ہے۔ مرکزی دروازے سے اندر قدم رکھتے ہی سب سے زیادہ متوقع دستور کیا ہے؟</div>
+    <ul class="quiz-options">
+      <li><span class="opt-letter">A</span><span>اپنے بیرونی جوتے پہنے رکھیں تاکہ میزبان نہ سمجھے کہ آپ ضرورت سے زیادہ بے تکلف ہو رہے ہیں۔</span></li>
+      <li><span class="opt-letter">B</span><span>میز پر کھانا لگنے تک باہر برآمدے میں انتظار کریں۔</span></li>
+      <li><span class="opt-letter">C</span><span>سیدھے باورچی خانے میں جا کر دیکھیں کہ میزبان کیا پکا رہا ہے۔</span></li>
+      <li><span class="opt-letter">D</span><span>گھر کے اندر مزید آگے جانے سے پہلے داخلی راستے پر اپنے بیرونی جوتے اتار دیں۔</span></li>
+      <li><span class="opt-letter">E</span><span>راشن کے خرچ میں مدد کے لیے میزبان کو نقد رقم دیں۔</span></li>
+    </ul>
+  </div>
+
+  <div class="quiz-q avoid-break">
+    <div class="quiz-q-header">
+      <span class="quiz-q-num">سوال 4</span>
+      <span class="quiz-q-tag">کینیڈا · آداب اور شائستگی</span>
+    </div>
+    <div class="quiz-q-stem">کینیڈا کے مصروف ٹرین اسٹیشن سے گزرتے وقت کسی کا ہاتھ غلطی سے آپ کے کوٹ سے چھو جاتا ہے اور وہ فوراً «Sorry» کہتا ہے، پھر ایک اجنبی آپ کے پیچھے رکھا بروشر لینے کے لیے «Sorry» کہتا ہے۔ اس عادت کا عموماً کیا مطلب ہوتا ہے؟</div>
+    <ul class="quiz-options">
+      <li><span class="opt-letter">A</span><span>وہ کسی سنگین ذاتی قصور کا باقاعدہ اعتراف کر رہے ہیں اور بحث کی توقع رکھتے ہیں۔</span></li>
+      <li><span class="opt-letter">B</span><span>وہ مشترکہ جگہوں کو دوستانہ اور پُرسکون رکھنے کے لیے «sorry» کو ایک شائستہ سماجی سہارے کے طور پر استعمال کر رہے ہیں۔</span></li>
+      <li><span class="opt-letter">C</span><span>وہ آپ کے اسٹیشن میں کھڑے ہونے پر ناراض ہیں اور چاہتے ہیں کہ آپ چلے جائیں۔</span></li>
+      <li><span class="opt-letter">D</span><span>وہ سمجھتے ہیں کہ آپ انگریزی یا فرانسیسی نہیں جانتے۔</span></li>
+      <li><span class="opt-letter">E</span><span>وہ اشارہ کر رہے ہیں کہ آپ ان کے مقروض ہیں یا ٹپ دیں۔</span></li>
+    </ul>
+  </div>
+
+  <div class="quiz-q avoid-break">
+    <div class="quiz-q-header">
+      <span class="quiz-q-num">سوال 5</span>
+      <span class="quiz-q-tag">آسٹریلیا · رسم و رواج اور روایات</span>
+    </div>
+    <div class="quiz-q-stem">آسٹریلیا میں ایک ہمسایہ آپ کو ہفتے کی سہ پہر گھریلو باربی کیو («barbie») پر بلاتا ہے اور پیغام میں «BYO» لکھتا ہے۔ اس کا کیا مطلب ہے؟</div>
+    <ul class="quiz-options">
+      <li><span class="opt-letter">A</span><span>«Be Youthful Only» — یہ تقریب صرف نوعمروں اور طلبہ کے لیے ہے۔</span></li>
+      <li><span class="opt-letter">B</span><span>«Book Your Order» — آپ کو طے شدہ تین کورس مینو کے لیے پہلے سے ادائیگی کرنی ہوگی۔</span></li>
+      <li><span class="opt-letter">C</span><span>«Bring Your Own» — پُرسکون اور غیر رسمی ماحول میں اپنے مشروبات (اور کبھی کبھار بانٹنے کے لیے گوشت یا سائیڈ ڈش) ساتھ لائیں۔</span></li>
+      <li><span class="opt-letter">D</span><span>«Black-Tie Year-Round Occasion» — رسمی شام کا لباس لازمی ہے۔</span></li>
+      <li><span class="opt-letter">E</span><span>«Bring Your Official ID» — میزبان گیٹ پر پاسپورٹ چیک کرے گا۔</span></li>
+    </ul>
+  </div>
+
+  <div class="quiz-q avoid-break">
+    <div class="quiz-q-header">
+      <span class="quiz-q-num">سوال 6</span>
+      <span class="quiz-q-tag">آسٹریلیا · قطار میں کھڑے ہونا</span>
+    </div>
+    <div class="quiz-q-stem">آپ آسٹریلیا کے شہر سڈنی یا میلبورن کے مصروف ریلوے اسٹیشن پر برقی زینے (ایسکلیٹر) پر ہیں۔ آپ کو کس طرف کھڑا ہونا چاہیے تاکہ جلدی میں لوگ پیدل آگے نکل سکیں؟</div>
+    <ul class="quiz-options">
+      <li><span class="opt-letter">A</span><span>بائیں طرف کھڑے ہوں اور پیدل آگے نکلنے والوں کے لیے دائیں طرف کھلی چھوڑیں۔</span></li>
+      <li><span class="opt-letter">B</span><span>دائیں طرف کھڑے ہوں اور بائیں طرف کھلی چھوڑیں، بالکل امریکہ اور کینیڈا کی طرح۔</span></li>
+      <li><span class="opt-letter">C</span><span>بالکل درمیان میں کھڑے ہوں تاکہ کوئی چلتی سیڑھیوں پر نہ چلے۔</span></li>
+      <li><span class="opt-letter">D</span><span>بائیں ہاتھ میں بیگ پکڑ کر دائیں طرف الٹا چلیں۔</span></li>
+      <li><span class="opt-letter">E</span><span>دن کے وقت کے مطابق ہر دوسری سیڑھی پر طرف بدلتے رہیں۔</span></li>
+    </ul>
+  </div>
+
+  <div class="quiz-q avoid-break">
+    <div class="quiz-q-header">
+      <span class="quiz-q-num">سوال 7</span>
+      <span class="quiz-q-tag">یورپی یونین · علاقائی فرق</span>
+    </div>
+    <div class="quiz-q-stem">آپ یورپی یونین کے اندر جرمنی سے اسپین منتقل ہو رہے ہیں۔ روزمرہ طرزِ زندگی میں کون سی تبدیلی آپ کو سب سے زیادہ محسوس ہونے کا امکان ہے؟</div>
+    <ul class="quiz-options">
+      <li><span class="opt-letter">A</span><span>اسپین میں رات کا کھانا عموماً جرمنی کے مقابلے میں بہت جلدی (تقریباً شام 5:00 بجے) کھایا جاتا ہے۔</span></li>
+      <li><span class="opt-letter">B</span><span>اسپین میں جرمنی سے زیادہ سختی کے ساتھ اتوار کو سپرمارکیٹ بند رکھے جاتے ہیں۔</span></li>
+      <li><span class="opt-letter">C</span><span>جرمنی کے جلدی ڈنر اور خاموش اتواروں کے مقابلے میں، اسپین میں رات کے کھانے اور سماجی شامیں نمایاں طور پر دیر سے شروع ہوتی ہیں اور چوک و کیفے زیادہ پُر رونق ہوتے ہیں۔</span></li>
+      <li><span class="opt-letter">D</span><span>جرمنی کے برعکس، اسپین میں ہر ریستوران کی رسید پر 25% ٹپ قانونی طور پر لازمی ہے۔</span></li>
+      <li><span class="opt-letter">E</span><span>کوئی نمایاں فرق نہیں ہوتا کیونکہ یورپی یونین کے تمام 27 ممالک کے اوقات اور رواج ایک جیسے ہیں۔</span></li>
+    </ul>
+  </div>
+
+  <div class="quiz-q avoid-break">
+    <div class="quiz-q-header">
+      <span class="quiz-q-num">سوال 8</span>
+      <span class="quiz-q-tag">یورپی یونین · آدابِ معاشرت</span>
+    </div>
+    <div class="quiz-q-stem">آپ فرانس یا جرمنی میں پہلی بار کسی بزرگ ہمسائے یا نئے سپروائزر سے مل رہے ہیں۔ ابتدا میں انہیں مخاطب کرنے کا سب سے باادب طریقہ کیا ہے؟</div>
+    <ul class="quiz-options">
+      <li><span class="opt-letter">A</span><span>دوستی ظاہر کرنے کے لیے فوراً ان کا پہلا نام اور غیر رسمی «تم» (<em>tu</em> / <em>du</em>) استعمال کریں۔</span></li>
+      <li><span class="opt-letter">B</span><span>رسمی «آپ» (<em>vous</em> / <em>Sie</em>) کے ساتھ شائستہ لقب اور خاندانی نام استعمال کریں جب تک وہ خود تبدیلی کی دعوت نہ دیں۔</span></li>
+      <li><span class="opt-letter">C</span><span>دفتری کمرے میں فوراً تین بار گال پر بوسہ دے کر سلام کریں۔</span></li>
+      <li><span class="opt-letter">D</span><span>جب تک وہ آپ سے کم از کم دو بار بات نہ کریں «سلام» کہنے سے گریز کریں۔</span></li>
+      <li><span class="opt-letter">E</span><span>انگریزی میں انہیں «mate» کہیں کیونکہ اب یورپ میں رسمی القاب کہیں استعمال نہیں ہوتے۔</span></li>
+    </ul>
+  </div>
+
+  <div class="quiz-q avoid-break">
+    <div class="quiz-q-header">
+      <span class="quiz-q-num">سوال 9</span>
+      <span class="quiz-q-tag">یورپی یونین · قطار میں کھڑے ہونا</span>
+    </div>
+    <div class="quiz-q-stem">آئرلینڈ (اور ہمسایہ برطانیہ کے اصولوں) میں قطار میں کھڑے ہونے کا انداز براعظمی یورپ کے بعض حصوں کی چھوٹی دکانوں یا سروس کاؤنٹرز سے کیسے مختلف ہوتا ہے؟</div>
+    <ul class="quiz-options">
+      <li><span class="opt-letter">A</span><span>نہ آئرلینڈ اور نہ ہی براعظمی یورپ میں کسی قسم کی قطار یا باری کا نظام ہوتا ہے۔</span></li>
+      <li><span class="opt-letter">B</span><span>آئرلینڈ میں ہر بس اسٹاپ پر کاغذی ٹکٹ مشین ہوتی ہے، جبکہ براعظمی یورپ میں ٹکٹ مشین کبھی استعمال نہیں ہوتی۔</span></li>
+      <li><span class="opt-letter">C</span><span>آئرلینڈ میں منظم ایک قطار کی سختی سے توقع کی جاتی ہے، جبکہ براعظمی یورپ کے کئی حصوں میں آپ کو کاغذی نمبر مشین دیکھنی چاہیے یا کھلے جھرمٹ میں شائستگی سے «آخری کون ہے؟» پوچھنا چاہیے۔</span></li>
+      <li><span class="opt-letter">D</span><span>آئرلینڈ میں اعتماد کی علامت کے طور پر قطار کے آگے گھسنے کی حوصلہ افزائی کی جاتی ہے۔</span></li>
+      <li><span class="opt-letter">E</span><span>براعظمی یورپ میں گاہکوں کو آمد کی ترتیب کے بجائے خاندانی نام کے حروفِ تہجی کے مطابق خدمت دی جاتی ہے۔</span></li>
+    </ul>
+  </div>
+
+  <div class="quiz-q avoid-break">
+    <div class="quiz-q-header">
+      <span class="quiz-q-num">سوال 10</span>
+      <span class="quiz-q-tag">چاروں منزلیں · شائستگی</span>
+    </div>
+    <div class="quiz-q-stem">چاہے آپ نیویارک، ٹورنٹو، سڈنی یا برلن میں سفر کر رہے ہوں، آپ پلیٹ فارم پر منتظر ہیں کہ بھری ہوئی ٹرین آ کر دروازے کھولتی ہے۔ عالمگیر طور پر سب سے شائستہ عمل کیا ہے؟</div>
+    <ul class="quiz-options">
+      <li><span class="opt-letter">A</span><span>دروازوں کے عین بیچ میں کھڑے ہوں اور نشست پانے کے لیے فوراً دھکا دے کر اندر گھس جائیں۔</span></li>
+      <li><span class="opt-letter">B</span><span>اسپیکر فون پر اونچی آواز میں کال مکمل کرتے ہوئے بازو سے دروازے کھلے رکھیں۔</span></li>
+      <li><span class="opt-letter">C</span><span>دروازوں کے دونوں کناروں پر منظم ہو کر ہٹ جائیں اور چڑھنے سے پہلے تمام اترنے والے مسافروں کو مکمل باہر نکلنے دیں۔</span></li>
+      <li><span class="opt-letter">D</span><span>پلیٹ فارم پر قدم رکھنے سے پہلے دو پوری ٹرینوں کے گزرنے کا انتظار کریں۔</span></li>
+      <li><span class="opt-letter">E</span><span>پچھلے دروازوں سے چڑھنے سے پہلے ڈرائیور سے اجازت مانگیں۔</span></li>
+    </ul>
+  </div>
+</div>
+
+<!-- ==================== ANSWER KEY & EXPLANATIONS ==================== -->
+<div class="page-break" id="sec_answers">
+  <div class="section-eyebrow">کوئز کا جائزہ</div>
+  <h1 class="page-title">جوابات اور وضاحتیں</h1>
+  <p class="lead-text" style="font-size: 9.0pt; margin-bottom: 9pt;">نیچے اپنے جوابات جانچیں۔ ہر وضاحت درست انتخاب کے پیچھے کارفرما روزمرہ ثقافتی اصول کو واضح کرتی ہے۔</p>
+
+  <div class="answer-item avoid-break">
+    <div class="ans-badge">س1 · <span>B</span></div>
+    <div class="ans-body">
+      <div class="ans-title">امریکہ میں سیلز ٹیکس اور 15%–20% ٹپ</div>
+      امریکہ میں مینو کی قیمتوں میں مقامی سیلز ٹیکس شامل نہیں ہوتا بلکہ بل میں جوڑا جاتا ہے۔ بیٹھ کر کھانے والے ریستورانوں میں ٹیکس سے پہلے کے بل کا 15%–20% ٹپ دینا معمول ہے کیونکہ ویٹرز کی آمدنی کا بڑا حصہ ٹپ پر منحصر ہوتا ہے۔
+    </div>
+  </div>
+
+  <div class="answer-item avoid-break">
+    <div class="ans-badge">س2 · <span>C</span></div>
+    <div class="ans-body">
+      <div class="ans-title">دوستانہ سلام کے طور پر «How are you?»</div>
+      امریکہ (اور اسی طرح کینیڈا و آسٹریلیا) میں راہ چلتے «How are you doing?» ایک گرم جوش «سلام» کی طرح کام کرتا ہے۔ مختصر اور خوشگوار جواب («Good, thanks! How about you?») اس لمحے کی سادہ رفتار سے مطابقت رکھتا ہے۔
+    </div>
+  </div>
+
+  <div class="answer-item avoid-break">
+    <div class="ans-badge">س3 · <span>D</span></div>
+    <div class="ans-body">
+      <div class="ans-title">کینیڈا میں گھر کے اندر جوتے اتارنا</div>
+      بارش، برف اور سردیوں کے نمک سے فرش صاف رکھنے اور میزبان کا احترام دکھانے کے لیے کینیڈین گھروں کے داخلی دروازے پر بیرونی جوتے اتارنا تقریباً عالمگیر دستور ہے۔
+    </div>
+  </div>
+
+  <div class="answer-item avoid-break">
+    <div class="ans-badge">س4 · <span>B</span></div>
+    <div class="ans-body">
+      <div class="ans-title">کینیڈین لوگوں کا شائستہ «Sorry»</div>
+      کینیڈا میں «sorry» کسی سنگین غلطی کے اعتراف کے بجائے اکثر شائستہ سماجی سہارے کے طور پر—چھوٹی درخواست نرم کرنے، ہجوم کا لمحہ آسان بنانے یا ہمدردی جتانے کے لیے—استعمال ہوتا ہے۔
+    </div>
+  </div>
+
+  <div class="answer-item avoid-break">
+    <div class="ans-badge">س5 · <span>C</span></div>
+    <div class="ans-body">
+      <div class="ans-title">آسٹریلوی باربی کیو میں «BYO»</div>
+      «BYO» کا مطلب «Bring Your Own» (اپنا خود لائیں) ہے۔ غیر رسمی آسٹریلوی باربی کیو (اور بعض ریستورانوں) میں مہمان اپنے مشروبات—اور کبھی کبھار بانٹنے کے لیے گوشت یا سلاد—ساتھ لاتے ہیں، جو آسٹریلیا کی سادہ اور مساواتی میزبانی کا عکاس ہے۔
+    </div>
+  </div>
+
+  <div class="answer-item avoid-break">
+    <div class="ans-badge">س6 · <span>A</span></div>
+    <div class="ans-body">
+      <div class="ans-title">آسٹریلوی برقی زینوں پر بائیں طرف کھڑے ہونا</div>
+      چونکہ آسٹریلیا میں سڑک کے بائیں جانب گاڑی چلائی جاتی ہے، پیدل چلنے کا رخ بھی یہی ہے: برقی زینے پر بائیں کھڑے ہوں اور چلنے والوں کے لیے دائیں طرف خالی چھوڑیں—جو امریکہ، کینیڈا اور یورپ کے الٹ ہے۔
+    </div>
+  </div>
+
+  <div class="answer-item avoid-break">
+    <div class="ans-badge">س7 · <span>C</span></div>
+    <div class="ans-body">
+      <div class="ans-title">شمالی/وسطی بمقابلہ جنوبی یورپی طرزِ زندگی</div>
+      یورپی یونین کے 27 رکن ممالک کے روزمرہ اوقات مختلف ہیں۔ جرمنی سے اسپین منتقل ہونے پر عموماً رات کا کھانا دیر سے (اکثر رات 8:30–10:00 بجے) اور پُر رونق شام کے چوک ملتے ہیں، جبکہ جرمنی میں کھانا جلدی اور اتوار کو سخت خاموشی و دکانیں بند رہتی ہیں۔
+    </div>
+  </div>
+
+  <div class="answer-item avoid-break">
+    <div class="ans-badge">س8 · <span>B</span></div>
+    <div class="ans-body">
+      <div class="ans-title">فرانس اور جرمنی میں پہلی ملاقات پر رسمی «آپ»</div>
+      فرانس، جرمنی اور کئی دیگر براعظمی یورپی ممالک میں رسمی «آپ» (<em>vous</em> / <em>Sie</em>) اور شائستہ القاب سے آغاز کرنا احترام ظاہر کرتا ہے۔ انتظار کریں کہ بزرگ شخص یا سینئر ساتھی خود پہلے نام کی تجویز دے۔
+    </div>
+  </div>
+
+  <div class="answer-item avoid-break">
+    <div class="ans-badge">س9 · <span>C</span></div>
+    <div class="ans-body">
+      <div class="ans-title">آئرلینڈ بمقابلہ براعظمی یورپ میں قطار</div>
+      آئرلینڈ (ہمسایہ برطانیہ کی طرح) سخت اور منظم ایک قطار کی پیروی کرتا ہے۔ براعظمی یورپ کے بیشتر حصوں میں مصروف بیکریوں، فارمیسیوں اور دفاتر میں کاغذی نمبر مشینیں ہوتی ہیں، یا کھلے جھرمٹ میں اپنی باری محفوظ رکھنے کے لیے شائستگی سے «آخری کون ہے؟» پوچھا جا سکتا ہے۔
+    </div>
+  </div>
+
+  <div class="answer-item avoid-break">
+    <div class="ans-badge">س10 · <span>C</span></div>
+    <div class="ans-body">
+      <div class="ans-title">عالمگیر عوامی ٹرانسپورٹ شائستگی</div>
+      امریکہ، کینیڈا، آسٹریلیا اور یورپی یونین سب جگہ کنارے ہٹ کر اترنے والے مسافروں کو ٹرین یا بس سے مکمل باہر نکلنے دینا سفر کو سب کے لیے محفوظ، آسان اور باوقار بناتا ہے۔
+    </div>
+  </div>
+
+  <div class="closing-box avoid-break">
+    <h3>پُرخلوص اور پُراعتماد نئے باب کی نیک تمنائیں</h3>
+    <p>نئے ملک میں ڈھلنے کے لیے کمال نہیں بلکہ صبر درکار ہوتا ہے۔ ہر مقامی روایت جو آپ سیکھتے ہیں وہ گھر جیسا احساس پانے کی طرف ایک اور پل ہے۔ متجسس رہیں، اکثر مسکرائیں، شک ہو تو پوچھ لیں، اور یاد رکھیں کہ آپ کا اپنا پس منظر اور روایات بھی اس معاشرے کو مالا مال کرتی ہیں جس کا آپ حصہ بن رہے ہیں۔ نئے گھر میں خوش آمدید!</p>
+  </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welcome Home — A Newcomer's Guide to Everyday Culture &amp; Etiquette</title>
+<meta name="description" content="A newcomer's guide to everyday customs, traditions, manners, queuing and courtesy in the United States, Canada, Australia and the European Union, with a 10-question quiz. Available in English, Hindi, Bengali, Telugu, Dari, Arabic and Urdu.">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="30" height="30" viewBox="0 0 54 54" fill="none"><circle cx="27" cy="27" r="25" stroke="#F2B880" stroke-width="2"/><polygon points="27,7 31,23 47,27 31,31 27,47 23,31 7,27 23,23" fill="#D96B43"/><circle cx="27" cy="27" r="3.5" fill="#FFFFFF"/></svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-title" id="brand-title">Welcome Home</span>
+        <span class="brand-sub" id="brand-sub"></span>
+      </span>
+    </a>
+    <nav class="jump" aria-label="Sections">
+      <a href="#countries" data-ui="jump_countries">Countries</a>
+      <a href="#questions" data-ui="jump_questions">Questions</a>
+      <a href="#compare" data-ui="jump_compare">Comparison</a>
+      <a href="#downloads" data-ui="jump_downloads">Downloads</a>
+    </nav>
+    <div class="lang-picker">
+      <label for="lang-select" data-ui="language">Language</label>
+      <select id="lang-select">
+        <option value="en" lang="en">English</option>
+        <option value="hi" lang="hi">हिन्दी — Hindi</option>
+        <option value="bn" lang="bn">বাংলা — Bengali</option>
+        <option value="te" lang="te">తెలుగు — Telugu</option>
+        <option value="prs" lang="fa-AF">دری — Dari</option>
+        <option value="ar" lang="ar">العربية — Arabic</option>
+        <option value="ur" lang="ur">اردو — Urdu</option>
+      </select>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" id="welcome">
+    <div class="hero-kicker" id="hero-kicker"></div>
+    <h1 id="hero-title"></h1>
+    <p class="hero-sub" id="hero-sub"></p>
+    <div class="hero-pills" id="hero-pills"></div>
+    <details class="about">
+      <summary id="about-summary"></summary>
+      <div class="about-body">
+        <p class="lead" id="intro-lead"></p>
+        <div class="principles" id="principles"></div>
+        <div class="callout warm" id="toc-callout"></div>
+      </div>
+    </details>
+  </section>
+
+  <section class="board-section" id="countries">
+    <div class="board-head">
+      <h2 id="board-title"></h2>
+      <p id="board-hint"></p>
+    </div>
+    <div class="board" id="board">
+      <!-- Filled by js/app.js: country column, questions column, country columns -->
+    </div>
+  </section>
+
+  <section class="compare-section" id="compare">
+    <div class="section-eyebrow" id="compare-eyebrow"></div>
+    <h2 id="compare-title"></h2>
+    <p class="lead" id="compare-lead"></p>
+    <div class="table-wrap"><table class="compare-table" id="compare-table"></table></div>
+    <div class="callout" id="compare-callout"></div>
+  </section>
+
+  <section class="downloads" id="downloads">
+    <h2 id="downloads-title"></h2>
+    <p class="lead" id="downloads-lead"></p>
+    <ul class="download-list" id="download-list"></ul>
+    <p class="source-note" id="source-note"></p>
+  </section>
+
+  <section class="closing" id="closing">
+    <h2 id="closing-title"></h2>
+    <p id="closing-text"></p>
+  </section>
+</main>
+
+<footer class="site-footer"><span id="footer-text"></span></footer>
+
+<script src="data/content.js"></script>
+<script src="data/ui.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
